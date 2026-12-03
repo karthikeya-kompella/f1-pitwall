@@ -1,0 +1,85 @@
+table fact_team_conditions
+	lineageTag: 203525fe-0abe-577d-baa4-6f3c26632813
+
+	column TeamKey
+		dataType: string
+		lineageTag: 13e78c9c-6e06-5a82-bfd7-a72ba6b9c6ae
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column AvgRacePaceGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4c5c3506-6105-5258-805e-272cfc89df37
+		summarizeBy: none
+		sourceColumn: AvgRacePaceGapPct
+
+		annotation SummarizationSetBy = User
+
+	column AvgQualiGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4fb73d42-f308-5844-92d6-22b8d3e43e0f
+		summarizeBy: none
+		sourceColumn: AvgQualiGapPct
+
+		annotation SummarizationSetBy = User
+
+	column TempSensitivityPctPer10C
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c0426892-0658-51aa-bb18-cf07ef3081e1
+		summarizeBy: none
+		sourceColumn: TempSensitivityPctPer10C
+
+		annotation SummarizationSetBy = User
+
+	column WetDeltaPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 50d428e7-c729-5aae-96dd-32b8736bc60f
+		summarizeBy: none
+		sourceColumn: WetDeltaPct
+
+		annotation SummarizationSetBy = User
+
+	column SCPointsDelta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 75aa6052-d4d2-56f7-8c28-6c1bb5ec4f9c
+		summarizeBy: none
+		sourceColumn: SCPointsDelta
+
+		annotation SummarizationSetBy = User
+
+	column QualiVsRaceRankDelta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dbb3bc8b-4ce0-5fea-9cd8-57060b004fb9
+		summarizeBy: none
+		sourceColumn: QualiVsRaceRankDelta
+
+		annotation SummarizationSetBy = User
+
+	column ConditionProfile
+		dataType: string
+		lineageTag: 531d7ec4-9297-5d6f-8d8c-0b29d43fb599
+		summarizeBy: none
+		sourceColumn: ConditionProfile
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_conditions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_conditions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"AvgRacePaceGapPct", type number}, {"AvgQualiGapPct", type number}, {"TempSensitivityPctPer10C", type number}, {"WetDeltaPct", type number}, {"SCPointsDelta", type number}, {"QualiVsRaceRankDelta", type number}, {"ConditionProfile", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

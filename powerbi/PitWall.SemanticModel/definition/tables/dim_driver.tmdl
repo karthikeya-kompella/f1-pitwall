@@ -1,0 +1,93 @@
+table dim_driver
+	lineageTag: 531b7170-f26c-512e-845a-c86e2f8d9ef8
+
+	column DriverId
+		dataType: string
+		lineageTag: ef1814e4-250b-5091-9b96-2811669c89a2
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column Code
+		dataType: string
+		lineageTag: 1bdd4e11-406d-5487-ac5f-bb8c1bec20a0
+		summarizeBy: none
+		sourceColumn: Code
+
+		annotation SummarizationSetBy = User
+
+	column DriverName
+		dataType: string
+		lineageTag: 040088aa-c976-5048-96ce-df01655a8eb4
+		summarizeBy: none
+		sourceColumn: DriverName
+
+		annotation SummarizationSetBy = User
+
+	column Nationality
+		dataType: string
+		lineageTag: c0d5c47d-69f7-52d6-94ed-678cf811dcbe
+		summarizeBy: none
+		sourceColumn: Nationality
+
+		annotation SummarizationSetBy = User
+
+	column DOB
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: e29cf9b0-eda7-57db-b73c-ccd58b3c99d3
+		summarizeBy: none
+		sourceColumn: DOB
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LatestTeamKey
+		dataType: string
+		lineageTag: d2c07dcf-994d-55e3-bc21-0d6b2bcc1006
+		summarizeBy: none
+		sourceColumn: LatestTeamKey
+
+		annotation SummarizationSetBy = User
+
+	column LastSeason
+		dataType: int64
+		formatString: 0
+		lineageTag: 66affca8-00c5-5079-bdb3-108fe015ca7f
+		summarizeBy: none
+		sourceColumn: LastSeason
+
+		annotation SummarizationSetBy = User
+
+	column Starts
+		dataType: int64
+		formatString: 0
+		lineageTag: f0aa3981-d7f9-54a9-a57d-adfbc3e72b13
+		summarizeBy: none
+		sourceColumn: Starts
+
+		annotation SummarizationSetBy = User
+
+	column OnCurrentGrid
+		dataType: int64
+		formatString: 0
+		lineageTag: 6bbf59db-8509-5286-8cc1-00777b298d3a
+		summarizeBy: none
+		sourceColumn: OnCurrentGrid
+
+		annotation SummarizationSetBy = User
+
+	partition dim_driver = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_driver.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DriverId", type text}, {"Code", type text}, {"DriverName", type text}, {"Nationality", type text}, {"DOB", type date}, {"LatestTeamKey", type text}, {"LastSeason", Int64.Type}, {"Starts", Int64.Type}, {"OnCurrentGrid", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,26 @@
+{
+  "circuit": "Lusail International Circuit",
+  "grand_prix": "Qatar Grand Prix 2026",
+  "laps": 57,
+  "base_lap_time": 86.5,
+  "tire_offset": {
+    "HARD": 0.0,
+    "MEDIUM": -0.4,
+    "SOFT": -0.9
+  },
+  "tire_deg_per_lap": {
+    "HARD": 0.02,
+    "MEDIUM": 0.05,
+    "SOFT": 0.1
+  },
+  "warmup_lap_penalty": [
+    0.5,
+    0.2
+  ],
+  "pit_loss": 29.0,
+  "fuel_effect_per_lap": 0.045,
+  "soft_advantage": 0.5,
+  "sc_probability": 0.6,
+  "sc_laps": 5,
+  "note": "Calibrated from FastF1 data (Qatar 2021/23/24 + 2026 season). Lusail pit loss ~29s strongly favours a 1-stop."
+}

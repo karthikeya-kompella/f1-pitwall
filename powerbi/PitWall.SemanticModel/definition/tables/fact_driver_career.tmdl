@@ -1,0 +1,164 @@
+table fact_driver_career
+	lineageTag: b3f07513-9901-5dd8-b0b8-2fc0a419e85a
+
+	column DriverId
+		dataType: string
+		lineageTag: 8c555db1-849a-5ea9-bae4-73a04ba9711e
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 213e0bec-81d7-5f36-bc80-2778b6d057a8
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column Wins
+		dataType: int64
+		formatString: 0
+		lineageTag: dae3bbf6-00d2-5435-918c-9477efc3e16e
+		summarizeBy: none
+		sourceColumn: Wins
+
+		annotation SummarizationSetBy = User
+
+	column Podiums
+		dataType: int64
+		formatString: 0
+		lineageTag: 51dfec25-8881-5a87-b441-56c7d1808709
+		summarizeBy: none
+		sourceColumn: Podiums
+
+		annotation SummarizationSetBy = User
+
+	column Poles
+		dataType: int64
+		formatString: 0
+		lineageTag: 245eff1b-45b3-5a23-ba14-2cb60f7d7aad
+		summarizeBy: none
+		sourceColumn: Poles
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 169162d4-2dce-5972-bf2d-8061c265ed8c
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column DNFs
+		dataType: int64
+		formatString: 0
+		lineageTag: c28b8363-c9d2-51e1-b119-5cf8c3f77e00
+		summarizeBy: none
+		sourceColumn: DNFs
+
+		annotation SummarizationSetBy = User
+
+	column FirstSeason
+		dataType: int64
+		formatString: 0
+		lineageTag: c24ec657-1c49-5999-b6ec-9a3b656acf73
+		summarizeBy: none
+		sourceColumn: FirstSeason
+
+		annotation SummarizationSetBy = User
+
+	column LastSeason
+		dataType: int64
+		formatString: 0
+		lineageTag: 4ad67ed9-7afc-5d48-818b-af9993efb5b7
+		summarizeBy: none
+		sourceColumn: LastSeason
+
+		annotation SummarizationSetBy = User
+
+	column DriverName
+		dataType: string
+		lineageTag: 138c3563-f05b-5bb2-8e82-0704e153263a
+		summarizeBy: none
+		sourceColumn: DriverName
+
+		annotation SummarizationSetBy = User
+
+	column Nationality
+		dataType: string
+		lineageTag: 6851d5f5-5ab4-50cf-9b46-f2f5f449aca3
+		summarizeBy: none
+		sourceColumn: Nationality
+
+		annotation SummarizationSetBy = User
+
+	column Titles
+		dataType: int64
+		formatString: 0
+		lineageTag: fa5972fd-ac4b-548d-813b-093db0f7bd9f
+		summarizeBy: none
+		sourceColumn: Titles
+
+		annotation SummarizationSetBy = User
+
+	column Defeats
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a8ed753-78aa-5ac2-87ba-73b25a1e9b1d
+		summarizeBy: none
+		sourceColumn: Defeats
+
+		annotation SummarizationSetBy = User
+
+	column Career
+		dataType: string
+		lineageTag: de851329-1e77-5aea-ad64-8da69bd010b4
+		summarizeBy: none
+		sourceColumn: Career
+
+		annotation SummarizationSetBy = User
+
+	column FlagUrl
+		dataType: string
+		lineageTag: a13a129c-842b-5e33-88c3-2fc6133e6476
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: FlagUrl
+
+		annotation SummarizationSetBy = User
+
+	column HeadshotUrl
+		dataType: string
+		lineageTag: 719650ab-fdb9-5045-8473-4471e89179c1
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: HeadshotUrl
+
+		annotation SummarizationSetBy = User
+
+	column Active
+		dataType: int64
+		formatString: 0
+		lineageTag: 7b22d9f2-657a-5691-a6a1-f5c63d25eb54
+		summarizeBy: none
+		sourceColumn: Active
+
+		annotation SummarizationSetBy = User
+
+	partition fact_driver_career = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_driver_career.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DriverId", type text}, {"Races", Int64.Type}, {"Wins", Int64.Type}, {"Podiums", Int64.Type}, {"Poles", Int64.Type}, {"Points", type number}, {"DNFs", Int64.Type}, {"FirstSeason", Int64.Type}, {"LastSeason", Int64.Type}, {"DriverName", type text}, {"Nationality", type text}, {"Titles", Int64.Type}, {"Defeats", Int64.Type}, {"Career", type text}, {"FlagUrl", type text}, {"HeadshotUrl", type text}, {"Active", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

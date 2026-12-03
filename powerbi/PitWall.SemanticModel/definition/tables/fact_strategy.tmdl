@@ -1,0 +1,110 @@
+table fact_strategy
+	lineageTag: eda867aa-6f64-51b3-b619-1618ca7b2a37
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 84d0bc8c-e589-5356-a35d-b1c19f21f310
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Strategy
+		dataType: string
+		lineageTag: d56e3e3a-b241-5d8f-82dc-9404c4533f43
+		summarizeBy: none
+		sourceColumn: Strategy
+
+		annotation SummarizationSetBy = User
+
+	column Compounds
+		dataType: string
+		lineageTag: 7a28f704-f24d-5dac-a133-d1c909d91ed3
+		summarizeBy: none
+		sourceColumn: Compounds
+
+		annotation SummarizationSetBy = User
+
+	column Stops
+		dataType: int64
+		formatString: 0
+		lineageTag: d8462bb0-2aa0-5f9e-973e-5022a7157b00
+		summarizeBy: none
+		sourceColumn: Stops
+
+		annotation SummarizationSetBy = User
+
+	column PitLaps
+		dataType: string
+		lineageTag: f5aeab44-2952-52f4-a4fa-c6c561831f08
+		summarizeBy: none
+		sourceColumn: PitLaps
+
+		annotation SummarizationSetBy = User
+
+	column MeanDelta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2722ece2-8880-5d41-a22d-238f741cf699
+		summarizeBy: none
+		sourceColumn: MeanDelta
+
+		annotation SummarizationSetBy = User
+
+	column P10Delta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 73a59bbe-e42e-59f8-9bc0-06dfacfef80c
+		summarizeBy: none
+		sourceColumn: P10Delta
+
+		annotation SummarizationSetBy = User
+
+	column P90Delta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f4c8a26b-948a-5574-b8ec-ae55bd4aaa0c
+		summarizeBy: none
+		sourceColumn: P90Delta
+
+		annotation SummarizationSetBy = User
+
+	column RankMaxAverage
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7c6856a9-951a-5aae-ba03-939f5315a7ab
+		summarizeBy: none
+		sourceColumn: RankMaxAverage
+
+		annotation SummarizationSetBy = User
+
+	column RankProtectWorstCase
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 396cea08-cf2d-5443-8026-2a34837d7057
+		summarizeBy: none
+		sourceColumn: RankProtectWorstCase
+
+		annotation SummarizationSetBy = User
+
+	column PitWindow
+		dataType: string
+		lineageTag: 7018c578-59ef-56ff-8bdc-1c98b1bc28c8
+		summarizeBy: none
+		sourceColumn: PitWindow
+
+		annotation SummarizationSetBy = User
+
+	partition fact_strategy = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_strategy.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"Strategy", type text}, {"Compounds", type text}, {"Stops", Int64.Type}, {"PitLaps", type text}, {"MeanDelta", type number}, {"P10Delta", type number}, {"P90Delta", type number}, {"RankMaxAverage", type number}, {"RankProtectWorstCase", type number}, {"PitWindow", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,32 @@
+table dim_metric
+	lineageTag: 37086f10-dc18-5246-963a-19f7c2740734
+
+	column Metric
+		dataType: string
+		lineageTag: 20e43e75-a000-5c1f-b8a1-d332ad4eeceb
+		summarizeBy: none
+		sourceColumn: Metric
+
+		annotation SummarizationSetBy = User
+
+	column MetricOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: ce203952-8adb-5a51-a443-663b58f8a2a9
+		summarizeBy: none
+		sourceColumn: MetricOrder
+
+		annotation SummarizationSetBy = User
+
+	partition dim_metric = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_metric.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Metric", type text}, {"MetricOrder", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,15 @@
+# PitWall: data pipeline + live server (versions tested on Python 3.11)
+pandas==2.3.3
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+duckdb==2.0.1
+fastf1==3.9.0
+requests==2.33.1
+pillow==12.2.0
+# live server
+fastapi==0.136.3
+uvicorn==0.48.0
+bcrypt==5.0.0
+signalrcore==1.0.2
+PyJWT[crypto]==2.15.1

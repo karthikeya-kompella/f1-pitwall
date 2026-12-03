@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pitwall-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "powerbi/preview"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "pitwall-server",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "pitwall/live/server.py"
+      ],
+      "port": 8770
+    }
+  ]
+}

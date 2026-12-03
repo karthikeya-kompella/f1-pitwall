@@ -1,0 +1,37 @@
+Championship,Entity,TeamKey,Position,Points,Wins,GapToLeader,MaxPointsAvailable,StillInContention,EntityName
+Constructors,mercedes,mercedes,1.0,709.0,13,0.0,43,1,Mercedes
+Constructors,ferrari,ferrari,2.0,531.0,2,178.0,43,0,Ferrari
+Constructors,red_bull,red_bull,3.0,456.0,4,253.0,43,0,Red Bull
+Constructors,mclaren,mclaren,4.0,456.0,3,253.0,43,0,McLaren
+Constructors,rb,rb,5.0,116.0,0,593.0,43,0,Racing Bulls
+Constructors,alpine,alpine,6.0,87.0,0,622.0,43,0,Alpine
+Constructors,haas,haas,7.0,31.0,0,678.0,43,0,Haas
+Constructors,audi,audi,8.0,29.0,0,680.0,43,0,Audi
+Constructors,williams,williams,9.0,16.0,0,693.0,43,0,Williams
+Constructors,aston_martin,aston_martin,10.0,7.0,0,702.0,43,0,Aston Martin
+Constructors,cadillac,cadillac,11.0,0.0,0,709.0,43,0,Cadillac
+Drivers,antonelli,mercedes,1.0,427.0,10,0.0,25,1,Andrea Kimi Antonelli
+Drivers,max_verstappen,red_bull,2.0,316.0,4,111.0,25,0,Max Verstappen
+Drivers,russell,mercedes,3.0,282.0,3,145.0,25,0,George Russell
+Drivers,hamilton,ferrari,4.0,275.0,1,152.0,25,0,Lewis Hamilton
+Drivers,norris,mclaren,5.0,274.0,3,153.0,25,0,Lando Norris
+Drivers,leclerc,ferrari,6.0,256.0,1,171.0,25,0,Charles Leclerc
+Drivers,piastri,mclaren,7.0,182.0,0,245.0,25,0,Oscar Piastri
+Drivers,hadjar,red_bull,8.0,126.0,0,301.0,25,0,Isack Hadjar
+Drivers,lawson,red_bull,9.0,91.0,0,336.0,25,0,Liam Lawson
+Drivers,gasly,alpine,10.0,52.0,0,375.0,25,0,Pierre Gasly
+Drivers,arvid_lindblad,rb,11.0,38.0,0,389.0,25,0,Arvid Lindblad
+Drivers,colapinto,alpine,12.0,35.0,0,392.0,25,0,Franco Colapinto
+Drivers,bearman,haas,13.0,23.0,0,404.0,25,0,Oliver Bearman
+Drivers,bortoleto,audi,14.0,15.0,0,412.0,25,0,Gabriel Bortoleto
+Drivers,hulkenberg,audi,15.0,14.0,0,413.0,25,0,Nico Hülkenberg
+Drivers,sainz,williams,16.0,11.0,0,416.0,25,0,Carlos Sainz
+Drivers,ocon,haas,17.0,7.0,0,420.0,25,0,Esteban Ocon
+Drivers,alonso,aston_martin,18.0,7.0,0,420.0,25,0,Fernando Alonso
+Drivers,albon,williams,19.0,5.0,0,422.0,25,0,Alexander Albon
+Drivers,tsunoda,rb,20.0,1.0,0,426.0,25,0,Yuki Tsunoda
+Drivers,ryo_hirakawa,haas,21.0,1.0,0,426.0,25,0,Ryo Hirakawa
+Drivers,stroll,aston_martin,22.0,0.0,0,427.0,25,0,Lance Stroll
+Drivers,bottas,cadillac,23.0,0.0,0,427.0,25,0,Valtteri Bottas
+Drivers,perez,cadillac,24.0,0.0,0,427.0,25,0,Sergio Pérez
+Drivers,rafael_camara,haas,25.0,0.0,0,427.0,25,0,Rafael Camara

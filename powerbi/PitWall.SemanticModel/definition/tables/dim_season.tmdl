@@ -1,0 +1,32 @@
+table dim_season
+	lineageTag: 304366f0-2d1f-5061-ad04-1a835fd8d526
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 74bdcacd-a8d6-5b12-bf25-b657811aa88c
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = User
+
+	column Era
+		dataType: string
+		lineageTag: 4474e344-988c-5f24-a777-b9457836ec0b
+		summarizeBy: none
+		sourceColumn: Era
+
+		annotation SummarizationSetBy = User
+
+	partition dim_season = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_season.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Season", Int64.Type}, {"Era", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

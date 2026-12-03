@@ -1,0 +1,166 @@
+table fact_circuit_profile
+	lineageTag: a9a753d7-c4bd-5b9e-b506-637d0dff98cb
+
+	column CircuitId
+		dataType: string
+		lineageTag: 190b35af-a6c2-5359-8a00-894324a55ab1
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column z_TopSpeed
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 74b213e9-f7fa-5d8c-a6b6-87b4f999bfd2
+		summarizeBy: none
+		sourceColumn: z_TopSpeed
+
+		annotation SummarizationSetBy = User
+
+	column z_TrapSpeedMean
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2a1cae4c-7119-53bd-acb9-01bb2d6733ca
+		summarizeBy: none
+		sourceColumn: z_TrapSpeedMean
+
+		annotation SummarizationSetBy = User
+
+	column z_PitLaneTime
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a7431d31-5858-5192-bf2f-35f904c07e2b
+		summarizeBy: none
+		sourceColumn: z_PitLaneTime
+
+		annotation SummarizationSetBy = User
+
+	column z_PosChangesPerLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cb925ca8-a36e-5d38-8109-42a63621c7c2
+		summarizeBy: none
+		sourceColumn: z_PosChangesPerLap
+
+		annotation SummarizationSetBy = User
+
+	column z_Deg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b68ea8eb-f2b5-5cbb-956e-96901b1188bd
+		summarizeBy: none
+		sourceColumn: z_Deg
+
+		annotation SummarizationSetBy = User
+
+	column z_SCLapShare
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c846387f-e8c7-5e52-af72-b97cbd718a3c
+		summarizeBy: none
+		sourceColumn: z_SCLapShare
+
+		annotation SummarizationSetBy = User
+
+	column z_TrackTemp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3708c3ca-d445-5153-bd6e-0cdb0d5c9b1f
+		summarizeBy: none
+		sourceColumn: z_TrackTemp
+
+		annotation SummarizationSetBy = User
+
+	column TopSpeed
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 897c7b8f-a35a-5ca0-bcf1-a5cad1673862
+		summarizeBy: none
+		sourceColumn: TopSpeed
+
+		annotation SummarizationSetBy = User
+
+	column TrapSpeedMean
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 33b07b7b-8acc-5d24-900d-4b50a4b2a501
+		summarizeBy: none
+		sourceColumn: TrapSpeedMean
+
+		annotation SummarizationSetBy = User
+
+	column PitLaneTime
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5f9381e2-ffd3-55cc-aa00-e7e75855eada
+		summarizeBy: none
+		sourceColumn: PitLaneTime
+
+		annotation SummarizationSetBy = User
+
+	column PosChangesPerLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 32cf26e3-7274-55b9-8c56-d57dafbc90b0
+		summarizeBy: none
+		sourceColumn: PosChangesPerLap
+
+		annotation SummarizationSetBy = User
+
+	column Deg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 931f82d1-ac32-5ade-8276-0b13c47b5763
+		summarizeBy: none
+		sourceColumn: Deg
+
+		annotation SummarizationSetBy = User
+
+	column SCLapShare
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0a8ba4e0-7b90-538e-befc-9e4faaebff31
+		summarizeBy: none
+		sourceColumn: SCLapShare
+
+		annotation SummarizationSetBy = User
+
+	column TrackTemp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 88d44fa2-f46c-5041-a065-877353fd472d
+		summarizeBy: none
+		sourceColumn: TrackTemp
+
+		annotation SummarizationSetBy = User
+
+	column Cluster
+		dataType: int64
+		formatString: 0
+		lineageTag: 4158fe25-ce2e-52c8-bf7a-19216fbecfc2
+		summarizeBy: none
+		sourceColumn: Cluster
+
+		annotation SummarizationSetBy = User
+
+	column ClusterName
+		dataType: string
+		lineageTag: b72c5cad-347d-5c1a-99d7-30229e361dbe
+		summarizeBy: none
+		sourceColumn: ClusterName
+
+		annotation SummarizationSetBy = User
+
+	partition fact_circuit_profile = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_circuit_profile.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"CircuitId", type text}, {"z_TopSpeed", type number}, {"z_TrapSpeedMean", type number}, {"z_PitLaneTime", type number}, {"z_PosChangesPerLap", type number}, {"z_Deg", type number}, {"z_SCLapShare", type number}, {"z_TrackTemp", type number}, {"TopSpeed", type number}, {"TrapSpeedMean", type number}, {"PitLaneTime", type number}, {"PosChangesPerLap", type number}, {"Deg", type number}, {"SCLapShare", type number}, {"TrackTemp", type number}, {"Cluster", Int64.Type}, {"ClusterName", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

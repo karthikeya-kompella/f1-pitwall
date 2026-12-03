@@ -1,0 +1,40 @@
+table fact_driver_champions
+	lineageTag: 2ad1b052-bf6a-5df6-b371-c0d5fe7d0847
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f2b491d-ddc3-5f42-95f7-d2fdbb466129
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = User
+
+	column DriverId
+		dataType: string
+		lineageTag: 75e9acd7-9d52-51fd-9e43-49ccbb9ee368
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 9b034b75-f566-59c1-bb15-3feafc37cb12
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	partition fact_driver_champions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_driver_champions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Season", Int64.Type}, {"DriverId", type text}, {"TeamKey", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

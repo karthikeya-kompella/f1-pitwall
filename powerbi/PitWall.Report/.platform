@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "PitWall"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "62f68a93-cc6a-534e-8a7b-933ce24020cf"
+  }
+}

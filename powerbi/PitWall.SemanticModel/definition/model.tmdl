@@ -1,0 +1,60 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder", "dim_circuit", "dim_driver", "dim_driver_a", "dim_driver_b", "dim_metric", "dim_race", "dim_scenario", "dim_season", "dim_team", "dim_upcoming_race", "fact_championship", "fact_championship_odds", "fact_circuit_profile", "fact_corner_loss", "fact_corners", "fact_current_drivers", "fact_dnf_reasons", "fact_driver_career", "fact_driver_champions", "fact_driver_outlook", "fact_driver_race", "fact_grid_conversion", "fact_laps", "fact_next_circuit_history", "fact_pitstops", "fact_race_conditions", "fact_results", "fact_speed_trace", "fact_strategy", "fact_team_brief", "fact_team_circuit", "fact_team_cluster_affinity", "fact_team_conditions", "fact_team_kpi", "fact_team_outlook", "fact_team_race", "fact_team_season", "fact_teammate_h2h", "fact_tyre_deg_race", "fact_tyre_deg_season", "fact_undercut", "fact_upcoming_conditions", "_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_circuit
+ref table dim_driver
+ref table dim_driver_a
+ref table dim_driver_b
+ref table dim_metric
+ref table dim_race
+ref table dim_scenario
+ref table dim_season
+ref table dim_team
+ref table dim_upcoming_race
+ref table fact_championship
+ref table fact_championship_odds
+ref table fact_circuit_profile
+ref table fact_corner_loss
+ref table fact_corners
+ref table fact_current_drivers
+ref table fact_dnf_reasons
+ref table fact_driver_career
+ref table fact_driver_champions
+ref table fact_driver_outlook
+ref table fact_driver_race
+ref table fact_grid_conversion
+ref table fact_laps
+ref table fact_next_circuit_history
+ref table fact_pitstops
+ref table fact_race_conditions
+ref table fact_results
+ref table fact_speed_trace
+ref table fact_strategy
+ref table fact_team_brief
+ref table fact_team_circuit
+ref table fact_team_cluster_affinity
+ref table fact_team_conditions
+ref table fact_team_kpi
+ref table fact_team_outlook
+ref table fact_team_race
+ref table fact_team_season
+ref table fact_teammate_h2h
+ref table fact_tyre_deg_race
+ref table fact_tyre_deg_season
+ref table fact_undercut
+ref table fact_upcoming_conditions
+ref table _Measures
+
+ref cultureInfo en-US
+

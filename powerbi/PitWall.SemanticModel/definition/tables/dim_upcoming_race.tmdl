@@ -1,0 +1,102 @@
+table dim_upcoming_race
+	lineageTag: e3dedf5d-b655-5f26-91b9-637e9c49275a
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 87b61d73-220b-523b-b93b-fc5fb4954ff8
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 138ff381-6028-583a-8ab1-d38b8849e857
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = User
+
+	column Round
+		dataType: int64
+		formatString: 0
+		lineageTag: 6c48bc8b-24a6-537c-82c8-b964b979eca4
+		summarizeBy: none
+		sourceColumn: Round
+
+		annotation SummarizationSetBy = User
+
+	column RaceName
+		dataType: string
+		lineageTag: 7612585a-2cfc-5e78-9f28-8863772540b0
+		summarizeBy: none
+		sourceColumn: RaceName
+
+		annotation SummarizationSetBy = User
+
+	column RaceLabel
+		dataType: string
+		lineageTag: 8eac8f01-cf7d-5f9f-99c1-0e2dd60bf58c
+		summarizeBy: none
+		sourceColumn: RaceLabel
+
+		annotation SummarizationSetBy = User
+
+	column CircuitId
+		dataType: string
+		lineageTag: 26338e04-eb1b-59a4-8472-c10090d3072a
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column CircuitName
+		dataType: string
+		lineageTag: e808c999-9ca7-5150-b21b-e5e73bdb00aa
+		summarizeBy: none
+		sourceColumn: CircuitName
+
+		annotation SummarizationSetBy = User
+
+	column Country
+		dataType: string
+		lineageTag: 54d61a74-1dfe-569b-82c9-8c60427548d7
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = User
+
+	column RaceDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 14c8c245-12a1-5490-898c-e3b5e7ef5a18
+		summarizeBy: none
+		sourceColumn: RaceDate
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DaysToRace
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 59b11fc9-6a73-50e5-a880-6826ffb351bd
+		summarizeBy: none
+		sourceColumn: DaysToRace
+
+		annotation SummarizationSetBy = User
+
+	partition dim_upcoming_race = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_upcoming_race.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"Season", Int64.Type}, {"Round", Int64.Type}, {"RaceName", type text}, {"RaceLabel", type text}, {"CircuitId", type text}, {"CircuitName", type text}, {"Country", type text}, {"RaceDate", type date}, {"DaysToRace", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

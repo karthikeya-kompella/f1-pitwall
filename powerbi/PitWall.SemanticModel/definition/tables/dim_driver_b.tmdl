@@ -1,0 +1,65 @@
+table dim_driver_b
+	lineageTag: 04727d66-a959-5c76-95a7-9c3137cf4b82
+
+	column DriverId_B
+		dataType: string
+		lineageTag: 5541b1b7-4c86-5296-87f4-26fc7866c254
+		summarizeBy: none
+		sourceColumn: DriverId_B
+
+		annotation SummarizationSetBy = User
+
+	column DriverName_B
+		dataType: string
+		lineageTag: e03b828a-a4f5-50ef-a47e-539f037e24a6
+		summarizeBy: none
+		sourceColumn: DriverName_B
+
+		annotation SummarizationSetBy = User
+
+	column Nationality_B
+		dataType: string
+		lineageTag: 3d4fdbad-e431-58a2-a989-c59a75091a6a
+		summarizeBy: none
+		sourceColumn: Nationality_B
+
+		annotation SummarizationSetBy = User
+
+	column FlagUrl_B
+		dataType: string
+		lineageTag: 0798926c-fa3e-53f7-abed-c88e073c4634
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: FlagUrl_B
+
+		annotation SummarizationSetBy = User
+
+	column HeadshotUrl_B
+		dataType: string
+		lineageTag: 4bb743ec-6b0a-5a28-933e-d9e984e16b38
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: HeadshotUrl_B
+
+		annotation SummarizationSetBy = User
+
+	column Career_B
+		dataType: string
+		lineageTag: a095e6fa-44b1-52a7-862f-c952777529e0
+		summarizeBy: none
+		sourceColumn: Career_B
+
+		annotation SummarizationSetBy = User
+
+	partition dim_driver_b = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_driver_b.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DriverId_B", type text}, {"DriverName_B", type text}, {"Nationality_B", type text}, {"FlagUrl_B", type text}, {"HeadshotUrl_B", type text}, {"Career_B", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

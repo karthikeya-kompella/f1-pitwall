@@ -1,0 +1,112 @@
+table fact_tyre_deg_season
+	lineageTag: d8b14d79-2924-551a-9755-8cf9b591a8ad
+
+	column TeamKey
+		dataType: string
+		lineageTag: f32f1b9e-490e-5561-8c4e-78cf3528fc83
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Compound
+		dataType: string
+		lineageTag: d15aecda-d719-518a-99c8-5e252ca50866
+		summarizeBy: none
+		sourceColumn: Compound
+
+		annotation SummarizationSetBy = User
+
+	column DegPerLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8bc8fb53-aaa0-59de-b53b-8249eb49d310
+		summarizeBy: none
+		sourceColumn: DegPerLap
+
+		annotation SummarizationSetBy = User
+
+	column Mean
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 10d14456-360e-57b3-abf3-68b007c16d8f
+		summarizeBy: none
+		sourceColumn: Mean
+
+		annotation SummarizationSetBy = User
+
+	column Sd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0c599711-74e8-5d1a-9bee-877af991bc39
+		summarizeBy: none
+		sourceColumn: Sd
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f9dd437-b3b5-5835-83ea-b3da4ed5abeb
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column Laps
+		dataType: int64
+		formatString: 0
+		lineageTag: 3142e640-5f45-52cd-93d2-75dbce58e48f
+		summarizeBy: none
+		sourceColumn: Laps
+
+		annotation SummarizationSetBy = User
+
+	column MedianR2
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d088b70b-6e9b-5620-a3bf-5db8881d7900
+		summarizeBy: none
+		sourceColumn: MedianR2
+
+		annotation SummarizationSetBy = User
+
+	column CI_Low
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1ef3aaa0-9a83-522a-8027-505ba298e684
+		summarizeBy: none
+		sourceColumn: CI_Low
+
+		annotation SummarizationSetBy = User
+
+	column CI_High
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 37a6a9d7-c570-52f1-9813-ef5fd501e4b7
+		summarizeBy: none
+		sourceColumn: CI_High
+
+		annotation SummarizationSetBy = User
+
+	column VsFieldPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c1a4d1fb-3284-57f0-b958-15ae05983d77
+		summarizeBy: none
+		sourceColumn: VsFieldPct
+
+		annotation SummarizationSetBy = User
+
+	partition fact_tyre_deg_season = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_tyre_deg_season.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"Compound", type text}, {"DegPerLap", type number}, {"Mean", type number}, {"Sd", type number}, {"Races", Int64.Type}, {"Laps", Int64.Type}, {"MedianR2", type number}, {"CI_Low", type number}, {"CI_High", type number}, {"VsFieldPct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,18 @@
+# never ship secrets
+.f1creds.env
+_creds.py
+.pitwall.env
+*.env
+# large or not needed in the server image
+f1cache/
+output/
+powerbi/PitWall.*
+powerbi/**/.pbi/
+data/raw/live/
+__pycache__/
+**/__pycache__/
+*.ipynb
+0*.py
+probe.py
+.claude/
+.git/

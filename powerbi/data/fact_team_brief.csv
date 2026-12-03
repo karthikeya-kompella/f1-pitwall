@@ -1,0 +1,69 @@
+RaceKey,TeamKey,Brief,Headline,StrategyCall,KeyLever
+202623,alpine,"Expected 3.6 pts (P10 1 / P90 7); podium 0%, both cars in points 38%.
+Best case: Cool (-8°C track) (3.9 pts). Worst case: Rain (2.1 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.17% per +10°C (cooler helps).
+Championship: P6, live fight with Racing Bulls; chance to hold P6: 100%.","Expected 3.6 pts (P10 1 / P90 7); podium 0%, both cars in points 38%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,aston_martin,"Expected 0.0 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.
+Best case: Rain (4.2 pts). Worst case: Cool (-8°C track) (0.0 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts -0.10% per +10°C (heat helps).
+Reliability risk: 48% finish rate this season - protect the car.
+Championship: P10, live fight with Haas, Audi, Williams, Cadillac; chance to hold P10: 100%.","Expected 0.0 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,audi,"Expected 1.0 pts (P10 0 / P90 3); podium 0%, both cars in points 4%.
+Best case: Hot (+8°C track) (1.4 pts). Worst case: Cool (-8°C track) (0.7 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.08% per +10°C (cooler helps).
+Championship: P8, live fight with Haas, Williams, Aston Martin, Cadillac; chance to hold P8: 84%.","Expected 1.0 pts (P10 0 / P90 3); podium 0%, both cars in points 4%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,cadillac,"Expected 0.0 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.
+Best case: Rain (0.0 pts). Worst case: Hot (+8°C track) (0.0 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.01% per +10°C (cooler helps).
+Reliability risk: 66% finish rate this season - protect the car.
+Championship: P11, live fight with Haas, Audi, Williams, Aston Martin; chance to hold P11: 100%.","Expected 0.0 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,ferrari,"Expected 23.0 pts (P10 12 / P90 33); podium 70%, both cars in points 79%.
+Best case: Hot (+8°C track) (23.3 pts). Worst case: Rain (17.9 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts -0.03% per +10°C (heat helps).","Expected 23.0 pts (P10 12 / P90 33); podium 70%, both cars in points 79%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,haas,"Expected 0.1 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.
+Best case: Rain (0.6 pts). Worst case: Hot (+8°C track) (0.1 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.16% per +10°C (cooler helps).
+Reliability risk: 86% finish rate this season - protect the car.
+Championship: P7, live fight with Audi, Williams, Aston Martin, Cadillac; chance to hold P7: 84%.","Expected 0.1 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,mclaren,"Expected 17.3 pts (P10 10 / P90 25); podium 26%, both cars in points 76%.
+Best case: Rain (22.4 pts). Worst case: Cool (-8°C track) (16.1 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts -0.07% per +10°C (heat helps).
+Championship: P4, live fight with Red Bull; chance to hold P4: 69%.","Expected 17.3 pts (P10 10 / P90 25); podium 26%, both cars in points 76%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,mercedes,"Expected 33.4 pts (P10 25 / P90 43); podium 96%, both cars in points 81%.
+Best case: Cool (-8°C track) (35.0 pts). Worst case: Rain (27.5 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.06% per +10°C (cooler helps).","Expected 33.4 pts (P10 25 / P90 43); podium 96%, both cars in points 81%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,rb,"Expected 2.9 pts (P10 0 / P90 6); podium 0%, both cars in points 13%.
+Best case: Rain (3.8 pts). Worst case: Safety car (2.7 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.13% per +10°C (cooler helps).
+Championship: P5, live fight with Alpine; chance to hold P5: 100%.","Expected 2.9 pts (P10 0 / P90 6); podium 0%, both cars in points 13%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,red_bull,"Expected 19.7 pts (P10 8 / P90 26); podium 70%, both cars in points 74%.
+Best case: Rain (21.2 pts). Worst case: Cool (-8°C track) (19.4 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts -0.02% per +10°C (heat helps).
+Championship: P3, live fight with McLaren; chance to hold P3: 69%.","Expected 19.7 pts (P10 8 / P90 26); podium 70%, both cars in points 74%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."
+202623,williams,"Expected 0.0 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.
+Best case: Safety car (0.1 pts). Worst case: Hot (+8°C track) (0.0 pts).
+Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race.
+Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.
+Expected track 32°C; team pace shifts +0.31% per +10°C (cooler helps).
+Reliability risk: 84% finish rate this season - protect the car.
+Championship: P9, live fight with Haas, Audi, Aston Martin, Cadillac; chance to hold P9: 100%.","Expected 0.0 pts (P10 0 / P90 0); podium 0%, both cars in points 0%.",Strategy: 1-stop M-H (pit L20-L26) maximises the average; 2-stop M-H-M protects the worst case.,"Qualifying is the lever: grid-to-finish correlation here is 0.76, so track position decides the race."

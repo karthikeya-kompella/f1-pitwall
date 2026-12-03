@@ -1,0 +1,156 @@
+table fact_team_season
+	lineageTag: 5d3663c8-324b-5f2f-9a42-0ab0c1763ade
+
+	column TeamKey
+		dataType: string
+		lineageTag: ac5361d1-d654-515c-859c-af3512d1644f
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 50c4b9a7-690a-5750-a754-f3b7de3342c9
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = User
+
+	column EntrantName
+		dataType: string
+		lineageTag: ccc94d04-2fbe-5c12-8810-03069a0197db
+		summarizeBy: none
+		sourceColumn: EntrantName
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 66d84f31-b8e0-5652-b6e0-bfe2504e1165
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column Starts
+		dataType: int64
+		formatString: 0
+		lineageTag: ab70029e-0398-5084-942b-62d68c96d518
+		summarizeBy: none
+		sourceColumn: Starts
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b7e1b4f2-cf0f-5246-8904-14f2abeffe56
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column Wins
+		dataType: int64
+		formatString: 0
+		lineageTag: d58b8117-2334-5c9f-ad95-646c12bff643
+		summarizeBy: none
+		sourceColumn: Wins
+
+		annotation SummarizationSetBy = User
+
+	column Podiums
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ab7635e-90b5-5dbd-adfc-afc2cbb3a479
+		summarizeBy: none
+		sourceColumn: Podiums
+
+		annotation SummarizationSetBy = User
+
+	column Poles
+		dataType: int64
+		formatString: 0
+		lineageTag: 75c95d57-c5cb-540c-ac30-3ab69d3d5bd7
+		summarizeBy: none
+		sourceColumn: Poles
+
+		annotation SummarizationSetBy = User
+
+	column DNFs
+		dataType: int64
+		formatString: 0
+		lineageTag: 69ddefbd-7b92-54b0-be27-0d8bd6945bb0
+		summarizeBy: none
+		sourceColumn: DNFs
+
+		annotation SummarizationSetBy = User
+
+	column BestFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9b2b6263-e997-56de-b562-9ac4f7669c3b
+		summarizeBy: none
+		sourceColumn: BestFinish
+
+		annotation SummarizationSetBy = User
+
+	column FastestLaps
+		dataType: int64
+		formatString: 0
+		lineageTag: 35214386-6981-58dc-b075-d4e31e5a3573
+		summarizeBy: none
+		sourceColumn: FastestLaps
+
+		annotation SummarizationSetBy = User
+
+	column ChampionshipPos
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 782d19a9-192a-5499-9598-f9da0b46c912
+		summarizeBy: none
+		sourceColumn: ChampionshipPos
+
+		annotation SummarizationSetBy = User
+
+	column ConstructorsTitle
+		dataType: int64
+		formatString: 0
+		lineageTag: 4cdb0bf4-5532-5187-a5cd-5d6e3152a26a
+		summarizeBy: none
+		sourceColumn: ConstructorsTitle
+
+		annotation SummarizationSetBy = User
+
+	column DriversTitle
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 458e6ef8-35c4-5c3e-bc50-4f93ae58350b
+		summarizeBy: none
+		sourceColumn: DriversTitle
+
+		annotation SummarizationSetBy = User
+
+	column Era
+		dataType: string
+		lineageTag: 8830055c-b94a-5503-8602-5c8cc758b2a0
+		summarizeBy: none
+		sourceColumn: Era
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_season = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_season.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"Season", Int64.Type}, {"EntrantName", type text}, {"Races", Int64.Type}, {"Starts", Int64.Type}, {"Points", type number}, {"Wins", Int64.Type}, {"Podiums", Int64.Type}, {"Poles", Int64.Type}, {"DNFs", Int64.Type}, {"BestFinish", type number}, {"FastestLaps", Int64.Type}, {"ChampionshipPos", type number}, {"ConstructorsTitle", Int64.Type}, {"DriversTitle", type number}, {"Era", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

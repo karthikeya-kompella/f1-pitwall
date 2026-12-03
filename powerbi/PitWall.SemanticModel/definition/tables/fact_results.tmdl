@@ -1,0 +1,207 @@
+table fact_results
+	lineageTag: 68df4e70-283c-50b9-8196-573a7d206c0c
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: b23f8394-5cef-5f62-a8b3-04a8bf952fd3
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: a5da4a9e-4233-56a5-b53f-b6f9d592397c
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = User
+
+	column DriverId
+		dataType: string
+		lineageTag: 027cc3cd-8c0e-5826-b826-e30f0d1d79fb
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column ConstructorId
+		dataType: string
+		lineageTag: 23ced30f-ef2f-5407-97d1-a9bc956d3d53
+		summarizeBy: none
+		sourceColumn: ConstructorId
+
+		annotation SummarizationSetBy = User
+
+	column ConstructorName
+		dataType: string
+		lineageTag: 271f961a-a96e-54b2-b2f2-16c577161db7
+		summarizeBy: none
+		sourceColumn: ConstructorName
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 481449ca-8bdd-5823-a6d9-5c522cb04b88
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Grid
+		dataType: int64
+		formatString: 0
+		lineageTag: 3318af8a-75c4-5dbb-9bee-073962e0d78b
+		summarizeBy: none
+		sourceColumn: Grid
+
+		annotation SummarizationSetBy = User
+
+	column Position
+		dataType: int64
+		formatString: 0
+		lineageTag: 62355fce-35c7-5452-890e-aee69c843167
+		summarizeBy: none
+		sourceColumn: Position
+
+		annotation SummarizationSetBy = User
+
+	column PositionText
+		dataType: string
+		lineageTag: ba2c40c9-83c5-5bf3-bbc9-dceb9124cb56
+		summarizeBy: none
+		sourceColumn: PositionText
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c74e2012-a570-594f-8bf6-7fed01650ab6
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column Laps
+		dataType: int64
+		formatString: 0
+		lineageTag: ec74fcb2-cab5-520f-8d7b-b0c9e547b093
+		summarizeBy: none
+		sourceColumn: Laps
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: 2750f883-2c1a-5765-93af-40deafb621e6
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	column IsClassified
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f8b674f-54f2-5222-85eb-2076fe85288b
+		summarizeBy: none
+		sourceColumn: IsClassified
+
+		annotation SummarizationSetBy = User
+
+	column IsWin
+		dataType: int64
+		formatString: 0
+		lineageTag: 14542eca-d87a-522b-a5f2-440ee6a8df7c
+		summarizeBy: none
+		sourceColumn: IsWin
+
+		annotation SummarizationSetBy = User
+
+	column IsPodium
+		dataType: int64
+		formatString: 0
+		lineageTag: a27375c1-662f-585f-9e1a-ae82de56264b
+		summarizeBy: none
+		sourceColumn: IsPodium
+
+		annotation SummarizationSetBy = User
+
+	column IsPole
+		dataType: int64
+		formatString: 0
+		lineageTag: 8449d9df-20ba-5083-b92b-134735566048
+		summarizeBy: none
+		sourceColumn: IsPole
+
+		annotation SummarizationSetBy = User
+
+	column IsFrontRow
+		dataType: int64
+		formatString: 0
+		lineageTag: b2b8912f-a8b1-55dc-b811-b3e7dbfde2de
+		summarizeBy: none
+		sourceColumn: IsFrontRow
+
+		annotation SummarizationSetBy = User
+
+	column IsDNF
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e91464e-07d6-556e-82f0-128d15b4d2fa
+		summarizeBy: none
+		sourceColumn: IsDNF
+
+		annotation SummarizationSetBy = User
+
+	column IsStart
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c48048b-fb57-5272-bbfb-648c4c3c53fe
+		summarizeBy: none
+		sourceColumn: IsStart
+
+		annotation SummarizationSetBy = User
+
+	column IsPointsFinish
+		dataType: int64
+		formatString: 0
+		lineageTag: ff304284-c1fc-56a9-bf74-7e902b0c0af0
+		summarizeBy: none
+		sourceColumn: IsPointsFinish
+
+		annotation SummarizationSetBy = User
+
+	column PositionsGained
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 97bac035-dff2-51ec-a6d6-bcbe4d7fcd48
+		summarizeBy: none
+		sourceColumn: PositionsGained
+
+		annotation SummarizationSetBy = User
+
+	column IsFastestLap
+		dataType: int64
+		formatString: 0
+		lineageTag: ac87940e-1877-5bd3-bcf0-256fb80d9930
+		summarizeBy: none
+		sourceColumn: IsFastestLap
+
+		annotation SummarizationSetBy = User
+
+	partition fact_results = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_results.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"Season", Int64.Type}, {"DriverId", type text}, {"ConstructorId", type text}, {"ConstructorName", type text}, {"TeamKey", type text}, {"Grid", Int64.Type}, {"Position", Int64.Type}, {"PositionText", type text}, {"Points", type number}, {"Laps", Int64.Type}, {"Status", type text}, {"IsClassified", Int64.Type}, {"IsWin", Int64.Type}, {"IsPodium", Int64.Type}, {"IsPole", Int64.Type}, {"IsFrontRow", Int64.Type}, {"IsDNF", Int64.Type}, {"IsStart", Int64.Type}, {"IsPointsFinish", Int64.Type}, {"PositionsGained", type number}, {"IsFastestLap", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

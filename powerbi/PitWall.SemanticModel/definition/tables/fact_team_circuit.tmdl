@@ -1,0 +1,139 @@
+table fact_team_circuit
+	lineageTag: beb0d881-e81c-5dc4-a06d-896ae4ee1e28
+
+	column TeamKey
+		dataType: string
+		lineageTag: 08f96cb0-0e61-5de9-8582-48bd82cd37b6
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column CircuitId
+		dataType: string
+		lineageTag: 7894f19d-1e39-5516-8dab-25057e4d96f5
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 86284f07-a968-5d64-bd39-76bbbe237200
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column Wins
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e5c6677-9e6f-59ea-a75f-c95b8cd4eb29
+		summarizeBy: none
+		sourceColumn: Wins
+
+		annotation SummarizationSetBy = User
+
+	column Podiums
+		dataType: int64
+		formatString: 0
+		lineageTag: 3eac11ef-cab8-568a-befb-602834fa053e
+		summarizeBy: none
+		sourceColumn: Podiums
+
+		annotation SummarizationSetBy = User
+
+	column Poles
+		dataType: int64
+		formatString: 0
+		lineageTag: e2c24db3-b332-54a8-811a-d0a38ec4008a
+		summarizeBy: none
+		sourceColumn: Poles
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 22a8d3ad-728c-5acc-a86b-ecb86c528cc6
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column DNFs
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b12787d-1360-53ba-9d21-c17c4c168421
+		summarizeBy: none
+		sourceColumn: DNFs
+
+		annotation SummarizationSetBy = User
+
+	column AvgFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a90a90b7-8f53-5d16-8ad2-d90da5e9b625
+		summarizeBy: none
+		sourceColumn: AvgFinish
+
+		annotation SummarizationSetBy = User
+
+	column BestFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 21e3ee8e-d752-510a-ac33-fb940c5607af
+		summarizeBy: none
+		sourceColumn: BestFinish
+
+		annotation SummarizationSetBy = User
+
+	column LastWin
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3b092770-6164-500a-aafb-fbff9f358cc6
+		summarizeBy: none
+		sourceColumn: LastWin
+
+		annotation SummarizationSetBy = User
+
+	column ModernAvgFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 88899989-2e24-5c89-b260-0d53381d7785
+		summarizeBy: none
+		sourceColumn: ModernAvgFinish
+
+		annotation SummarizationSetBy = User
+
+	column ModernPodiums
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bc07f1d0-78d6-5a04-abb4-3e4813132f47
+		summarizeBy: none
+		sourceColumn: ModernPodiums
+
+		annotation SummarizationSetBy = User
+
+	column ModernRaces
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2234b1e7-091a-5482-97f7-a20d69b6a484
+		summarizeBy: none
+		sourceColumn: ModernRaces
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_circuit = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_circuit.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"CircuitId", type text}, {"Races", Int64.Type}, {"Wins", Int64.Type}, {"Podiums", Int64.Type}, {"Poles", Int64.Type}, {"Points", type number}, {"DNFs", Int64.Type}, {"AvgFinish", type number}, {"BestFinish", type number}, {"LastWin", type number}, {"ModernAvgFinish", type number}, {"ModernPodiums", type number}, {"ModernRaces", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

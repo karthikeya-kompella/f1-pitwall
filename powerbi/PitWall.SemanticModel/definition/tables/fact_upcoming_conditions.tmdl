@@ -1,0 +1,273 @@
+table fact_upcoming_conditions
+	lineageTag: e5aa4d0d-373f-577f-a4a8-e671cdbe73f8
+
+	column CircuitId
+		dataType: string
+		lineageTag: 4446c140-88f3-571f-9550-d0e5f3c47df6
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column HistRaces
+		dataType: int64
+		formatString: 0
+		lineageTag: fe18f6a5-e1a4-5f08-9a61-4207aa3803a4
+		summarizeBy: none
+		sourceColumn: HistRaces
+
+		annotation SummarizationSetBy = User
+
+	column AirTempExp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ba805bef-c375-56d6-ac00-12bb99da318b
+		summarizeBy: none
+		sourceColumn: AirTempExp
+
+		annotation SummarizationSetBy = User
+
+	column AirTempSD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fb60d10d-889f-5301-81ad-8cb9d29a2553
+		summarizeBy: none
+		sourceColumn: AirTempSD
+
+		annotation SummarizationSetBy = User
+
+	column TrackTempExp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 42a010dc-7c8c-53d0-844d-a53802e32a79
+		summarizeBy: none
+		sourceColumn: TrackTempExp
+
+		annotation SummarizationSetBy = User
+
+	column TrackTempSD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 20147d06-c6b3-5370-967d-eb3187fe3ee3
+		summarizeBy: none
+		sourceColumn: TrackTempSD
+
+		annotation SummarizationSetBy = User
+
+	column HumidityExp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c012f421-4975-58c6-902a-e2ad2f868d13
+		summarizeBy: none
+		sourceColumn: HumidityExp
+
+		annotation SummarizationSetBy = User
+
+	column WindExp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0a093c3b-65fb-5abc-8e95-4f8e9612a431
+		summarizeBy: none
+		sourceColumn: WindExp
+
+		annotation SummarizationSetBy = User
+
+	column RainProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: be0ff278-fd8f-5746-8d1e-f8bed434d0a6
+		summarizeBy: none
+		sourceColumn: RainProb
+
+		annotation SummarizationSetBy = User
+
+	column SCProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 220c5e7e-5903-5a57-a990-c6966d7c0bed
+		summarizeBy: none
+		sourceColumn: SCProb
+
+		annotation SummarizationSetBy = User
+
+	column Laps
+		dataType: int64
+		formatString: 0
+		lineageTag: 91e23149-203b-5b65-b0d3-c9fbf0d23bd5
+		summarizeBy: none
+		sourceColumn: Laps
+
+		annotation SummarizationSetBy = User
+
+	column PitLaneTime
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2f86a1cb-5535-541e-bca5-f5656022744d
+		summarizeBy: none
+		sourceColumn: PitLaneTime
+
+		annotation SummarizationSetBy = User
+
+	column CompoundsObserved
+		dataType: string
+		lineageTag: d5b6eac9-8305-5918-b9bd-2ac0800f3217
+		summarizeBy: none
+		sourceColumn: CompoundsObserved
+
+		annotation SummarizationSetBy = User
+
+	column Offset_SOFT
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3df835da-708c-5998-a8ba-a50c55171ed4
+		summarizeBy: none
+		sourceColumn: Offset_SOFT
+
+		annotation SummarizationSetBy = User
+
+	column Deg_SOFT
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 00322628-aab4-5c32-a4ec-53ca58085301
+		summarizeBy: none
+		sourceColumn: Deg_SOFT
+
+		annotation SummarizationSetBy = User
+
+	column DegSE_SOFT
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a28eff64-5d9c-599e-817b-bf76c2c92a43
+		summarizeBy: none
+		sourceColumn: DegSE_SOFT
+
+		annotation SummarizationSetBy = User
+
+	column Offset_MEDIUM
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 82e98387-6f3e-5a30-abda-e95a377b480c
+		summarizeBy: none
+		sourceColumn: Offset_MEDIUM
+
+		annotation SummarizationSetBy = User
+
+	column Deg_MEDIUM
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c520bade-8855-5685-88ea-435ca46f7b35
+		summarizeBy: none
+		sourceColumn: Deg_MEDIUM
+
+		annotation SummarizationSetBy = User
+
+	column DegSE_MEDIUM
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 719b7570-95af-5b45-8a33-c0d9ae772788
+		summarizeBy: none
+		sourceColumn: DegSE_MEDIUM
+
+		annotation SummarizationSetBy = User
+
+	column Offset_HARD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b4331da0-1a96-5189-b4d2-b95c373aa42e
+		summarizeBy: none
+		sourceColumn: Offset_HARD
+
+		annotation SummarizationSetBy = User
+
+	column Deg_HARD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5384d83a-d41a-5ae3-a2da-725f0d67de9b
+		summarizeBy: none
+		sourceColumn: Deg_HARD
+
+		annotation SummarizationSetBy = User
+
+	column DegSE_HARD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7b22b73a-30a8-5ed5-812a-bf23f6ec2929
+		summarizeBy: none
+		sourceColumn: DegSE_HARD
+
+		annotation SummarizationSetBy = User
+
+	column PitLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 64fc3907-674d-54c8-8b23-469ffd303493
+		summarizeBy: none
+		sourceColumn: PitLoss
+
+		annotation SummarizationSetBy = User
+
+	column BaseLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6097f904-0c95-58be-b7e6-baceea7cdb87
+		summarizeBy: none
+		sourceColumn: BaseLap
+
+		annotation SummarizationSetBy = User
+
+	column ModelYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 38561bb2-393a-5be7-8114-5ea847515470
+		summarizeBy: none
+		sourceColumn: ModelYear
+
+		annotation SummarizationSetBy = User
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 1fc142fa-c965-5258-a786-810eb8ade7be
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column ClusterName
+		dataType: string
+		lineageTag: d79feb65-c9dc-5678-8149-2e447b6644e8
+		summarizeBy: none
+		sourceColumn: ClusterName
+
+		annotation SummarizationSetBy = User
+
+	column GridFinishRho
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d954add2-b1ea-57d8-b56d-fa668e52197a
+		summarizeBy: none
+		sourceColumn: GridFinishRho
+
+		annotation SummarizationSetBy = User
+
+	column TrafficSecPerGridSlot
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d6108e46-8bee-5b87-a31e-ba2d93882c15
+		summarizeBy: none
+		sourceColumn: TrafficSecPerGridSlot
+
+		annotation SummarizationSetBy = User
+
+	partition fact_upcoming_conditions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_upcoming_conditions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"CircuitId", type text}, {"HistRaces", Int64.Type}, {"AirTempExp", type number}, {"AirTempSD", type number}, {"TrackTempExp", type number}, {"TrackTempSD", type number}, {"HumidityExp", type number}, {"WindExp", type number}, {"RainProb", type number}, {"SCProb", type number}, {"Laps", Int64.Type}, {"PitLaneTime", type number}, {"CompoundsObserved", type text}, {"Offset_SOFT", type number}, {"Deg_SOFT", type number}, {"DegSE_SOFT", type number}, {"Offset_MEDIUM", type number}, {"Deg_MEDIUM", type number}, {"DegSE_MEDIUM", type number}, {"Offset_HARD", type number}, {"Deg_HARD", type number}, {"DegSE_HARD", type number}, {"PitLoss", type number}, {"BaseLap", type number}, {"ModelYear", Int64.Type}, {"RaceKey", Int64.Type}, {"ClusterName", type text}, {"GridFinishRho", type number}, {"TrafficSecPerGridSlot", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

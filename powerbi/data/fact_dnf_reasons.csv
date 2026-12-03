@@ -1,0 +1,551 @@
+TeamKey,Reason,Count
+alpine,+8 Laps,1
+alpine,Accident,41
+alpine,Alternator,1
+alpine,Battery,3
+alpine,Brakes,19
+alpine,Broken wing,2
+alpine,Chassis,1
+alpine,Clutch,13
+alpine,Collision,68
+alpine,Collision damage,5
+alpine,Damage,1
+alpine,Disqualified,10
+alpine,Distributor,2
+alpine,Driveshaft,3
+alpine,ERS,2
+alpine,Electrical,13
+alpine,Electronics,2
+alpine,Engine,100
+alpine,Exhaust,1
+alpine,Front wing,1
+alpine,Fuel,1
+alpine,Fuel pressure,3
+alpine,Fuel pump,2
+alpine,Fuel system,3
+alpine,Gearbox,35
+alpine,Halfshaft,1
+alpine,Handling,2
+alpine,Heat shield fire,2
+alpine,Hydraulics,7
+alpine,Ignition,2
+alpine,Injection,4
+alpine,Mechanical,3
+alpine,Not classified,5
+alpine,Oil leak,2
+alpine,Oil pressure,2
+alpine,Out of fuel,2
+alpine,Overheating,6
+alpine,Physical,3
+alpine,Pneumatics,1
+alpine,Power Unit,4
+alpine,Power loss,2
+alpine,Puncture,2
+alpine,Radiator,1
+alpine,Rear wing,2
+alpine,Retired (unspecified),28
+alpine,Spark plugs,1
+alpine,Spun off,71
+alpine,Steering,1
+alpine,Suspension,23
+alpine,Throttle,2
+alpine,Transmission,21
+alpine,Turbo,28
+alpine,Tyre,4
+alpine,Water leak,2
+alpine,Water pressure,1
+alpine,Water pump,1
+alpine,Wheel,3
+alpine,Wheel bearing,3
+aston_martin,Accident,35
+aston_martin,Brakes,9
+aston_martin,Broken wing,1
+aston_martin,Clutch,6
+aston_martin,Collision,67
+aston_martin,Collision damage,4
+aston_martin,Differential,2
+aston_martin,Disqualified,6
+aston_martin,Driveshaft,3
+aston_martin,Electrical,16
+aston_martin,Engine,47
+aston_martin,Front wing,2
+aston_martin,Fuel system,1
+aston_martin,Gearbox,28
+aston_martin,Halfshaft,1
+aston_martin,Handling,1
+aston_martin,Heat shield fire,1
+aston_martin,Hydraulics,16
+aston_martin,Ignition,1
+aston_martin,Injury,2
+aston_martin,Lapped,1
+aston_martin,Mechanical,3
+aston_martin,Oil leak,3
+aston_martin,Oil line,1
+aston_martin,Oil pressure,1
+aston_martin,Out of fuel,1
+aston_martin,Overheating,1
+aston_martin,Physical,1
+aston_martin,Puncture,1
+aston_martin,Refuelling,1
+aston_martin,Retired (unspecified),37
+aston_martin,Seat,1
+aston_martin,Spun off,46
+aston_martin,Steering,3
+aston_martin,Suspension,9
+aston_martin,Throttle,4
+aston_martin,Transmission,12
+aston_martin,Tyre,1
+aston_martin,Water leak,1
+aston_martin,Wheel bearing,3
+aston_martin,Wheel nut,2
+audi,Accident,44
+audi,Alternator,1
+audi,Brakes,10
+audi,Chassis,2
+audi,Clutch,3
+audi,Collision,77
+audi,Collision damage,4
+audi,Cooling system,1
+audi,Differential,1
+audi,Disqualified,6
+audi,Driveshaft,3
+audi,Electrical,18
+audi,Electronics,1
+audi,Engine,70
+audi,Engine fire,1
+audi,Exhaust,3
+audi,Fuel system,4
+audi,Gearbox,32
+audi,Halfshaft,5
+audi,Handling,4
+audi,Heat shield fire,1
+audi,Hydraulics,7
+audi,Ignition,2
+audi,Injection,1
+audi,Magneto,1
+audi,Mechanical,2
+audi,Not classified,2
+audi,Oil leak,3
+audi,Oil pressure,1
+audi,Out of fuel,4
+audi,Overheating,2
+audi,Physical,1
+audi,Power Unit,2
+audi,Power loss,2
+audi,Puncture,3
+audi,Radiator,2
+audi,Retired (unspecified),25
+audi,Spun off,47
+audi,Steering,3
+audi,Supercharger,1
+audi,Suspension,10
+audi,Technical,1
+audi,Throttle,5
+audi,Transmission,11
+audi,Turbo,8
+audi,Tyre,2
+audi,Vibrations,1
+audi,Water leak,1
+audi,Water pressure,1
+audi,Wheel,3
+audi,Wheel nut,1
+cadillac,Retired (unspecified),15
+ferrari,Accident,87
+ferrari,Alternator,4
+ferrari,Axle,2
+ferrari,Battery,4
+ferrari,Brake duct,1
+ferrari,Brakes,11
+ferrari,Broken wing,2
+ferrari,Clutch,16
+ferrari,Collision,54
+ferrari,Collision damage,4
+ferrari,Differential,3
+ferrari,Disqualified,10
+ferrari,Electrical,20
+ferrari,Electronics,3
+ferrari,Engine,147
+ferrari,Exhaust,1
+ferrari,Fire,1
+ferrari,Fuel leak,2
+ferrari,Fuel pressure,2
+ferrari,Fuel pump,5
+ferrari,Fuel system,12
+ferrari,Gearbox,41
+ferrari,Halfshaft,6
+ferrari,Handling,3
+ferrari,Hydraulics,8
+ferrari,Ignition,12
+ferrari,Injection,5
+ferrari,Injured,1
+ferrari,Injury,1
+ferrari,Magneto,4
+ferrari,Mechanical,1
+ferrari,Not classified,4
+ferrari,Oil leak,6
+ferrari,Oil pressure,8
+ferrari,Oil pump,2
+ferrari,Overheating,2
+ferrari,Power Unit,3
+ferrari,Power loss,2
+ferrari,Puncture,4
+ferrari,Radiator,2
+ferrari,Retired (unspecified),15
+ferrari,Spark plugs,1
+ferrari,Spun off,34
+ferrari,Steering,1
+ferrari,Suspension,30
+ferrari,Throttle,2
+ferrari,Transmission,24
+ferrari,Turbo,19
+ferrari,Tyre,7
+ferrari,Undertray,1
+ferrari,Water leak,1
+ferrari,Water pump,1
+ferrari,Wheel,8
+ferrari,Wheel bearing,2
+haas,Accident,6
+haas,Brakes,5
+haas,Collision,14
+haas,Collision damage,4
+haas,Disqualified,3
+haas,Electrical,1
+haas,Engine,3
+haas,Hydraulics,3
+haas,Illness,1
+haas,Oil leak,1
+haas,Power Unit,3
+haas,Retired (unspecified),21
+haas,Suspension,1
+haas,Water leak,1
+haas,Water pressure,2
+haas,Wheel,3
+haas,Wheel nut,2
+mclaren,+9 Laps,1
+mclaren,Accident,54
+mclaren,Alternator,1
+mclaren,Brakes,11
+mclaren,Clutch,5
+mclaren,Collision,65
+mclaren,Collision damage,5
+mclaren,Differential,1
+mclaren,Disqualified,15
+mclaren,Distributor,2
+mclaren,Driveshaft,3
+mclaren,ERS,1
+mclaren,Electrical,22
+mclaren,Engine,117
+mclaren,Exhaust,2
+mclaren,Fuel leak,5
+mclaren,Fuel pressure,4
+mclaren,Fuel pump,4
+mclaren,Fuel system,2
+mclaren,Gearbox,35
+mclaren,Handling,4
+mclaren,Heat shield fire,1
+mclaren,Hydraulics,8
+mclaren,Ignition,5
+mclaren,Injection,2
+mclaren,Not classified,3
+mclaren,Oil leak,3
+mclaren,Oil pressure,1
+mclaren,Overheating,3
+mclaren,Pneumatics,2
+mclaren,Power Unit,5
+mclaren,Power loss,3
+mclaren,Puncture,2
+mclaren,Radiator,1
+mclaren,Rear wing,2
+mclaren,Retired (unspecified),13
+mclaren,Spun off,45
+mclaren,Stalled,1
+mclaren,Steering,1
+mclaren,Suspension,15
+mclaren,Throttle,8
+mclaren,Transmission,12
+mclaren,Turbo,2
+mclaren,Tyre,2
+mclaren,Vibrations,1
+mclaren,Water leak,1
+mclaren,Water pump,1
+mclaren,Wheel,3
+mclaren,Wheel bearing,2
+mclaren,Wheel nut,1
+mercedes,+1 Lap,1
+mercedes,+11 Laps,1
+mercedes,+2 Laps,1
+mercedes,+4 Laps,1
+mercedes,Accident,56
+mercedes,Alternator,2
+mercedes,Axle,1
+mercedes,Brakes,15
+mercedes,Broken wing,1
+mercedes,Chassis,1
+mercedes,Clutch,13
+mercedes,Collision,61
+mercedes,Collision damage,1
+mercedes,Damage,1
+mercedes,Differential,1
+mercedes,Disqualified,31
+mercedes,Electrical,17
+mercedes,Engine,131
+mercedes,Exhaust,1
+mercedes,Fuel,1
+mercedes,Fuel leak,3
+mercedes,Fuel pipe,1
+mercedes,Fuel pressure,2
+mercedes,Fuel pump,1
+mercedes,Fuel system,7
+mercedes,Gearbox,57
+mercedes,Halfshaft,6
+mercedes,Heat shield fire,1
+mercedes,Hydraulics,7
+mercedes,Ignition,7
+mercedes,Injection,2
+mercedes,Mechanical,4
+mercedes,Not classified,11
+mercedes,Oil leak,8
+mercedes,Oil pressure,1
+mercedes,Out of fuel,1
+mercedes,Overheating,5
+mercedes,Power Unit,3
+mercedes,Puncture,4
+mercedes,Rear wing,2
+mercedes,Retired (unspecified),14
+mercedes,Spun off,69
+mercedes,Steering,1
+mercedes,Suspension,16
+mercedes,Technical,1
+mercedes,Throttle,12
+mercedes,Transmission,14
+mercedes,Turbo,2
+mercedes,Tyre,1
+mercedes,Water leak,1
+mercedes,Wheel,4
+mercedes,Wheel bearing,1
+mercedes,Wheel nut,2
+rb,+11 Laps,1
+rb,Accident,34
+rb,Alternator,2
+rb,Battery,3
+rb,Brakes,11
+rb,Chassis,3
+rb,Clutch,10
+rb,Collision,62
+rb,Collision damage,5
+rb,Differential,5
+rb,Disqualified,1
+rb,Driveshaft,1
+rb,Drivetrain,1
+rb,Electrical,19
+rb,Engine,73
+rb,Exhaust,1
+rb,Fire,1
+rb,Fuel pump,2
+rb,Fuel rig,1
+rb,Fuel system,3
+rb,Gearbox,61
+rb,Halfshaft,2
+rb,Handling,1
+rb,Hydraulics,15
+rb,Mechanical,3
+rb,Not classified,3
+rb,Oil leak,3
+rb,Oil pressure,1
+rb,Out of fuel,2
+rb,Overheating,3
+rb,Physical,2
+rb,Power Unit,9
+rb,Power loss,1
+rb,Puncture,5
+rb,Radiator,2
+rb,Rear wing,1
+rb,Retired (unspecified),26
+rb,Safety belt,1
+rb,Spun off,66
+rb,Steering,4
+rb,Suspension,19
+rb,Throttle,4
+rb,Transmission,8
+rb,Turbo,11
+rb,Tyre,2
+rb,Undertray,1
+rb,Underweight,1
+rb,Water pressure,1
+rb,Wheel,7
+red_bull,Accident,24
+red_bull,Alternator,2
+red_bull,Battery,1
+red_bull,Brakes,10
+red_bull,Clutch,2
+red_bull,Collision,34
+red_bull,Collision damage,4
+red_bull,Disqualified,2
+red_bull,Driveshaft,5
+red_bull,Electrical,5
+red_bull,Electronics,1
+red_bull,Engine,36
+red_bull,Exhaust,1
+red_bull,Fuel leak,1
+red_bull,Fuel pressure,2
+red_bull,Fuel rig,1
+red_bull,Gearbox,31
+red_bull,Halfshaft,1
+red_bull,Hydraulics,18
+red_bull,Launch control,1
+red_bull,Oil leak,1
+red_bull,Oil pressure,1
+red_bull,Overheating,2
+red_bull,Power Unit,4
+red_bull,Power loss,1
+red_bull,Puncture,3
+red_bull,Radiator,1
+red_bull,Rear wing,1
+red_bull,Retired (unspecified),15
+red_bull,Spun off,17
+red_bull,Steering,2
+red_bull,Suspension,12
+red_bull,Technical,1
+red_bull,Throttle,2
+red_bull,Transmission,12
+red_bull,Turbo,1
+red_bull,Water leak,1
+red_bull,Wheel,2
+williams,+12 Laps,1
+williams,+26 Laps,1
+williams,Accident,41
+williams,Brakes,14
+williams,Chassis,2
+williams,Clutch,5
+williams,Collision,68
+williams,Collision damage,4
+williams,Debris,1
+williams,Differential,3
+williams,Disqualified,7
+williams,Distributor,1
+williams,Driver unwell,1
+williams,Driveshaft,1
+williams,Electrical,17
+williams,Electronics,1
+williams,Engine,71
+williams,Engine misfire,1
+williams,Excluded,1
+williams,Exhaust,5
+williams,Front wing,1
+williams,Fuel,1
+williams,Fuel pressure,2
+williams,Fuel pump,1
+williams,Fuel system,7
+williams,Gearbox,33
+williams,Halfshaft,2
+williams,Handling,4
+williams,Hydraulics,9
+williams,Ignition,1
+williams,Lapped,1
+williams,Mechanical,1
+williams,Not classified,2
+williams,Oil leak,4
+williams,Oil pressure,2
+williams,Out of fuel,1
+williams,Overheating,3
+williams,Puncture,2
+williams,Radiator,3
+williams,Retired (unspecified),38
+williams,Spun off,44
+williams,Steering,1
+williams,Suspension,7
+williams,Throttle,2
+williams,Transmission,9
+williams,Turbo,7
+williams,Tyre,6
+williams,Undertray,1
+williams,Vibrations,1
+williams,Water leak,2
+williams,Water pump,2
+williams,Wheel,6
+williams,Wheel rim,1
+,+10 Laps,2
+,+11 Laps,2
+,+12 Laps,1
+,+14 Laps,1
+,+17 Laps,1
+,+3 Laps,1
+,+42 Laps,1
+,+6 Laps,1
+,+7 Laps,3
+,+8 Laps,2
+,+9 Laps,2
+,Accident,525
+,Alternator,13
+,Axle,15
+,Battery,4
+,Brakes,115
+,Broken wing,4
+,CV joint,1
+,Chassis,20
+,Clutch,127
+,Collision,215
+,Collision damage,1
+,Crankshaft,1
+,Differential,40
+,Disqualified,59
+,Distributor,7
+,Driver Seat,1
+,Driver unwell,8
+,Driveshaft,4
+,Drivetrain,1
+,Electrical,147
+,Electronics,2
+,Engine,1060
+,Excluded,7
+,Exhaust,12
+,Eye injury,1
+,Fatal accident,2
+,Fuel,1
+,Fuel leak,38
+,Fuel pipe,1
+,Fuel pressure,14
+,Fuel pump,45
+,Fuel system,98
+,Gearbox,410
+,Halfshaft,72
+,Handling,35
+,Heat shield fire,12
+,Hydraulics,31
+,Ignition,88
+,Injection,19
+,Injury,1
+,Magneto,16
+,Mechanical,10
+,Not classified,141
+,Oil leak,88
+,Oil line,1
+,Oil pipe,11
+,Oil pressure,59
+,Oil pump,12
+,Out of fuel,10
+,Overheating,100
+,Physical,23
+,Pneumatics,1
+,Power Unit,1
+,Power loss,2
+,Puncture,10
+,Radiator,30
+,Retired (unspecified),44
+,Spark plugs,1
+,Spun off,311
+,Stalled,1
+,Steering,28
+,Supercharger,4
+,Suspension,264
+,Throttle,64
+,Track rod,1
+,Transmission,186
+,Turbo,64
+,Tyre,26
+,Vibrations,4
+,Water leak,21
+,Water pipe,3
+,Water pump,2
+,Wheel,43
+,Wheel bearing,23

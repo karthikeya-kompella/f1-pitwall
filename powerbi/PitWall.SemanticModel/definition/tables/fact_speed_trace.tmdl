@@ -1,0 +1,66 @@
+table fact_speed_trace
+	lineageTag: 4e6970aa-f9e9-58eb-86fe-0da2af174804
+
+	column Team
+		dataType: string
+		lineageTag: 1c51f1aa-2a16-53cf-854a-dfff49da4b5a
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 94e7ad02-7c63-5250-9eb6-5605d5277234
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Driver
+		dataType: string
+		lineageTag: a5ab5ad1-6a4b-5248-9ad7-cf036f85198f
+		summarizeBy: none
+		sourceColumn: Driver
+
+		annotation SummarizationSetBy = User
+
+	column Distance
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1d903366-2261-50fb-88e5-5b860afd41f3
+		summarizeBy: none
+		sourceColumn: Distance
+
+		annotation SummarizationSetBy = User
+
+	column Speed
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bacc6ebf-913b-5db8-92de-328d02ed9618
+		summarizeBy: none
+		sourceColumn: Speed
+
+		annotation SummarizationSetBy = User
+
+	column Throttle
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a77a9197-0b1a-5452-a92d-b9b91c447b49
+		summarizeBy: none
+		sourceColumn: Throttle
+
+		annotation SummarizationSetBy = User
+
+	partition fact_speed_trace = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_speed_trace.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Team", type text}, {"TeamKey", type text}, {"Driver", type text}, {"Distance", type number}, {"Speed", type number}, {"Throttle", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

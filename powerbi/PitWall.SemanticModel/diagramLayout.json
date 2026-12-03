@@ -1,0 +1,581 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 3072.8402263195967,
+            "y": 1466.0925135498314
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "5f4adf6c-0fa0-5f09-92a9-051905da4de2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 165.23544553775446,
+            "y": 0
+          },
+          "nodeIndex": "dim_circuit",
+          "nodeLineageTag": "32cece9f-9e7b-5873-a41f-3c0fe91302b1",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.2371425820304,
+            "y": 1701.0437300083386
+          },
+          "nodeIndex": "dim_driver",
+          "nodeLineageTag": "531b7170-f26c-512e-845a-c86e2f8d9ef8",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4301.0089724122618,
+            "y": 1504.0925135498314
+          },
+          "nodeIndex": "dim_driver_a",
+          "nodeLineageTag": "c09e7ec4-8c51-58a8-aaf4-f8e3b141d971",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4710.3985544431507,
+            "y": 1504.0925135498314
+          },
+          "nodeIndex": "dim_driver_b",
+          "nodeLineageTag": "04727d66-a959-5c76-95a7-9c3137cf4b82",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5938.5673005358158,
+            "y": 1552.0925135498314
+          },
+          "nodeIndex": "dim_metric",
+          "nodeLineageTag": "37086f10-dc18-5246-963a-19f7c2740734",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 480.7076809535838,
+            "y": 425.08225611974115
+          },
+          "nodeIndex": "dim_race",
+          "nodeLineageTag": "9b68a182-020b-5337-97b4-71d1d252b5ad",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2242.8571921559897,
+            "y": 1730.0895276168617
+          },
+          "nodeIndex": "dim_scenario",
+          "nodeLineageTag": "53f28af6-aca9-58ce-baef-56c1ec2c85f4",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 710.05610728011345
+          },
+          "nodeIndex": "dim_season",
+          "nodeLineageTag": "304366f0-2d1f-5061-ad04-1a835fd8d526",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1174.6575011894902,
+            "y": 1472.1019046677002
+          },
+          "nodeIndex": "dim_team",
+          "nodeLineageTag": "71907d8f-8ac7-5ad7-93a7-5d38038f42d7",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2536.1189615522894,
+            "y": 1594.9591858840581
+          },
+          "nodeIndex": "dim_upcoming_race",
+          "nodeLineageTag": "e3dedf5d-b655-5f26-91b9-637e9c49275a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3482.2298083504847,
+            "y": 1466.0925135498314
+          },
+          "nodeIndex": "fact_championship",
+          "nodeLineageTag": "10e952e8-70ff-579a-9bf3-11cec1f6c2ee",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1491.9273491407487,
+            "y": 1790.516224124332
+          },
+          "nodeIndex": "fact_championship_odds",
+          "nodeLineageTag": "a9a261f8-560a-5d13-ac36-7739e2bc6196",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 528.54342698343453,
+            "y": 2322.2664169071822
+          },
+          "nodeIndex": "fact_circuit_profile",
+          "nodeLineageTag": "a9a753d7-c4bd-5b9e-b506-637d0dff98cb",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 957.52203799599431,
+            "y": 2455.1027709799223
+          },
+          "nodeIndex": "fact_corner_loss",
+          "nodeLineageTag": "725abc8d-dc7d-58ef-b12e-25df0f467f46",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5119.7881364740388,
+            "y": 1504.0925135498314
+          },
+          "nodeIndex": "fact_corners",
+          "nodeLineageTag": "a4876046-616f-59f7-b103-1afd048e5b52",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 891.78993707332484,
+            "y": 746.87573409475215
+          },
+          "nodeIndex": "fact_current_drivers",
+          "nodeLineageTag": "11c6bbed-fbb1-5807-b9c8-71cbf3b4f860",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1171.652884794996,
+            "y": 1846.0793939128303
+          },
+          "nodeIndex": "fact_dnf_reasons",
+          "nodeLineageTag": "eb4b0221-ec88-59c1-a3d8-325c0db632a1",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3891.6193903813733,
+            "y": 1466.0925135498314
+          },
+          "nodeIndex": "fact_driver_career",
+          "nodeLineageTag": "b3f07513-9901-5dd8-b0b8-2fc0a419e85a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 625.88958098650028,
+            "y": 1810.5075715848252
+          },
+          "nodeIndex": "fact_driver_champions",
+          "nodeLineageTag": "2ad1b052-bf6a-5df6-b371-c0d5fe7d0847",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2125.0367054325484,
+            "y": 1253.0072714971207
+          },
+          "nodeIndex": "fact_driver_outlook",
+          "nodeLineageTag": "8a4efcf0-5b0c-535e-bd7b-c86761ceca5b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 1786.2597794181343
+          },
+          "nodeIndex": "fact_driver_race",
+          "nodeLineageTag": "0ee61146-407e-5199-8875-189844c85b99",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5529.1777185049268,
+            "y": 1516.0925135498314
+          },
+          "nodeIndex": "fact_grid_conversion",
+          "nodeLineageTag": "55298d68-2be3-5f1d-95df-fd2abdc90a1e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 822.16451223948206,
+            "y": 1246.7831241642198
+          },
+          "nodeIndex": "fact_laps",
+          "nodeLineageTag": "95abf10e-3eca-5420-8ce9-70ebd0201b6c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1680.1351239776031,
+            "y": 977.44661016997827
+          },
+          "nodeIndex": "fact_next_circuit_history",
+          "nodeLineageTag": "6b11ee9a-0b15-546b-9783-73a3d15de9a1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 411.08225611974103,
+            "y": 969.48373040046374
+          },
+          "nodeIndex": "fact_pitstops",
+          "nodeLineageTag": "f6bb7f57-a131-5d3a-9b4d-baeaf3d6a0a0",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 90.98416464148363,
+            "y": 1178.0174310277889
+          },
+          "nodeIndex": "fact_race_conditions",
+          "nodeLineageTag": "1bbeb892-193c-55a9-8177-66de71ed1cb7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 214.80732486675925,
+            "y": 2093.1404984788642
+          },
+          "nodeIndex": "fact_results",
+          "nodeLineageTag": "68df4e70-283c-50b9-8196-573a7d206c0c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1162.0599383003032,
+            "y": 2054.0205148601813
+          },
+          "nodeIndex": "fact_speed_trace",
+          "nodeLineageTag": "4e6970aa-f9e9-58eb-86fe-0da2af174804",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2663.4506442887082,
+            "y": 2072.0414420037991
+          },
+          "nodeIndex": "fact_strategy",
+          "nodeLineageTag": "eda867aa-6f64-51b3-b619-1618ca7b2a37",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1243.5718522894711,
+            "y": 540.52680540974291
+          },
+          "nodeIndex": "fact_team_brief",
+          "nodeLineageTag": "693ca70d-918c-5a1d-b4a0-705fcece32e4",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1089.3028770126396,
+            "y": 2932.1850270996633
+          },
+          "nodeIndex": "fact_team_circuit",
+          "nodeLineageTag": "beb0d881-e81c-5dc4-a06d-896ae4ee1e28",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1521.7610755236378,
+            "y": 2058.087639120366
+          },
+          "nodeIndex": "fact_team_cluster_affinity",
+          "nodeLineageTag": "e11a7f64-ef5f-5766-916e-06435920d504",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 891.81107510579682,
+            "y": 1873.1841607874412
+          },
+          "nodeIndex": "fact_team_conditions",
+          "nodeLineageTag": "203525fe-0abe-577d-baa4-6f3c26632813",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1461.3817866249981,
+            "y": 1454.0265310106602
+          },
+          "nodeIndex": "fact_team_kpi",
+          "nodeLineageTag": "23cd7399-0b80-593d-b469-6e75dbf4d1ce",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1917.4146805573171,
+            "y": 1782.404274417283
+          },
+          "nodeIndex": "fact_team_outlook",
+          "nodeLineageTag": "a1cb7b05-d521-5626-8c8c-9281bb565169",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 411.08225611974103,
+            "y": 1388.0603795214884
+          },
+          "nodeIndex": "fact_team_race",
+          "nodeLineageTag": "f3865404-2d53-5e8a-a4ce-766212ec5677",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1713.9544493128071,
+            "y": 469.60661895676515
+          },
+          "nodeIndex": "fact_team_season",
+          "nodeLineageTag": "5d3663c8-324b-5f2f-9a42-0ab0c1763ade",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1302.8721931930659,
+            "y": 941.60906152948417
+          },
+          "nodeIndex": "fact_teammate_h2h",
+          "nodeLineageTag": "0a14f586-130b-59bf-9066-c54f8efdfb14",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1713.9544493128071,
+            "y": 1305.3220182975419
+          },
+          "nodeIndex": "fact_tyre_deg_race",
+          "nodeLineageTag": "a9290c6b-5416-53ca-8ce9-15980b65323c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1419.9907527430269,
+            "y": 2455.1027709799223
+          },
+          "nodeIndex": "fact_tyre_deg_season",
+          "nodeLineageTag": "d8b14d79-2924-551a-9755-8cf9b591a8ad",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2394.7365210505732,
+            "y": 372.20232636436288
+          },
+          "nodeIndex": "fact_undercut",
+          "nodeLineageTag": "4151f2ef-9119-5445-9694-ab5947d14a61",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2131.9484200432344,
+            "y": 749.28458248410413
+          },
+          "nodeIndex": "fact_upcoming_conditions",
+          "nodeLineageTag": "e5aa4d0d-373f-577f-a4a8-e671cdbe73f8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

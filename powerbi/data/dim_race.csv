@@ -1,0 +1,1173 @@
+RaceKey,Season,Round,RaceName,RaceLabel,CircuitId,CircuitName,Locality,Country,RaceDate,Status,DaysToRace,Era
+195001,1950,1,British Grand Prix,1950 R01 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1950-05-13,Completed,,1950-60 Front-engine
+195002,1950,2,Monaco Grand Prix,1950 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1950-05-21,Completed,,1950-60 Front-engine
+195003,1950,3,Indianapolis 500,1950 R03 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1950-05-30,Completed,,1950-60 Front-engine
+195004,1950,4,Swiss Grand Prix,1950 R04 Swiss Grand Prix,bremgarten,Circuit Bremgarten,Bern,Switzerland,1950-06-04,Completed,,1950-60 Front-engine
+195005,1950,5,Belgian Grand Prix,1950 R05 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1950-06-18,Completed,,1950-60 Front-engine
+195006,1950,6,French Grand Prix,1950 R06 French Grand Prix,reims,Reims-Gueux,Reims,France,1950-07-02,Completed,,1950-60 Front-engine
+195007,1950,7,Italian Grand Prix,1950 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1950-09-03,Completed,,1950-60 Front-engine
+195101,1951,1,Swiss Grand Prix,1951 R01 Swiss Grand Prix,bremgarten,Circuit Bremgarten,Bern,Switzerland,1951-05-27,Completed,,1950-60 Front-engine
+195102,1951,2,Indianapolis 500,1951 R02 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1951-05-30,Completed,,1950-60 Front-engine
+195103,1951,3,Belgian Grand Prix,1951 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1951-06-17,Completed,,1950-60 Front-engine
+195104,1951,4,French Grand Prix,1951 R04 French Grand Prix,reims,Reims-Gueux,Reims,France,1951-07-01,Completed,,1950-60 Front-engine
+195105,1951,5,British Grand Prix,1951 R05 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1951-07-14,Completed,,1950-60 Front-engine
+195106,1951,6,German Grand Prix,1951 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1951-07-29,Completed,,1950-60 Front-engine
+195107,1951,7,Italian Grand Prix,1951 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1951-09-16,Completed,,1950-60 Front-engine
+195108,1951,8,Spanish Grand Prix,1951 R08 Spanish Grand Prix,pedralbes,Circuit de Pedralbes,Barcelona,Spain,1951-10-28,Completed,,1950-60 Front-engine
+195201,1952,1,Swiss Grand Prix,1952 R01 Swiss Grand Prix,bremgarten,Circuit Bremgarten,Bern,Switzerland,1952-05-18,Completed,,1950-60 Front-engine
+195202,1952,2,Indianapolis 500,1952 R02 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1952-05-30,Completed,,1950-60 Front-engine
+195203,1952,3,Belgian Grand Prix,1952 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1952-06-22,Completed,,1950-60 Front-engine
+195204,1952,4,French Grand Prix,1952 R04 French Grand Prix,essarts,Rouen-Les-Essarts,Rouen,France,1952-07-06,Completed,,1950-60 Front-engine
+195205,1952,5,British Grand Prix,1952 R05 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1952-07-19,Completed,,1950-60 Front-engine
+195206,1952,6,German Grand Prix,1952 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1952-08-03,Completed,,1950-60 Front-engine
+195207,1952,7,Dutch Grand Prix,1952 R07 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1952-08-17,Completed,,1950-60 Front-engine
+195208,1952,8,Italian Grand Prix,1952 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1952-09-07,Completed,,1950-60 Front-engine
+195301,1953,1,Argentine Grand Prix,1953 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1953-01-18,Completed,,1950-60 Front-engine
+195302,1953,2,Indianapolis 500,1953 R02 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1953-05-30,Completed,,1950-60 Front-engine
+195303,1953,3,Dutch Grand Prix,1953 R03 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1953-06-07,Completed,,1950-60 Front-engine
+195304,1953,4,Belgian Grand Prix,1953 R04 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1953-06-21,Completed,,1950-60 Front-engine
+195305,1953,5,French Grand Prix,1953 R05 French Grand Prix,reims,Reims-Gueux,Reims,France,1953-07-05,Completed,,1950-60 Front-engine
+195306,1953,6,British Grand Prix,1953 R06 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1953-07-18,Completed,,1950-60 Front-engine
+195307,1953,7,German Grand Prix,1953 R07 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1953-08-02,Completed,,1950-60 Front-engine
+195308,1953,8,Swiss Grand Prix,1953 R08 Swiss Grand Prix,bremgarten,Circuit Bremgarten,Bern,Switzerland,1953-08-23,Completed,,1950-60 Front-engine
+195309,1953,9,Italian Grand Prix,1953 R09 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1953-09-13,Completed,,1950-60 Front-engine
+195401,1954,1,Argentine Grand Prix,1954 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1954-01-17,Completed,,1950-60 Front-engine
+195402,1954,2,Indianapolis 500,1954 R02 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1954-05-31,Completed,,1950-60 Front-engine
+195403,1954,3,Belgian Grand Prix,1954 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1954-06-20,Completed,,1950-60 Front-engine
+195404,1954,4,French Grand Prix,1954 R04 French Grand Prix,reims,Reims-Gueux,Reims,France,1954-07-04,Completed,,1950-60 Front-engine
+195405,1954,5,British Grand Prix,1954 R05 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1954-07-17,Completed,,1950-60 Front-engine
+195406,1954,6,German Grand Prix,1954 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1954-08-01,Completed,,1950-60 Front-engine
+195407,1954,7,Swiss Grand Prix,1954 R07 Swiss Grand Prix,bremgarten,Circuit Bremgarten,Bern,Switzerland,1954-08-22,Completed,,1950-60 Front-engine
+195408,1954,8,Italian Grand Prix,1954 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1954-09-05,Completed,,1950-60 Front-engine
+195409,1954,9,Spanish Grand Prix,1954 R09 Spanish Grand Prix,pedralbes,Circuit de Pedralbes,Barcelona,Spain,1954-10-24,Completed,,1950-60 Front-engine
+195501,1955,1,Argentine Grand Prix,1955 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1955-01-16,Completed,,1950-60 Front-engine
+195502,1955,2,Monaco Grand Prix,1955 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1955-05-22,Completed,,1950-60 Front-engine
+195503,1955,3,Indianapolis 500,1955 R03 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1955-05-30,Completed,,1950-60 Front-engine
+195504,1955,4,Belgian Grand Prix,1955 R04 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1955-06-05,Completed,,1950-60 Front-engine
+195505,1955,5,Dutch Grand Prix,1955 R05 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1955-06-19,Completed,,1950-60 Front-engine
+195506,1955,6,British Grand Prix,1955 R06 British Grand Prix,aintree,Aintree,Liverpool,UK,1955-07-16,Completed,,1950-60 Front-engine
+195507,1955,7,Italian Grand Prix,1955 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1955-09-11,Completed,,1950-60 Front-engine
+195601,1956,1,Argentine Grand Prix,1956 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1956-01-22,Completed,,1950-60 Front-engine
+195602,1956,2,Monaco Grand Prix,1956 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1956-05-13,Completed,,1950-60 Front-engine
+195603,1956,3,Indianapolis 500,1956 R03 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1956-05-30,Completed,,1950-60 Front-engine
+195604,1956,4,Belgian Grand Prix,1956 R04 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1956-06-03,Completed,,1950-60 Front-engine
+195605,1956,5,French Grand Prix,1956 R05 French Grand Prix,reims,Reims-Gueux,Reims,France,1956-07-01,Completed,,1950-60 Front-engine
+195606,1956,6,British Grand Prix,1956 R06 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1956-07-14,Completed,,1950-60 Front-engine
+195607,1956,7,German Grand Prix,1956 R07 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1956-08-05,Completed,,1950-60 Front-engine
+195608,1956,8,Italian Grand Prix,1956 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1956-09-02,Completed,,1950-60 Front-engine
+195701,1957,1,Argentine Grand Prix,1957 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1957-01-13,Completed,,1950-60 Front-engine
+195702,1957,2,Monaco Grand Prix,1957 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1957-05-19,Completed,,1950-60 Front-engine
+195703,1957,3,Indianapolis 500,1957 R03 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1957-05-30,Completed,,1950-60 Front-engine
+195704,1957,4,French Grand Prix,1957 R04 French Grand Prix,essarts,Rouen-Les-Essarts,Rouen,France,1957-07-07,Completed,,1950-60 Front-engine
+195705,1957,5,British Grand Prix,1957 R05 British Grand Prix,aintree,Aintree,Liverpool,UK,1957-07-20,Completed,,1950-60 Front-engine
+195706,1957,6,German Grand Prix,1957 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1957-08-04,Completed,,1950-60 Front-engine
+195707,1957,7,Pescara Grand Prix,1957 R07 Pescara Grand Prix,pescara,Pescara Circuit,Pescara,Italy,1957-08-18,Completed,,1950-60 Front-engine
+195708,1957,8,Italian Grand Prix,1957 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1957-09-08,Completed,,1950-60 Front-engine
+195801,1958,1,Argentine Grand Prix,1958 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1958-01-19,Completed,,1950-60 Front-engine
+195802,1958,2,Monaco Grand Prix,1958 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1958-05-18,Completed,,1950-60 Front-engine
+195803,1958,3,Dutch Grand Prix,1958 R03 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1958-05-26,Completed,,1950-60 Front-engine
+195804,1958,4,Indianapolis 500,1958 R04 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1958-05-30,Completed,,1950-60 Front-engine
+195805,1958,5,Belgian Grand Prix,1958 R05 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1958-06-15,Completed,,1950-60 Front-engine
+195806,1958,6,French Grand Prix,1958 R06 French Grand Prix,reims,Reims-Gueux,Reims,France,1958-07-06,Completed,,1950-60 Front-engine
+195807,1958,7,British Grand Prix,1958 R07 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1958-07-19,Completed,,1950-60 Front-engine
+195808,1958,8,German Grand Prix,1958 R08 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1958-08-03,Completed,,1950-60 Front-engine
+195809,1958,9,Portuguese Grand Prix,1958 R09 Portuguese Grand Prix,boavista,Circuito da Boavista,Oporto,Portugal,1958-08-24,Completed,,1950-60 Front-engine
+195810,1958,10,Italian Grand Prix,1958 R10 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1958-09-07,Completed,,1950-60 Front-engine
+195811,1958,11,Moroccan Grand Prix,1958 R11 Moroccan Grand Prix,ain-diab,Ain Diab,Casablanca,Morocco,1958-10-19,Completed,,1950-60 Front-engine
+195901,1959,1,Monaco Grand Prix,1959 R01 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1959-05-10,Completed,,1950-60 Front-engine
+195902,1959,2,Indianapolis 500,1959 R02 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1959-05-30,Completed,,1950-60 Front-engine
+195903,1959,3,Dutch Grand Prix,1959 R03 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1959-05-31,Completed,,1950-60 Front-engine
+195904,1959,4,French Grand Prix,1959 R04 French Grand Prix,reims,Reims-Gueux,Reims,France,1959-07-05,Completed,,1950-60 Front-engine
+195905,1959,5,British Grand Prix,1959 R05 British Grand Prix,aintree,Aintree,Liverpool,UK,1959-07-18,Completed,,1950-60 Front-engine
+195906,1959,6,German Grand Prix,1959 R06 German Grand Prix,avus,AVUS,Berlin,Germany,1959-08-02,Completed,,1950-60 Front-engine
+195907,1959,7,Portuguese Grand Prix,1959 R07 Portuguese Grand Prix,monsanto,Monsanto Park Circuit,Lisbon,Portugal,1959-08-23,Completed,,1950-60 Front-engine
+195908,1959,8,Italian Grand Prix,1959 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1959-09-13,Completed,,1950-60 Front-engine
+195909,1959,9,United States Grand Prix,1959 R09 United States Grand Prix,sebring,Sebring International Raceway,Florida,USA,1959-12-12,Completed,,1950-60 Front-engine
+196001,1960,1,Argentine Grand Prix,1960 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1960-02-07,Completed,,1950-60 Front-engine
+196002,1960,2,Monaco Grand Prix,1960 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1960-05-29,Completed,,1950-60 Front-engine
+196003,1960,3,Indianapolis 500,1960 R03 Indianapolis 500,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,1960-05-30,Completed,,1950-60 Front-engine
+196004,1960,4,Dutch Grand Prix,1960 R04 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1960-06-06,Completed,,1950-60 Front-engine
+196005,1960,5,Belgian Grand Prix,1960 R05 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1960-06-19,Completed,,1950-60 Front-engine
+196006,1960,6,French Grand Prix,1960 R06 French Grand Prix,reims,Reims-Gueux,Reims,France,1960-07-03,Completed,,1950-60 Front-engine
+196007,1960,7,British Grand Prix,1960 R07 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1960-07-16,Completed,,1950-60 Front-engine
+196008,1960,8,Portuguese Grand Prix,1960 R08 Portuguese Grand Prix,boavista,Circuito da Boavista,Oporto,Portugal,1960-08-14,Completed,,1950-60 Front-engine
+196009,1960,9,Italian Grand Prix,1960 R09 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1960-09-04,Completed,,1950-60 Front-engine
+196010,1960,10,United States Grand Prix,1960 R10 United States Grand Prix,riverside,Riverside International Raceway,California,USA,1960-11-20,Completed,,1950-60 Front-engine
+196101,1961,1,Monaco Grand Prix,1961 R01 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1961-05-14,Completed,,1961-65 1.5L
+196102,1961,2,Dutch Grand Prix,1961 R02 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1961-05-22,Completed,,1961-65 1.5L
+196103,1961,3,Belgian Grand Prix,1961 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1961-06-18,Completed,,1961-65 1.5L
+196104,1961,4,French Grand Prix,1961 R04 French Grand Prix,reims,Reims-Gueux,Reims,France,1961-07-02,Completed,,1961-65 1.5L
+196105,1961,5,British Grand Prix,1961 R05 British Grand Prix,aintree,Aintree,Liverpool,UK,1961-07-15,Completed,,1961-65 1.5L
+196106,1961,6,German Grand Prix,1961 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1961-08-06,Completed,,1961-65 1.5L
+196107,1961,7,Italian Grand Prix,1961 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1961-09-10,Completed,,1961-65 1.5L
+196108,1961,8,United States Grand Prix,1961 R08 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1961-10-08,Completed,,1961-65 1.5L
+196201,1962,1,Dutch Grand Prix,1962 R01 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1962-05-20,Completed,,1961-65 1.5L
+196202,1962,2,Monaco Grand Prix,1962 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1962-06-03,Completed,,1961-65 1.5L
+196203,1962,3,Belgian Grand Prix,1962 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1962-06-17,Completed,,1961-65 1.5L
+196204,1962,4,French Grand Prix,1962 R04 French Grand Prix,essarts,Rouen-Les-Essarts,Rouen,France,1962-07-08,Completed,,1961-65 1.5L
+196205,1962,5,British Grand Prix,1962 R05 British Grand Prix,aintree,Aintree,Liverpool,UK,1962-07-21,Completed,,1961-65 1.5L
+196206,1962,6,German Grand Prix,1962 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1962-08-05,Completed,,1961-65 1.5L
+196207,1962,7,Italian Grand Prix,1962 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1962-09-16,Completed,,1961-65 1.5L
+196208,1962,8,United States Grand Prix,1962 R08 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1962-10-07,Completed,,1961-65 1.5L
+196209,1962,9,South African Grand Prix,1962 R09 South African Grand Prix,george,Prince George Circuit,Eastern Cape Province,South Africa,1962-12-29,Completed,,1961-65 1.5L
+196301,1963,1,Monaco Grand Prix,1963 R01 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1963-05-26,Completed,,1961-65 1.5L
+196302,1963,2,Belgian Grand Prix,1963 R02 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1963-06-09,Completed,,1961-65 1.5L
+196303,1963,3,Dutch Grand Prix,1963 R03 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1963-06-23,Completed,,1961-65 1.5L
+196304,1963,4,French Grand Prix,1963 R04 French Grand Prix,reims,Reims-Gueux,Reims,France,1963-06-30,Completed,,1961-65 1.5L
+196305,1963,5,British Grand Prix,1963 R05 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1963-07-20,Completed,,1961-65 1.5L
+196306,1963,6,German Grand Prix,1963 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1963-08-04,Completed,,1961-65 1.5L
+196307,1963,7,Italian Grand Prix,1963 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1963-09-08,Completed,,1961-65 1.5L
+196308,1963,8,United States Grand Prix,1963 R08 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1963-10-06,Completed,,1961-65 1.5L
+196309,1963,9,Mexican Grand Prix,1963 R09 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1963-10-27,Completed,,1961-65 1.5L
+196310,1963,10,South African Grand Prix,1963 R10 South African Grand Prix,george,Prince George Circuit,Eastern Cape Province,South Africa,1963-12-28,Completed,,1961-65 1.5L
+196401,1964,1,Monaco Grand Prix,1964 R01 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1964-05-10,Completed,,1961-65 1.5L
+196402,1964,2,Dutch Grand Prix,1964 R02 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1964-05-24,Completed,,1961-65 1.5L
+196403,1964,3,Belgian Grand Prix,1964 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1964-06-14,Completed,,1961-65 1.5L
+196404,1964,4,French Grand Prix,1964 R04 French Grand Prix,essarts,Rouen-Les-Essarts,Rouen,France,1964-06-28,Completed,,1961-65 1.5L
+196405,1964,5,British Grand Prix,1964 R05 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1964-07-11,Completed,,1961-65 1.5L
+196406,1964,6,German Grand Prix,1964 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1964-08-02,Completed,,1961-65 1.5L
+196407,1964,7,Austrian Grand Prix,1964 R07 Austrian Grand Prix,zeltweg,Zeltweg,Styria,Austria,1964-08-23,Completed,,1961-65 1.5L
+196408,1964,8,Italian Grand Prix,1964 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1964-09-06,Completed,,1961-65 1.5L
+196409,1964,9,United States Grand Prix,1964 R09 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1964-10-04,Completed,,1961-65 1.5L
+196410,1964,10,Mexican Grand Prix,1964 R10 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1964-10-25,Completed,,1961-65 1.5L
+196501,1965,1,South African Grand Prix,1965 R01 South African Grand Prix,george,Prince George Circuit,Eastern Cape Province,South Africa,1965-01-01,Completed,,1961-65 1.5L
+196502,1965,2,Monaco Grand Prix,1965 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1965-05-30,Completed,,1961-65 1.5L
+196503,1965,3,Belgian Grand Prix,1965 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1965-06-13,Completed,,1961-65 1.5L
+196504,1965,4,French Grand Prix,1965 R04 French Grand Prix,charade,Charade Circuit,Clermont-Ferrand,France,1965-06-27,Completed,,1961-65 1.5L
+196505,1965,5,British Grand Prix,1965 R05 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1965-07-10,Completed,,1961-65 1.5L
+196506,1965,6,Dutch Grand Prix,1965 R06 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1965-07-18,Completed,,1961-65 1.5L
+196507,1965,7,German Grand Prix,1965 R07 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1965-08-01,Completed,,1961-65 1.5L
+196508,1965,8,Italian Grand Prix,1965 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1965-09-12,Completed,,1961-65 1.5L
+196509,1965,9,United States Grand Prix,1965 R09 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1965-10-03,Completed,,1961-65 1.5L
+196510,1965,10,Mexican Grand Prix,1965 R10 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1965-10-24,Completed,,1961-65 1.5L
+196601,1966,1,Monaco Grand Prix,1966 R01 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1966-05-22,Completed,,1966-76 3.0L / DFV
+196602,1966,2,Belgian Grand Prix,1966 R02 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1966-06-12,Completed,,1966-76 3.0L / DFV
+196603,1966,3,French Grand Prix,1966 R03 French Grand Prix,reims,Reims-Gueux,Reims,France,1966-07-03,Completed,,1966-76 3.0L / DFV
+196604,1966,4,British Grand Prix,1966 R04 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1966-07-16,Completed,,1966-76 3.0L / DFV
+196605,1966,5,Dutch Grand Prix,1966 R05 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1966-07-24,Completed,,1966-76 3.0L / DFV
+196606,1966,6,German Grand Prix,1966 R06 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1966-08-07,Completed,,1966-76 3.0L / DFV
+196607,1966,7,Italian Grand Prix,1966 R07 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1966-09-04,Completed,,1966-76 3.0L / DFV
+196608,1966,8,United States Grand Prix,1966 R08 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1966-10-02,Completed,,1966-76 3.0L / DFV
+196609,1966,9,Mexican Grand Prix,1966 R09 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1966-10-23,Completed,,1966-76 3.0L / DFV
+196701,1967,1,South African Grand Prix,1967 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1967-01-02,Completed,,1966-76 3.0L / DFV
+196702,1967,2,Monaco Grand Prix,1967 R02 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1967-05-07,Completed,,1966-76 3.0L / DFV
+196703,1967,3,Dutch Grand Prix,1967 R03 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1967-06-04,Completed,,1966-76 3.0L / DFV
+196704,1967,4,Belgian Grand Prix,1967 R04 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1967-06-18,Completed,,1966-76 3.0L / DFV
+196705,1967,5,French Grand Prix,1967 R05 French Grand Prix,lemans,Le Mans,Le Mans,France,1967-07-02,Completed,,1966-76 3.0L / DFV
+196706,1967,6,British Grand Prix,1967 R06 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1967-07-15,Completed,,1966-76 3.0L / DFV
+196707,1967,7,German Grand Prix,1967 R07 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1967-08-06,Completed,,1966-76 3.0L / DFV
+196708,1967,8,Canadian Grand Prix,1967 R08 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1967-08-27,Completed,,1966-76 3.0L / DFV
+196709,1967,9,Italian Grand Prix,1967 R09 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1967-09-10,Completed,,1966-76 3.0L / DFV
+196710,1967,10,United States Grand Prix,1967 R10 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1967-10-01,Completed,,1966-76 3.0L / DFV
+196711,1967,11,Mexican Grand Prix,1967 R11 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1967-10-22,Completed,,1966-76 3.0L / DFV
+196801,1968,1,South African Grand Prix,1968 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1968-01-01,Completed,,1966-76 3.0L / DFV
+196802,1968,2,Spanish Grand Prix,1968 R02 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1968-05-12,Completed,,1966-76 3.0L / DFV
+196803,1968,3,Monaco Grand Prix,1968 R03 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1968-05-26,Completed,,1966-76 3.0L / DFV
+196804,1968,4,Belgian Grand Prix,1968 R04 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1968-06-09,Completed,,1966-76 3.0L / DFV
+196805,1968,5,Dutch Grand Prix,1968 R05 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1968-06-23,Completed,,1966-76 3.0L / DFV
+196806,1968,6,French Grand Prix,1968 R06 French Grand Prix,essarts,Rouen-Les-Essarts,Rouen,France,1968-07-07,Completed,,1966-76 3.0L / DFV
+196807,1968,7,British Grand Prix,1968 R07 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1968-07-20,Completed,,1966-76 3.0L / DFV
+196808,1968,8,German Grand Prix,1968 R08 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1968-08-04,Completed,,1966-76 3.0L / DFV
+196809,1968,9,Italian Grand Prix,1968 R09 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1968-09-08,Completed,,1966-76 3.0L / DFV
+196810,1968,10,Canadian Grand Prix,1968 R10 Canadian Grand Prix,tremblant,Circuit Mont-Tremblant,Quebec,Canada,1968-09-22,Completed,,1966-76 3.0L / DFV
+196811,1968,11,United States Grand Prix,1968 R11 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1968-10-06,Completed,,1966-76 3.0L / DFV
+196812,1968,12,Mexican Grand Prix,1968 R12 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1968-11-03,Completed,,1966-76 3.0L / DFV
+196901,1969,1,South African Grand Prix,1969 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1969-03-01,Completed,,1966-76 3.0L / DFV
+196902,1969,2,Spanish Grand Prix,1969 R02 Spanish Grand Prix,montjuic,Montjuïc,Barcelona,Spain,1969-05-04,Completed,,1966-76 3.0L / DFV
+196903,1969,3,Monaco Grand Prix,1969 R03 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1969-05-18,Completed,,1966-76 3.0L / DFV
+196904,1969,4,Dutch Grand Prix,1969 R04 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1969-06-21,Completed,,1966-76 3.0L / DFV
+196905,1969,5,French Grand Prix,1969 R05 French Grand Prix,charade,Charade Circuit,Clermont-Ferrand,France,1969-07-06,Completed,,1966-76 3.0L / DFV
+196906,1969,6,British Grand Prix,1969 R06 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1969-07-19,Completed,,1966-76 3.0L / DFV
+196907,1969,7,German Grand Prix,1969 R07 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1969-08-03,Completed,,1966-76 3.0L / DFV
+196908,1969,8,Italian Grand Prix,1969 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1969-09-07,Completed,,1966-76 3.0L / DFV
+196909,1969,9,Canadian Grand Prix,1969 R09 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1969-09-20,Completed,,1966-76 3.0L / DFV
+196910,1969,10,United States Grand Prix,1969 R10 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1969-10-05,Completed,,1966-76 3.0L / DFV
+196911,1969,11,Mexican Grand Prix,1969 R11 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1969-10-19,Completed,,1966-76 3.0L / DFV
+197001,1970,1,South African Grand Prix,1970 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1970-03-07,Completed,,1966-76 3.0L / DFV
+197002,1970,2,Spanish Grand Prix,1970 R02 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1970-04-19,Completed,,1966-76 3.0L / DFV
+197003,1970,3,Monaco Grand Prix,1970 R03 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1970-05-10,Completed,,1966-76 3.0L / DFV
+197004,1970,4,Belgian Grand Prix,1970 R04 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1970-06-07,Completed,,1966-76 3.0L / DFV
+197005,1970,5,Dutch Grand Prix,1970 R05 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1970-06-21,Completed,,1966-76 3.0L / DFV
+197006,1970,6,French Grand Prix,1970 R06 French Grand Prix,charade,Charade Circuit,Clermont-Ferrand,France,1970-07-05,Completed,,1966-76 3.0L / DFV
+197007,1970,7,British Grand Prix,1970 R07 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1970-07-18,Completed,,1966-76 3.0L / DFV
+197008,1970,8,German Grand Prix,1970 R08 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1970-08-02,Completed,,1966-76 3.0L / DFV
+197009,1970,9,Austrian Grand Prix,1970 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1970-08-16,Completed,,1966-76 3.0L / DFV
+197010,1970,10,Italian Grand Prix,1970 R10 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1970-09-06,Completed,,1966-76 3.0L / DFV
+197011,1970,11,Canadian Grand Prix,1970 R11 Canadian Grand Prix,tremblant,Circuit Mont-Tremblant,Quebec,Canada,1970-09-20,Completed,,1966-76 3.0L / DFV
+197012,1970,12,United States Grand Prix,1970 R12 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1970-10-04,Completed,,1966-76 3.0L / DFV
+197013,1970,13,Mexican Grand Prix,1970 R13 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1970-10-25,Completed,,1966-76 3.0L / DFV
+197101,1971,1,South African Grand Prix,1971 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1971-03-06,Completed,,1966-76 3.0L / DFV
+197102,1971,2,Spanish Grand Prix,1971 R02 Spanish Grand Prix,montjuic,Montjuïc,Barcelona,Spain,1971-04-18,Completed,,1966-76 3.0L / DFV
+197103,1971,3,Monaco Grand Prix,1971 R03 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1971-05-23,Completed,,1966-76 3.0L / DFV
+197104,1971,4,Dutch Grand Prix,1971 R04 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1971-06-20,Completed,,1966-76 3.0L / DFV
+197105,1971,5,French Grand Prix,1971 R05 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1971-07-04,Completed,,1966-76 3.0L / DFV
+197106,1971,6,British Grand Prix,1971 R06 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1971-07-17,Completed,,1966-76 3.0L / DFV
+197107,1971,7,German Grand Prix,1971 R07 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1971-08-01,Completed,,1966-76 3.0L / DFV
+197108,1971,8,Austrian Grand Prix,1971 R08 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1971-08-15,Completed,,1966-76 3.0L / DFV
+197109,1971,9,Italian Grand Prix,1971 R09 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1971-09-05,Completed,,1966-76 3.0L / DFV
+197110,1971,10,Canadian Grand Prix,1971 R10 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1971-09-19,Completed,,1966-76 3.0L / DFV
+197111,1971,11,United States Grand Prix,1971 R11 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1971-10-03,Completed,,1966-76 3.0L / DFV
+197201,1972,1,Argentine Grand Prix,1972 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1972-01-23,Completed,,1966-76 3.0L / DFV
+197202,1972,2,South African Grand Prix,1972 R02 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1972-03-04,Completed,,1966-76 3.0L / DFV
+197203,1972,3,Spanish Grand Prix,1972 R03 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1972-05-01,Completed,,1966-76 3.0L / DFV
+197204,1972,4,Monaco Grand Prix,1972 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1972-05-14,Completed,,1966-76 3.0L / DFV
+197205,1972,5,Belgian Grand Prix,1972 R05 Belgian Grand Prix,nivelles,Nivelles-Baulers,Brussels,Belgium,1972-06-04,Completed,,1966-76 3.0L / DFV
+197206,1972,6,French Grand Prix,1972 R06 French Grand Prix,charade,Charade Circuit,Clermont-Ferrand,France,1972-07-02,Completed,,1966-76 3.0L / DFV
+197207,1972,7,British Grand Prix,1972 R07 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1972-07-15,Completed,,1966-76 3.0L / DFV
+197208,1972,8,German Grand Prix,1972 R08 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1972-07-30,Completed,,1966-76 3.0L / DFV
+197209,1972,9,Austrian Grand Prix,1972 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1972-08-13,Completed,,1966-76 3.0L / DFV
+197210,1972,10,Italian Grand Prix,1972 R10 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1972-09-10,Completed,,1966-76 3.0L / DFV
+197211,1972,11,Canadian Grand Prix,1972 R11 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1972-09-24,Completed,,1966-76 3.0L / DFV
+197212,1972,12,United States Grand Prix,1972 R12 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1972-10-08,Completed,,1966-76 3.0L / DFV
+197301,1973,1,Argentine Grand Prix,1973 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1973-01-28,Completed,,1966-76 3.0L / DFV
+197302,1973,2,Brazilian Grand Prix,1973 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1973-02-11,Completed,,1966-76 3.0L / DFV
+197303,1973,3,South African Grand Prix,1973 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1973-03-03,Completed,,1966-76 3.0L / DFV
+197304,1973,4,Spanish Grand Prix,1973 R04 Spanish Grand Prix,montjuic,Montjuïc,Barcelona,Spain,1973-04-29,Completed,,1966-76 3.0L / DFV
+197305,1973,5,Belgian Grand Prix,1973 R05 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1973-05-20,Completed,,1966-76 3.0L / DFV
+197306,1973,6,Monaco Grand Prix,1973 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1973-06-03,Completed,,1966-76 3.0L / DFV
+197307,1973,7,Swedish Grand Prix,1973 R07 Swedish Grand Prix,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,1973-06-17,Completed,,1966-76 3.0L / DFV
+197308,1973,8,French Grand Prix,1973 R08 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1973-07-01,Completed,,1966-76 3.0L / DFV
+197309,1973,9,British Grand Prix,1973 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1973-07-14,Completed,,1966-76 3.0L / DFV
+197310,1973,10,Dutch Grand Prix,1973 R10 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1973-07-29,Completed,,1966-76 3.0L / DFV
+197311,1973,11,German Grand Prix,1973 R11 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1973-08-05,Completed,,1966-76 3.0L / DFV
+197312,1973,12,Austrian Grand Prix,1973 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1973-08-19,Completed,,1966-76 3.0L / DFV
+197313,1973,13,Italian Grand Prix,1973 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1973-09-09,Completed,,1966-76 3.0L / DFV
+197314,1973,14,Canadian Grand Prix,1973 R14 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1973-09-23,Completed,,1966-76 3.0L / DFV
+197315,1973,15,United States Grand Prix,1973 R15 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1973-10-07,Completed,,1966-76 3.0L / DFV
+197401,1974,1,Argentine Grand Prix,1974 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1974-01-13,Completed,,1966-76 3.0L / DFV
+197402,1974,2,Brazilian Grand Prix,1974 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1974-01-27,Completed,,1966-76 3.0L / DFV
+197403,1974,3,South African Grand Prix,1974 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1974-03-30,Completed,,1966-76 3.0L / DFV
+197404,1974,4,Spanish Grand Prix,1974 R04 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1974-04-28,Completed,,1966-76 3.0L / DFV
+197405,1974,5,Belgian Grand Prix,1974 R05 Belgian Grand Prix,nivelles,Nivelles-Baulers,Brussels,Belgium,1974-05-12,Completed,,1966-76 3.0L / DFV
+197406,1974,6,Monaco Grand Prix,1974 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1974-05-26,Completed,,1966-76 3.0L / DFV
+197407,1974,7,Swedish Grand Prix,1974 R07 Swedish Grand Prix,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,1974-06-09,Completed,,1966-76 3.0L / DFV
+197408,1974,8,Dutch Grand Prix,1974 R08 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1974-06-23,Completed,,1966-76 3.0L / DFV
+197409,1974,9,French Grand Prix,1974 R09 French Grand Prix,dijon,Dijon-Prenois,Dijon,France,1974-07-07,Completed,,1966-76 3.0L / DFV
+197410,1974,10,British Grand Prix,1974 R10 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1974-07-20,Completed,,1966-76 3.0L / DFV
+197411,1974,11,German Grand Prix,1974 R11 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1974-08-04,Completed,,1966-76 3.0L / DFV
+197412,1974,12,Austrian Grand Prix,1974 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1974-08-18,Completed,,1966-76 3.0L / DFV
+197413,1974,13,Italian Grand Prix,1974 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1974-09-08,Completed,,1966-76 3.0L / DFV
+197414,1974,14,Canadian Grand Prix,1974 R14 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1974-09-22,Completed,,1966-76 3.0L / DFV
+197415,1974,15,United States Grand Prix,1974 R15 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1974-10-06,Completed,,1966-76 3.0L / DFV
+197501,1975,1,Argentine Grand Prix,1975 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1975-01-12,Completed,,1966-76 3.0L / DFV
+197502,1975,2,Brazilian Grand Prix,1975 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1975-01-26,Completed,,1966-76 3.0L / DFV
+197503,1975,3,South African Grand Prix,1975 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1975-03-01,Completed,,1966-76 3.0L / DFV
+197504,1975,4,Spanish Grand Prix,1975 R04 Spanish Grand Prix,montjuic,Montjuïc,Barcelona,Spain,1975-04-27,Completed,,1966-76 3.0L / DFV
+197505,1975,5,Monaco Grand Prix,1975 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1975-05-11,Completed,,1966-76 3.0L / DFV
+197506,1975,6,Belgian Grand Prix,1975 R06 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1975-05-25,Completed,,1966-76 3.0L / DFV
+197507,1975,7,Swedish Grand Prix,1975 R07 Swedish Grand Prix,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,1975-06-08,Completed,,1966-76 3.0L / DFV
+197508,1975,8,Dutch Grand Prix,1975 R08 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1975-06-22,Completed,,1966-76 3.0L / DFV
+197509,1975,9,French Grand Prix,1975 R09 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1975-07-06,Completed,,1966-76 3.0L / DFV
+197510,1975,10,British Grand Prix,1975 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1975-07-19,Completed,,1966-76 3.0L / DFV
+197511,1975,11,German Grand Prix,1975 R11 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1975-08-03,Completed,,1966-76 3.0L / DFV
+197512,1975,12,Austrian Grand Prix,1975 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1975-08-17,Completed,,1966-76 3.0L / DFV
+197513,1975,13,Italian Grand Prix,1975 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1975-09-07,Completed,,1966-76 3.0L / DFV
+197514,1975,14,United States Grand Prix,1975 R14 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1975-10-05,Completed,,1966-76 3.0L / DFV
+197601,1976,1,Brazilian Grand Prix,1976 R01 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1976-01-25,Completed,,1966-76 3.0L / DFV
+197602,1976,2,South African Grand Prix,1976 R02 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1976-03-06,Completed,,1966-76 3.0L / DFV
+197603,1976,3,United States Grand Prix West,1976 R03 United States Grand Prix West,long_beach,Long Beach,California,USA,1976-03-28,Completed,,1966-76 3.0L / DFV
+197604,1976,4,Spanish Grand Prix,1976 R04 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1976-05-02,Completed,,1966-76 3.0L / DFV
+197605,1976,5,Belgian Grand Prix,1976 R05 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1976-05-16,Completed,,1966-76 3.0L / DFV
+197606,1976,6,Monaco Grand Prix,1976 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1976-05-30,Completed,,1966-76 3.0L / DFV
+197607,1976,7,Swedish Grand Prix,1976 R07 Swedish Grand Prix,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,1976-06-13,Completed,,1966-76 3.0L / DFV
+197608,1976,8,French Grand Prix,1976 R08 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1976-07-04,Completed,,1966-76 3.0L / DFV
+197609,1976,9,British Grand Prix,1976 R09 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1976-07-18,Completed,,1966-76 3.0L / DFV
+197610,1976,10,German Grand Prix,1976 R10 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1976-08-01,Completed,,1966-76 3.0L / DFV
+197611,1976,11,Austrian Grand Prix,1976 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1976-08-15,Completed,,1966-76 3.0L / DFV
+197612,1976,12,Dutch Grand Prix,1976 R12 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1976-08-29,Completed,,1966-76 3.0L / DFV
+197613,1976,13,Italian Grand Prix,1976 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1976-09-12,Completed,,1966-76 3.0L / DFV
+197614,1976,14,Canadian Grand Prix,1976 R14 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1976-10-03,Completed,,1966-76 3.0L / DFV
+197615,1976,15,United States Grand Prix,1976 R15 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1976-10-10,Completed,,1966-76 3.0L / DFV
+197616,1976,16,Japanese Grand Prix,1976 R16 Japanese Grand Prix,fuji,Fuji Speedway,Oyama,Japan,1976-10-24,Completed,,1966-76 3.0L / DFV
+197701,1977,1,Argentine Grand Prix,1977 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1977-01-09,Completed,,1977-88 Ground effect & Turbo
+197702,1977,2,Brazilian Grand Prix,1977 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1977-01-23,Completed,,1977-88 Ground effect & Turbo
+197703,1977,3,South African Grand Prix,1977 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1977-03-05,Completed,,1977-88 Ground effect & Turbo
+197704,1977,4,United States Grand Prix West,1977 R04 United States Grand Prix West,long_beach,Long Beach,California,USA,1977-04-03,Completed,,1977-88 Ground effect & Turbo
+197705,1977,5,Spanish Grand Prix,1977 R05 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1977-05-08,Completed,,1977-88 Ground effect & Turbo
+197706,1977,6,Monaco Grand Prix,1977 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1977-05-22,Completed,,1977-88 Ground effect & Turbo
+197707,1977,7,Belgian Grand Prix,1977 R07 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1977-06-05,Completed,,1977-88 Ground effect & Turbo
+197708,1977,8,Swedish Grand Prix,1977 R08 Swedish Grand Prix,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,1977-06-19,Completed,,1977-88 Ground effect & Turbo
+197709,1977,9,French Grand Prix,1977 R09 French Grand Prix,dijon,Dijon-Prenois,Dijon,France,1977-07-03,Completed,,1977-88 Ground effect & Turbo
+197710,1977,10,British Grand Prix,1977 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1977-07-16,Completed,,1977-88 Ground effect & Turbo
+197711,1977,11,German Grand Prix,1977 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1977-07-31,Completed,,1977-88 Ground effect & Turbo
+197712,1977,12,Austrian Grand Prix,1977 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1977-08-14,Completed,,1977-88 Ground effect & Turbo
+197713,1977,13,Dutch Grand Prix,1977 R13 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1977-08-28,Completed,,1977-88 Ground effect & Turbo
+197714,1977,14,Italian Grand Prix,1977 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1977-09-11,Completed,,1977-88 Ground effect & Turbo
+197715,1977,15,United States Grand Prix,1977 R15 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1977-10-02,Completed,,1977-88 Ground effect & Turbo
+197716,1977,16,Canadian Grand Prix,1977 R16 Canadian Grand Prix,mosport,Mosport International Raceway,Ontario,Canada,1977-10-09,Completed,,1977-88 Ground effect & Turbo
+197717,1977,17,Japanese Grand Prix,1977 R17 Japanese Grand Prix,fuji,Fuji Speedway,Oyama,Japan,1977-10-23,Completed,,1977-88 Ground effect & Turbo
+197801,1978,1,Argentine Grand Prix,1978 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1978-01-15,Completed,,1977-88 Ground effect & Turbo
+197802,1978,2,Brazilian Grand Prix,1978 R02 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1978-01-29,Completed,,1977-88 Ground effect & Turbo
+197803,1978,3,South African Grand Prix,1978 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1978-03-04,Completed,,1977-88 Ground effect & Turbo
+197804,1978,4,United States Grand Prix West,1978 R04 United States Grand Prix West,long_beach,Long Beach,California,USA,1978-04-02,Completed,,1977-88 Ground effect & Turbo
+197805,1978,5,Monaco Grand Prix,1978 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1978-05-07,Completed,,1977-88 Ground effect & Turbo
+197806,1978,6,Belgian Grand Prix,1978 R06 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1978-05-21,Completed,,1977-88 Ground effect & Turbo
+197807,1978,7,Spanish Grand Prix,1978 R07 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1978-06-04,Completed,,1977-88 Ground effect & Turbo
+197808,1978,8,Swedish Grand Prix,1978 R08 Swedish Grand Prix,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,1978-06-17,Completed,,1977-88 Ground effect & Turbo
+197809,1978,9,French Grand Prix,1978 R09 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1978-07-02,Completed,,1977-88 Ground effect & Turbo
+197810,1978,10,British Grand Prix,1978 R10 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1978-07-16,Completed,,1977-88 Ground effect & Turbo
+197811,1978,11,German Grand Prix,1978 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1978-07-30,Completed,,1977-88 Ground effect & Turbo
+197812,1978,12,Austrian Grand Prix,1978 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1978-08-13,Completed,,1977-88 Ground effect & Turbo
+197813,1978,13,Dutch Grand Prix,1978 R13 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1978-08-27,Completed,,1977-88 Ground effect & Turbo
+197814,1978,14,Italian Grand Prix,1978 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1978-09-10,Completed,,1977-88 Ground effect & Turbo
+197815,1978,15,United States Grand Prix,1978 R15 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1978-10-01,Completed,,1977-88 Ground effect & Turbo
+197816,1978,16,Canadian Grand Prix,1978 R16 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1978-10-08,Completed,,1977-88 Ground effect & Turbo
+197901,1979,1,Argentine Grand Prix,1979 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1979-01-21,Completed,,1977-88 Ground effect & Turbo
+197902,1979,2,Brazilian Grand Prix,1979 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1979-02-04,Completed,,1977-88 Ground effect & Turbo
+197903,1979,3,South African Grand Prix,1979 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1979-03-03,Completed,,1977-88 Ground effect & Turbo
+197904,1979,4,United States Grand Prix West,1979 R04 United States Grand Prix West,long_beach,Long Beach,California,USA,1979-04-08,Completed,,1977-88 Ground effect & Turbo
+197905,1979,5,Spanish Grand Prix,1979 R05 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1979-04-29,Completed,,1977-88 Ground effect & Turbo
+197906,1979,6,Belgian Grand Prix,1979 R06 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1979-05-13,Completed,,1977-88 Ground effect & Turbo
+197907,1979,7,Monaco Grand Prix,1979 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1979-05-27,Completed,,1977-88 Ground effect & Turbo
+197908,1979,8,French Grand Prix,1979 R08 French Grand Prix,dijon,Dijon-Prenois,Dijon,France,1979-07-01,Completed,,1977-88 Ground effect & Turbo
+197909,1979,9,British Grand Prix,1979 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1979-07-14,Completed,,1977-88 Ground effect & Turbo
+197910,1979,10,German Grand Prix,1979 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1979-07-29,Completed,,1977-88 Ground effect & Turbo
+197911,1979,11,Austrian Grand Prix,1979 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1979-08-12,Completed,,1977-88 Ground effect & Turbo
+197912,1979,12,Dutch Grand Prix,1979 R12 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1979-08-26,Completed,,1977-88 Ground effect & Turbo
+197913,1979,13,Italian Grand Prix,1979 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1979-09-09,Completed,,1977-88 Ground effect & Turbo
+197914,1979,14,Canadian Grand Prix,1979 R14 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1979-09-30,Completed,,1977-88 Ground effect & Turbo
+197915,1979,15,United States Grand Prix,1979 R15 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1979-10-07,Completed,,1977-88 Ground effect & Turbo
+198001,1980,1,Argentine Grand Prix,1980 R01 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1980-01-13,Completed,,1977-88 Ground effect & Turbo
+198002,1980,2,Brazilian Grand Prix,1980 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1980-01-27,Completed,,1977-88 Ground effect & Turbo
+198003,1980,3,South African Grand Prix,1980 R03 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1980-03-01,Completed,,1977-88 Ground effect & Turbo
+198004,1980,4,United States Grand Prix West,1980 R04 United States Grand Prix West,long_beach,Long Beach,California,USA,1980-03-30,Completed,,1977-88 Ground effect & Turbo
+198005,1980,5,Belgian Grand Prix,1980 R05 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1980-05-04,Completed,,1977-88 Ground effect & Turbo
+198006,1980,6,Monaco Grand Prix,1980 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1980-05-18,Completed,,1977-88 Ground effect & Turbo
+198007,1980,7,French Grand Prix,1980 R07 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1980-06-29,Completed,,1977-88 Ground effect & Turbo
+198008,1980,8,British Grand Prix,1980 R08 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1980-07-13,Completed,,1977-88 Ground effect & Turbo
+198009,1980,9,German Grand Prix,1980 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1980-08-10,Completed,,1977-88 Ground effect & Turbo
+198010,1980,10,Austrian Grand Prix,1980 R10 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1980-08-17,Completed,,1977-88 Ground effect & Turbo
+198011,1980,11,Dutch Grand Prix,1980 R11 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1980-08-31,Completed,,1977-88 Ground effect & Turbo
+198012,1980,12,Italian Grand Prix,1980 R12 Italian Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1980-09-14,Completed,,1977-88 Ground effect & Turbo
+198013,1980,13,Canadian Grand Prix,1980 R13 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1980-09-28,Completed,,1977-88 Ground effect & Turbo
+198014,1980,14,United States Grand Prix,1980 R14 United States Grand Prix,watkins_glen,Watkins Glen,New York State,USA,1980-10-05,Completed,,1977-88 Ground effect & Turbo
+198101,1981,1,United States Grand Prix West,1981 R01 United States Grand Prix West,long_beach,Long Beach,California,USA,1981-03-15,Completed,,1977-88 Ground effect & Turbo
+198102,1981,2,Brazilian Grand Prix,1981 R02 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1981-03-29,Completed,,1977-88 Ground effect & Turbo
+198103,1981,3,Argentine Grand Prix,1981 R03 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1981-04-12,Completed,,1977-88 Ground effect & Turbo
+198104,1981,4,San Marino Grand Prix,1981 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1981-05-03,Completed,,1977-88 Ground effect & Turbo
+198105,1981,5,Belgian Grand Prix,1981 R05 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1981-05-17,Completed,,1977-88 Ground effect & Turbo
+198106,1981,6,Monaco Grand Prix,1981 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1981-05-31,Completed,,1977-88 Ground effect & Turbo
+198107,1981,7,Spanish Grand Prix,1981 R07 Spanish Grand Prix,jarama,Jarama,Madrid,Spain,1981-06-21,Completed,,1977-88 Ground effect & Turbo
+198108,1981,8,French Grand Prix,1981 R08 French Grand Prix,dijon,Dijon-Prenois,Dijon,France,1981-07-05,Completed,,1977-88 Ground effect & Turbo
+198109,1981,9,British Grand Prix,1981 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1981-07-18,Completed,,1977-88 Ground effect & Turbo
+198110,1981,10,German Grand Prix,1981 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1981-08-02,Completed,,1977-88 Ground effect & Turbo
+198111,1981,11,Austrian Grand Prix,1981 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1981-08-16,Completed,,1977-88 Ground effect & Turbo
+198112,1981,12,Dutch Grand Prix,1981 R12 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1981-08-30,Completed,,1977-88 Ground effect & Turbo
+198113,1981,13,Italian Grand Prix,1981 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1981-09-13,Completed,,1977-88 Ground effect & Turbo
+198114,1981,14,Canadian Grand Prix,1981 R14 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1981-09-27,Completed,,1977-88 Ground effect & Turbo
+198115,1981,15,Caesars Palace Grand Prix,1981 R15 Caesars Palace Grand Prix,las_vegas,Las Vegas Street Circuit,Nevada,USA,1981-10-17,Completed,,1977-88 Ground effect & Turbo
+198201,1982,1,South African Grand Prix,1982 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1982-01-23,Completed,,1977-88 Ground effect & Turbo
+198202,1982,2,Brazilian Grand Prix,1982 R02 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1982-03-21,Completed,,1977-88 Ground effect & Turbo
+198203,1982,3,United States Grand Prix West,1982 R03 United States Grand Prix West,long_beach,Long Beach,California,USA,1982-04-04,Completed,,1977-88 Ground effect & Turbo
+198204,1982,4,San Marino Grand Prix,1982 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1982-04-25,Completed,,1977-88 Ground effect & Turbo
+198205,1982,5,Belgian Grand Prix,1982 R05 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1982-05-09,Completed,,1977-88 Ground effect & Turbo
+198206,1982,6,Monaco Grand Prix,1982 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1982-05-23,Completed,,1977-88 Ground effect & Turbo
+198207,1982,7,Detroit Grand Prix,1982 R07 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1982-06-06,Completed,,1977-88 Ground effect & Turbo
+198208,1982,8,Canadian Grand Prix,1982 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1982-06-13,Completed,,1977-88 Ground effect & Turbo
+198209,1982,9,Dutch Grand Prix,1982 R09 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1982-07-03,Completed,,1977-88 Ground effect & Turbo
+198210,1982,10,British Grand Prix,1982 R10 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1982-07-18,Completed,,1977-88 Ground effect & Turbo
+198211,1982,11,French Grand Prix,1982 R11 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1982-07-25,Completed,,1977-88 Ground effect & Turbo
+198212,1982,12,German Grand Prix,1982 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1982-08-08,Completed,,1977-88 Ground effect & Turbo
+198213,1982,13,Austrian Grand Prix,1982 R13 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1982-08-15,Completed,,1977-88 Ground effect & Turbo
+198214,1982,14,Swiss Grand Prix,1982 R14 Swiss Grand Prix,dijon,Dijon-Prenois,Dijon,France,1982-08-29,Completed,,1977-88 Ground effect & Turbo
+198215,1982,15,Italian Grand Prix,1982 R15 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1982-09-12,Completed,,1977-88 Ground effect & Turbo
+198216,1982,16,Caesars Palace Grand Prix,1982 R16 Caesars Palace Grand Prix,las_vegas,Las Vegas Street Circuit,Nevada,USA,1982-09-25,Completed,,1977-88 Ground effect & Turbo
+198301,1983,1,Brazilian Grand Prix,1983 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1983-03-13,Completed,,1977-88 Ground effect & Turbo
+198302,1983,2,United States Grand Prix West,1983 R02 United States Grand Prix West,long_beach,Long Beach,California,USA,1983-03-27,Completed,,1977-88 Ground effect & Turbo
+198303,1983,3,French Grand Prix,1983 R03 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1983-04-17,Completed,,1977-88 Ground effect & Turbo
+198304,1983,4,San Marino Grand Prix,1983 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1983-05-01,Completed,,1977-88 Ground effect & Turbo
+198305,1983,5,Monaco Grand Prix,1983 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1983-05-15,Completed,,1977-88 Ground effect & Turbo
+198306,1983,6,Belgian Grand Prix,1983 R06 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1983-05-22,Completed,,1977-88 Ground effect & Turbo
+198307,1983,7,Detroit Grand Prix,1983 R07 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1983-06-05,Completed,,1977-88 Ground effect & Turbo
+198308,1983,8,Canadian Grand Prix,1983 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1983-06-12,Completed,,1977-88 Ground effect & Turbo
+198309,1983,9,British Grand Prix,1983 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1983-07-16,Completed,,1977-88 Ground effect & Turbo
+198310,1983,10,German Grand Prix,1983 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1983-08-07,Completed,,1977-88 Ground effect & Turbo
+198311,1983,11,Austrian Grand Prix,1983 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1983-08-14,Completed,,1977-88 Ground effect & Turbo
+198312,1983,12,Dutch Grand Prix,1983 R12 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1983-08-28,Completed,,1977-88 Ground effect & Turbo
+198313,1983,13,Italian Grand Prix,1983 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1983-09-11,Completed,,1977-88 Ground effect & Turbo
+198314,1983,14,European Grand Prix,1983 R14 European Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1983-09-25,Completed,,1977-88 Ground effect & Turbo
+198315,1983,15,South African Grand Prix,1983 R15 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1983-10-15,Completed,,1977-88 Ground effect & Turbo
+198401,1984,1,Brazilian Grand Prix,1984 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1984-03-25,Completed,,1977-88 Ground effect & Turbo
+198402,1984,2,South African Grand Prix,1984 R02 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1984-04-07,Completed,,1977-88 Ground effect & Turbo
+198403,1984,3,Belgian Grand Prix,1984 R03 Belgian Grand Prix,zolder,Zolder,Heusden-Zolder,Belgium,1984-04-29,Completed,,1977-88 Ground effect & Turbo
+198404,1984,4,San Marino Grand Prix,1984 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1984-05-06,Completed,,1977-88 Ground effect & Turbo
+198405,1984,5,French Grand Prix,1984 R05 French Grand Prix,dijon,Dijon-Prenois,Dijon,France,1984-05-20,Completed,,1977-88 Ground effect & Turbo
+198406,1984,6,Monaco Grand Prix,1984 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1984-06-03,Completed,,1977-88 Ground effect & Turbo
+198407,1984,7,Canadian Grand Prix,1984 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1984-06-17,Completed,,1977-88 Ground effect & Turbo
+198408,1984,8,Detroit Grand Prix,1984 R08 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1984-06-24,Completed,,1977-88 Ground effect & Turbo
+198409,1984,9,Dallas Grand Prix,1984 R09 Dallas Grand Prix,dallas,Fair Park,Dallas,USA,1984-07-08,Completed,,1977-88 Ground effect & Turbo
+198410,1984,10,British Grand Prix,1984 R10 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1984-07-22,Completed,,1977-88 Ground effect & Turbo
+198411,1984,11,German Grand Prix,1984 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1984-08-05,Completed,,1977-88 Ground effect & Turbo
+198412,1984,12,Austrian Grand Prix,1984 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1984-08-19,Completed,,1977-88 Ground effect & Turbo
+198413,1984,13,Dutch Grand Prix,1984 R13 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1984-08-26,Completed,,1977-88 Ground effect & Turbo
+198414,1984,14,Italian Grand Prix,1984 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1984-09-09,Completed,,1977-88 Ground effect & Turbo
+198415,1984,15,European Grand Prix,1984 R15 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1984-10-07,Completed,,1977-88 Ground effect & Turbo
+198416,1984,16,Portuguese Grand Prix,1984 R16 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1984-10-21,Completed,,1977-88 Ground effect & Turbo
+198501,1985,1,Brazilian Grand Prix,1985 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1985-04-07,Completed,,1977-88 Ground effect & Turbo
+198502,1985,2,Portuguese Grand Prix,1985 R02 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1985-04-21,Completed,,1977-88 Ground effect & Turbo
+198503,1985,3,San Marino Grand Prix,1985 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1985-05-05,Completed,,1977-88 Ground effect & Turbo
+198504,1985,4,Monaco Grand Prix,1985 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1985-05-19,Completed,,1977-88 Ground effect & Turbo
+198505,1985,5,Canadian Grand Prix,1985 R05 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1985-06-16,Completed,,1977-88 Ground effect & Turbo
+198506,1985,6,Detroit Grand Prix,1985 R06 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1985-06-23,Completed,,1977-88 Ground effect & Turbo
+198507,1985,7,French Grand Prix,1985 R07 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1985-07-07,Completed,,1977-88 Ground effect & Turbo
+198508,1985,8,British Grand Prix,1985 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1985-07-21,Completed,,1977-88 Ground effect & Turbo
+198509,1985,9,German Grand Prix,1985 R09 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1985-08-04,Completed,,1977-88 Ground effect & Turbo
+198510,1985,10,Austrian Grand Prix,1985 R10 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1985-08-18,Completed,,1977-88 Ground effect & Turbo
+198511,1985,11,Dutch Grand Prix,1985 R11 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,1985-08-25,Completed,,1977-88 Ground effect & Turbo
+198512,1985,12,Italian Grand Prix,1985 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1985-09-08,Completed,,1977-88 Ground effect & Turbo
+198513,1985,13,Belgian Grand Prix,1985 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1985-09-15,Completed,,1977-88 Ground effect & Turbo
+198514,1985,14,European Grand Prix,1985 R14 European Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1985-10-06,Completed,,1977-88 Ground effect & Turbo
+198515,1985,15,South African Grand Prix,1985 R15 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1985-10-19,Completed,,1977-88 Ground effect & Turbo
+198516,1985,16,Australian Grand Prix,1985 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1985-11-03,Completed,,1977-88 Ground effect & Turbo
+198601,1986,1,Brazilian Grand Prix,1986 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1986-03-23,Completed,,1977-88 Ground effect & Turbo
+198602,1986,2,Spanish Grand Prix,1986 R02 Spanish Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1986-04-13,Completed,,1977-88 Ground effect & Turbo
+198603,1986,3,San Marino Grand Prix,1986 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1986-04-27,Completed,,1977-88 Ground effect & Turbo
+198604,1986,4,Monaco Grand Prix,1986 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1986-05-11,Completed,,1977-88 Ground effect & Turbo
+198605,1986,5,Belgian Grand Prix,1986 R05 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1986-05-25,Completed,,1977-88 Ground effect & Turbo
+198606,1986,6,Canadian Grand Prix,1986 R06 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1986-06-15,Completed,,1977-88 Ground effect & Turbo
+198607,1986,7,Detroit Grand Prix,1986 R07 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1986-06-22,Completed,,1977-88 Ground effect & Turbo
+198608,1986,8,French Grand Prix,1986 R08 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1986-07-06,Completed,,1977-88 Ground effect & Turbo
+198609,1986,9,British Grand Prix,1986 R09 British Grand Prix,brands_hatch,Brands Hatch,Kent,UK,1986-07-13,Completed,,1977-88 Ground effect & Turbo
+198610,1986,10,German Grand Prix,1986 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1986-07-27,Completed,,1977-88 Ground effect & Turbo
+198611,1986,11,Hungarian Grand Prix,1986 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1986-08-10,Completed,,1977-88 Ground effect & Turbo
+198612,1986,12,Austrian Grand Prix,1986 R12 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1986-08-17,Completed,,1977-88 Ground effect & Turbo
+198613,1986,13,Italian Grand Prix,1986 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1986-09-07,Completed,,1977-88 Ground effect & Turbo
+198614,1986,14,Portuguese Grand Prix,1986 R14 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1986-09-21,Completed,,1977-88 Ground effect & Turbo
+198615,1986,15,Mexican Grand Prix,1986 R15 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1986-10-12,Completed,,1977-88 Ground effect & Turbo
+198616,1986,16,Australian Grand Prix,1986 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1986-10-26,Completed,,1977-88 Ground effect & Turbo
+198701,1987,1,Brazilian Grand Prix,1987 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1987-04-12,Completed,,1977-88 Ground effect & Turbo
+198702,1987,2,San Marino Grand Prix,1987 R02 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1987-05-03,Completed,,1977-88 Ground effect & Turbo
+198703,1987,3,Belgian Grand Prix,1987 R03 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1987-05-17,Completed,,1977-88 Ground effect & Turbo
+198704,1987,4,Monaco Grand Prix,1987 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1987-05-31,Completed,,1977-88 Ground effect & Turbo
+198705,1987,5,Detroit Grand Prix,1987 R05 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1987-06-21,Completed,,1977-88 Ground effect & Turbo
+198706,1987,6,French Grand Prix,1987 R06 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1987-07-05,Completed,,1977-88 Ground effect & Turbo
+198707,1987,7,British Grand Prix,1987 R07 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1987-07-12,Completed,,1977-88 Ground effect & Turbo
+198708,1987,8,German Grand Prix,1987 R08 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1987-07-26,Completed,,1977-88 Ground effect & Turbo
+198709,1987,9,Hungarian Grand Prix,1987 R09 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1987-08-09,Completed,,1977-88 Ground effect & Turbo
+198710,1987,10,Austrian Grand Prix,1987 R10 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1987-08-16,Completed,,1977-88 Ground effect & Turbo
+198711,1987,11,Italian Grand Prix,1987 R11 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1987-09-06,Completed,,1977-88 Ground effect & Turbo
+198712,1987,12,Portuguese Grand Prix,1987 R12 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1987-09-20,Completed,,1977-88 Ground effect & Turbo
+198713,1987,13,Spanish Grand Prix,1987 R13 Spanish Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1987-09-27,Completed,,1977-88 Ground effect & Turbo
+198714,1987,14,Mexican Grand Prix,1987 R14 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1987-10-18,Completed,,1977-88 Ground effect & Turbo
+198715,1987,15,Japanese Grand Prix,1987 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1987-11-01,Completed,,1977-88 Ground effect & Turbo
+198716,1987,16,Australian Grand Prix,1987 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1987-11-15,Completed,,1977-88 Ground effect & Turbo
+198801,1988,1,Brazilian Grand Prix,1988 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1988-04-03,Completed,,1977-88 Ground effect & Turbo
+198802,1988,2,San Marino Grand Prix,1988 R02 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1988-05-01,Completed,,1977-88 Ground effect & Turbo
+198803,1988,3,Monaco Grand Prix,1988 R03 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1988-05-15,Completed,,1977-88 Ground effect & Turbo
+198804,1988,4,Mexican Grand Prix,1988 R04 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1988-05-29,Completed,,1977-88 Ground effect & Turbo
+198805,1988,5,Canadian Grand Prix,1988 R05 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1988-06-12,Completed,,1977-88 Ground effect & Turbo
+198806,1988,6,Detroit Grand Prix,1988 R06 Detroit Grand Prix,detroit,Detroit Street Circuit,Detroit,USA,1988-06-19,Completed,,1977-88 Ground effect & Turbo
+198807,1988,7,French Grand Prix,1988 R07 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1988-07-03,Completed,,1977-88 Ground effect & Turbo
+198808,1988,8,British Grand Prix,1988 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1988-07-10,Completed,,1977-88 Ground effect & Turbo
+198809,1988,9,German Grand Prix,1988 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1988-07-24,Completed,,1977-88 Ground effect & Turbo
+198810,1988,10,Hungarian Grand Prix,1988 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1988-08-07,Completed,,1977-88 Ground effect & Turbo
+198811,1988,11,Belgian Grand Prix,1988 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1988-08-28,Completed,,1977-88 Ground effect & Turbo
+198812,1988,12,Italian Grand Prix,1988 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1988-09-11,Completed,,1977-88 Ground effect & Turbo
+198813,1988,13,Portuguese Grand Prix,1988 R13 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1988-09-25,Completed,,1977-88 Ground effect & Turbo
+198814,1988,14,Spanish Grand Prix,1988 R14 Spanish Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1988-10-02,Completed,,1977-88 Ground effect & Turbo
+198815,1988,15,Japanese Grand Prix,1988 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1988-10-30,Completed,,1977-88 Ground effect & Turbo
+198816,1988,16,Australian Grand Prix,1988 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1988-11-13,Completed,,1977-88 Ground effect & Turbo
+198901,1989,1,Brazilian Grand Prix,1989 R01 Brazilian Grand Prix,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,1989-03-26,Completed,,1989-2005 V10 / V12
+198902,1989,2,San Marino Grand Prix,1989 R02 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1989-04-23,Completed,,1989-2005 V10 / V12
+198903,1989,3,Monaco Grand Prix,1989 R03 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1989-05-07,Completed,,1989-2005 V10 / V12
+198904,1989,4,Mexican Grand Prix,1989 R04 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1989-05-28,Completed,,1989-2005 V10 / V12
+198905,1989,5,United States Grand Prix,1989 R05 United States Grand Prix,phoenix,Phoenix street circuit,Phoenix,USA,1989-06-04,Completed,,1989-2005 V10 / V12
+198906,1989,6,Canadian Grand Prix,1989 R06 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1989-06-18,Completed,,1989-2005 V10 / V12
+198907,1989,7,French Grand Prix,1989 R07 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1989-07-09,Completed,,1989-2005 V10 / V12
+198908,1989,8,British Grand Prix,1989 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1989-07-16,Completed,,1989-2005 V10 / V12
+198909,1989,9,German Grand Prix,1989 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1989-07-30,Completed,,1989-2005 V10 / V12
+198910,1989,10,Hungarian Grand Prix,1989 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1989-08-13,Completed,,1989-2005 V10 / V12
+198911,1989,11,Belgian Grand Prix,1989 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1989-08-27,Completed,,1989-2005 V10 / V12
+198912,1989,12,Italian Grand Prix,1989 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1989-09-10,Completed,,1989-2005 V10 / V12
+198913,1989,13,Portuguese Grand Prix,1989 R13 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1989-09-24,Completed,,1989-2005 V10 / V12
+198914,1989,14,Spanish Grand Prix,1989 R14 Spanish Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1989-10-01,Completed,,1989-2005 V10 / V12
+198915,1989,15,Japanese Grand Prix,1989 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1989-10-22,Completed,,1989-2005 V10 / V12
+198916,1989,16,Australian Grand Prix,1989 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1989-11-05,Completed,,1989-2005 V10 / V12
+199001,1990,1,United States Grand Prix,1990 R01 United States Grand Prix,phoenix,Phoenix street circuit,Phoenix,USA,1990-03-11,Completed,,1989-2005 V10 / V12
+199002,1990,2,Brazilian Grand Prix,1990 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1990-03-25,Completed,,1989-2005 V10 / V12
+199003,1990,3,San Marino Grand Prix,1990 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1990-05-13,Completed,,1989-2005 V10 / V12
+199004,1990,4,Monaco Grand Prix,1990 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1990-05-27,Completed,,1989-2005 V10 / V12
+199005,1990,5,Canadian Grand Prix,1990 R05 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1990-06-10,Completed,,1989-2005 V10 / V12
+199006,1990,6,Mexican Grand Prix,1990 R06 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1990-06-24,Completed,,1989-2005 V10 / V12
+199007,1990,7,French Grand Prix,1990 R07 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,1990-07-08,Completed,,1989-2005 V10 / V12
+199008,1990,8,British Grand Prix,1990 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1990-07-15,Completed,,1989-2005 V10 / V12
+199009,1990,9,German Grand Prix,1990 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1990-07-29,Completed,,1989-2005 V10 / V12
+199010,1990,10,Hungarian Grand Prix,1990 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1990-08-12,Completed,,1989-2005 V10 / V12
+199011,1990,11,Belgian Grand Prix,1990 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1990-08-26,Completed,,1989-2005 V10 / V12
+199012,1990,12,Italian Grand Prix,1990 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1990-09-09,Completed,,1989-2005 V10 / V12
+199013,1990,13,Portuguese Grand Prix,1990 R13 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1990-09-23,Completed,,1989-2005 V10 / V12
+199014,1990,14,Spanish Grand Prix,1990 R14 Spanish Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1990-09-30,Completed,,1989-2005 V10 / V12
+199015,1990,15,Japanese Grand Prix,1990 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1990-10-21,Completed,,1989-2005 V10 / V12
+199016,1990,16,Australian Grand Prix,1990 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1990-11-04,Completed,,1989-2005 V10 / V12
+199101,1991,1,United States Grand Prix,1991 R01 United States Grand Prix,phoenix,Phoenix street circuit,Phoenix,USA,1991-03-10,Completed,,1989-2005 V10 / V12
+199102,1991,2,Brazilian Grand Prix,1991 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1991-03-24,Completed,,1989-2005 V10 / V12
+199103,1991,3,San Marino Grand Prix,1991 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1991-04-28,Completed,,1989-2005 V10 / V12
+199104,1991,4,Monaco Grand Prix,1991 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1991-05-12,Completed,,1989-2005 V10 / V12
+199105,1991,5,Canadian Grand Prix,1991 R05 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1991-06-02,Completed,,1989-2005 V10 / V12
+199106,1991,6,Mexican Grand Prix,1991 R06 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1991-06-16,Completed,,1989-2005 V10 / V12
+199107,1991,7,French Grand Prix,1991 R07 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1991-07-07,Completed,,1989-2005 V10 / V12
+199108,1991,8,British Grand Prix,1991 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1991-07-14,Completed,,1989-2005 V10 / V12
+199109,1991,9,German Grand Prix,1991 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1991-07-28,Completed,,1989-2005 V10 / V12
+199110,1991,10,Hungarian Grand Prix,1991 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1991-08-11,Completed,,1989-2005 V10 / V12
+199111,1991,11,Belgian Grand Prix,1991 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1991-08-25,Completed,,1989-2005 V10 / V12
+199112,1991,12,Italian Grand Prix,1991 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1991-09-08,Completed,,1989-2005 V10 / V12
+199113,1991,13,Portuguese Grand Prix,1991 R13 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1991-09-22,Completed,,1989-2005 V10 / V12
+199114,1991,14,Spanish Grand Prix,1991 R14 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1991-09-29,Completed,,1989-2005 V10 / V12
+199115,1991,15,Japanese Grand Prix,1991 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1991-10-20,Completed,,1989-2005 V10 / V12
+199116,1991,16,Australian Grand Prix,1991 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1991-11-03,Completed,,1989-2005 V10 / V12
+199201,1992,1,South African Grand Prix,1992 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1992-03-01,Completed,,1989-2005 V10 / V12
+199202,1992,2,Mexican Grand Prix,1992 R02 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,1992-03-22,Completed,,1989-2005 V10 / V12
+199203,1992,3,Brazilian Grand Prix,1992 R03 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1992-04-05,Completed,,1989-2005 V10 / V12
+199204,1992,4,Spanish Grand Prix,1992 R04 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1992-05-03,Completed,,1989-2005 V10 / V12
+199205,1992,5,San Marino Grand Prix,1992 R05 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1992-05-17,Completed,,1989-2005 V10 / V12
+199206,1992,6,Monaco Grand Prix,1992 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1992-05-31,Completed,,1989-2005 V10 / V12
+199207,1992,7,Canadian Grand Prix,1992 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1992-06-14,Completed,,1989-2005 V10 / V12
+199208,1992,8,French Grand Prix,1992 R08 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1992-07-05,Completed,,1989-2005 V10 / V12
+199209,1992,9,British Grand Prix,1992 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1992-07-12,Completed,,1989-2005 V10 / V12
+199210,1992,10,German Grand Prix,1992 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1992-07-26,Completed,,1989-2005 V10 / V12
+199211,1992,11,Hungarian Grand Prix,1992 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1992-08-16,Completed,,1989-2005 V10 / V12
+199212,1992,12,Belgian Grand Prix,1992 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1992-08-30,Completed,,1989-2005 V10 / V12
+199213,1992,13,Italian Grand Prix,1992 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1992-09-13,Completed,,1989-2005 V10 / V12
+199214,1992,14,Portuguese Grand Prix,1992 R14 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1992-09-27,Completed,,1989-2005 V10 / V12
+199215,1992,15,Japanese Grand Prix,1992 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1992-10-25,Completed,,1989-2005 V10 / V12
+199216,1992,16,Australian Grand Prix,1992 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1992-11-08,Completed,,1989-2005 V10 / V12
+199301,1993,1,South African Grand Prix,1993 R01 South African Grand Prix,kyalami,Kyalami,Midrand,South Africa,1993-03-14,Completed,,1989-2005 V10 / V12
+199302,1993,2,Brazilian Grand Prix,1993 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1993-03-28,Completed,,1989-2005 V10 / V12
+199303,1993,3,European Grand Prix,1993 R03 European Grand Prix,donington,Donington Park,Castle Donington,UK,1993-04-11,Completed,,1989-2005 V10 / V12
+199304,1993,4,San Marino Grand Prix,1993 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1993-04-25,Completed,,1989-2005 V10 / V12
+199305,1993,5,Spanish Grand Prix,1993 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1993-05-09,Completed,,1989-2005 V10 / V12
+199306,1993,6,Monaco Grand Prix,1993 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1993-05-23,Completed,,1989-2005 V10 / V12
+199307,1993,7,Canadian Grand Prix,1993 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1993-06-13,Completed,,1989-2005 V10 / V12
+199308,1993,8,French Grand Prix,1993 R08 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1993-07-04,Completed,,1989-2005 V10 / V12
+199309,1993,9,British Grand Prix,1993 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1993-07-11,Completed,,1989-2005 V10 / V12
+199310,1993,10,German Grand Prix,1993 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1993-07-25,Completed,,1989-2005 V10 / V12
+199311,1993,11,Hungarian Grand Prix,1993 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1993-08-15,Completed,,1989-2005 V10 / V12
+199312,1993,12,Belgian Grand Prix,1993 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1993-08-29,Completed,,1989-2005 V10 / V12
+199313,1993,13,Italian Grand Prix,1993 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1993-09-12,Completed,,1989-2005 V10 / V12
+199314,1993,14,Portuguese Grand Prix,1993 R14 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1993-09-26,Completed,,1989-2005 V10 / V12
+199315,1993,15,Japanese Grand Prix,1993 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1993-10-24,Completed,,1989-2005 V10 / V12
+199316,1993,16,Australian Grand Prix,1993 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1993-11-07,Completed,,1989-2005 V10 / V12
+199401,1994,1,Brazilian Grand Prix,1994 R01 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1994-03-27,Completed,,1989-2005 V10 / V12
+199402,1994,2,Pacific Grand Prix,1994 R02 Pacific Grand Prix,okayama,Okayama International Circuit,Okayama,Japan,1994-04-17,Completed,,1989-2005 V10 / V12
+199403,1994,3,San Marino Grand Prix,1994 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1994-05-01,Completed,,1989-2005 V10 / V12
+199404,1994,4,Monaco Grand Prix,1994 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1994-05-15,Completed,,1989-2005 V10 / V12
+199405,1994,5,Spanish Grand Prix,1994 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1994-05-29,Completed,,1989-2005 V10 / V12
+199406,1994,6,Canadian Grand Prix,1994 R06 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1994-06-12,Completed,,1989-2005 V10 / V12
+199407,1994,7,French Grand Prix,1994 R07 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1994-07-03,Completed,,1989-2005 V10 / V12
+199408,1994,8,British Grand Prix,1994 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1994-07-10,Completed,,1989-2005 V10 / V12
+199409,1994,9,German Grand Prix,1994 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1994-07-31,Completed,,1989-2005 V10 / V12
+199410,1994,10,Hungarian Grand Prix,1994 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1994-08-14,Completed,,1989-2005 V10 / V12
+199411,1994,11,Belgian Grand Prix,1994 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1994-08-28,Completed,,1989-2005 V10 / V12
+199412,1994,12,Italian Grand Prix,1994 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1994-09-11,Completed,,1989-2005 V10 / V12
+199413,1994,13,Portuguese Grand Prix,1994 R13 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1994-09-25,Completed,,1989-2005 V10 / V12
+199414,1994,14,European Grand Prix,1994 R14 European Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1994-10-16,Completed,,1989-2005 V10 / V12
+199415,1994,15,Japanese Grand Prix,1994 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1994-11-06,Completed,,1989-2005 V10 / V12
+199416,1994,16,Australian Grand Prix,1994 R16 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1994-11-13,Completed,,1989-2005 V10 / V12
+199501,1995,1,Brazilian Grand Prix,1995 R01 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1995-03-26,Completed,,1989-2005 V10 / V12
+199502,1995,2,Argentine Grand Prix,1995 R02 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1995-04-09,Completed,,1989-2005 V10 / V12
+199503,1995,3,San Marino Grand Prix,1995 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1995-04-30,Completed,,1989-2005 V10 / V12
+199504,1995,4,Spanish Grand Prix,1995 R04 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1995-05-14,Completed,,1989-2005 V10 / V12
+199505,1995,5,Monaco Grand Prix,1995 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1995-05-28,Completed,,1989-2005 V10 / V12
+199506,1995,6,Canadian Grand Prix,1995 R06 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1995-06-11,Completed,,1989-2005 V10 / V12
+199507,1995,7,French Grand Prix,1995 R07 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1995-07-02,Completed,,1989-2005 V10 / V12
+199508,1995,8,British Grand Prix,1995 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1995-07-16,Completed,,1989-2005 V10 / V12
+199509,1995,9,German Grand Prix,1995 R09 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1995-07-30,Completed,,1989-2005 V10 / V12
+199510,1995,10,Hungarian Grand Prix,1995 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1995-08-13,Completed,,1989-2005 V10 / V12
+199511,1995,11,Belgian Grand Prix,1995 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1995-08-27,Completed,,1989-2005 V10 / V12
+199512,1995,12,Italian Grand Prix,1995 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1995-09-10,Completed,,1989-2005 V10 / V12
+199513,1995,13,Portuguese Grand Prix,1995 R13 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1995-09-24,Completed,,1989-2005 V10 / V12
+199514,1995,14,European Grand Prix,1995 R14 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1995-10-01,Completed,,1989-2005 V10 / V12
+199515,1995,15,Pacific Grand Prix,1995 R15 Pacific Grand Prix,okayama,Okayama International Circuit,Okayama,Japan,1995-10-22,Completed,,1989-2005 V10 / V12
+199516,1995,16,Japanese Grand Prix,1995 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1995-10-29,Completed,,1989-2005 V10 / V12
+199517,1995,17,Australian Grand Prix,1995 R17 Australian Grand Prix,adelaide,Adelaide Street Circuit,Adelaide,Australia,1995-11-12,Completed,,1989-2005 V10 / V12
+199601,1996,1,Australian Grand Prix,1996 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,1996-03-10,Completed,,1989-2005 V10 / V12
+199602,1996,2,Brazilian Grand Prix,1996 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1996-03-31,Completed,,1989-2005 V10 / V12
+199603,1996,3,Argentine Grand Prix,1996 R03 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1996-04-07,Completed,,1989-2005 V10 / V12
+199604,1996,4,European Grand Prix,1996 R04 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1996-04-28,Completed,,1989-2005 V10 / V12
+199605,1996,5,San Marino Grand Prix,1996 R05 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1996-05-05,Completed,,1989-2005 V10 / V12
+199606,1996,6,Monaco Grand Prix,1996 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1996-05-19,Completed,,1989-2005 V10 / V12
+199607,1996,7,Spanish Grand Prix,1996 R07 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1996-06-02,Completed,,1989-2005 V10 / V12
+199608,1996,8,Canadian Grand Prix,1996 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1996-06-16,Completed,,1989-2005 V10 / V12
+199609,1996,9,French Grand Prix,1996 R09 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1996-06-30,Completed,,1989-2005 V10 / V12
+199610,1996,10,British Grand Prix,1996 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1996-07-14,Completed,,1989-2005 V10 / V12
+199611,1996,11,German Grand Prix,1996 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1996-07-28,Completed,,1989-2005 V10 / V12
+199612,1996,12,Hungarian Grand Prix,1996 R12 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1996-08-11,Completed,,1989-2005 V10 / V12
+199613,1996,13,Belgian Grand Prix,1996 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1996-08-25,Completed,,1989-2005 V10 / V12
+199614,1996,14,Italian Grand Prix,1996 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1996-09-08,Completed,,1989-2005 V10 / V12
+199615,1996,15,Portuguese Grand Prix,1996 R15 Portuguese Grand Prix,estoril,Autódromo do Estoril,Estoril,Portugal,1996-09-22,Completed,,1989-2005 V10 / V12
+199616,1996,16,Japanese Grand Prix,1996 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1996-10-13,Completed,,1989-2005 V10 / V12
+199701,1997,1,Australian Grand Prix,1997 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,1997-03-09,Completed,,1989-2005 V10 / V12
+199702,1997,2,Brazilian Grand Prix,1997 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1997-03-30,Completed,,1989-2005 V10 / V12
+199703,1997,3,Argentine Grand Prix,1997 R03 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1997-04-13,Completed,,1989-2005 V10 / V12
+199704,1997,4,San Marino Grand Prix,1997 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1997-04-27,Completed,,1989-2005 V10 / V12
+199705,1997,5,Monaco Grand Prix,1997 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1997-05-11,Completed,,1989-2005 V10 / V12
+199706,1997,6,Spanish Grand Prix,1997 R06 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1997-05-25,Completed,,1989-2005 V10 / V12
+199707,1997,7,Canadian Grand Prix,1997 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1997-06-15,Completed,,1989-2005 V10 / V12
+199708,1997,8,French Grand Prix,1997 R08 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1997-06-29,Completed,,1989-2005 V10 / V12
+199709,1997,9,British Grand Prix,1997 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1997-07-13,Completed,,1989-2005 V10 / V12
+199710,1997,10,German Grand Prix,1997 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1997-07-27,Completed,,1989-2005 V10 / V12
+199711,1997,11,Hungarian Grand Prix,1997 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1997-08-10,Completed,,1989-2005 V10 / V12
+199712,1997,12,Belgian Grand Prix,1997 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1997-08-24,Completed,,1989-2005 V10 / V12
+199713,1997,13,Italian Grand Prix,1997 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1997-09-07,Completed,,1989-2005 V10 / V12
+199714,1997,14,Austrian Grand Prix,1997 R14 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1997-09-21,Completed,,1989-2005 V10 / V12
+199715,1997,15,Luxembourg Grand Prix,1997 R15 Luxembourg Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1997-09-28,Completed,,1989-2005 V10 / V12
+199716,1997,16,Japanese Grand Prix,1997 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1997-10-12,Completed,,1989-2005 V10 / V12
+199717,1997,17,European Grand Prix,1997 R17 European Grand Prix,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,1997-10-26,Completed,,1989-2005 V10 / V12
+199801,1998,1,Australian Grand Prix,1998 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,1998-03-08,Completed,,1989-2005 V10 / V12
+199802,1998,2,Brazilian Grand Prix,1998 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1998-03-29,Completed,,1989-2005 V10 / V12
+199803,1998,3,Argentine Grand Prix,1998 R03 Argentine Grand Prix,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,1998-04-12,Completed,,1989-2005 V10 / V12
+199804,1998,4,San Marino Grand Prix,1998 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1998-04-26,Completed,,1989-2005 V10 / V12
+199805,1998,5,Spanish Grand Prix,1998 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1998-05-10,Completed,,1989-2005 V10 / V12
+199806,1998,6,Monaco Grand Prix,1998 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1998-05-24,Completed,,1989-2005 V10 / V12
+199807,1998,7,Canadian Grand Prix,1998 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1998-06-07,Completed,,1989-2005 V10 / V12
+199808,1998,8,French Grand Prix,1998 R08 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1998-06-28,Completed,,1989-2005 V10 / V12
+199809,1998,9,British Grand Prix,1998 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1998-07-12,Completed,,1989-2005 V10 / V12
+199810,1998,10,Austrian Grand Prix,1998 R10 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1998-07-26,Completed,,1989-2005 V10 / V12
+199811,1998,11,German Grand Prix,1998 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1998-08-02,Completed,,1989-2005 V10 / V12
+199812,1998,12,Hungarian Grand Prix,1998 R12 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1998-08-16,Completed,,1989-2005 V10 / V12
+199813,1998,13,Belgian Grand Prix,1998 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1998-08-30,Completed,,1989-2005 V10 / V12
+199814,1998,14,Italian Grand Prix,1998 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1998-09-13,Completed,,1989-2005 V10 / V12
+199815,1998,15,Luxembourg Grand Prix,1998 R15 Luxembourg Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1998-09-27,Completed,,1989-2005 V10 / V12
+199816,1998,16,Japanese Grand Prix,1998 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1998-11-01,Completed,,1989-2005 V10 / V12
+199901,1999,1,Australian Grand Prix,1999 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,1999-03-07,Completed,,1989-2005 V10 / V12
+199902,1999,2,Brazilian Grand Prix,1999 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,1999-04-11,Completed,,1989-2005 V10 / V12
+199903,1999,3,San Marino Grand Prix,1999 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,1999-05-02,Completed,,1989-2005 V10 / V12
+199904,1999,4,Monaco Grand Prix,1999 R04 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,1999-05-16,Completed,,1989-2005 V10 / V12
+199905,1999,5,Spanish Grand Prix,1999 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,1999-05-30,Completed,,1989-2005 V10 / V12
+199906,1999,6,Canadian Grand Prix,1999 R06 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,1999-06-13,Completed,,1989-2005 V10 / V12
+199907,1999,7,French Grand Prix,1999 R07 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,1999-06-27,Completed,,1989-2005 V10 / V12
+199908,1999,8,British Grand Prix,1999 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,1999-07-11,Completed,,1989-2005 V10 / V12
+199909,1999,9,Austrian Grand Prix,1999 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,1999-07-25,Completed,,1989-2005 V10 / V12
+199910,1999,10,German Grand Prix,1999 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,1999-08-01,Completed,,1989-2005 V10 / V12
+199911,1999,11,Hungarian Grand Prix,1999 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,1999-08-15,Completed,,1989-2005 V10 / V12
+199912,1999,12,Belgian Grand Prix,1999 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,1999-08-29,Completed,,1989-2005 V10 / V12
+199913,1999,13,Italian Grand Prix,1999 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,1999-09-12,Completed,,1989-2005 V10 / V12
+199914,1999,14,European Grand Prix,1999 R14 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,1999-09-26,Completed,,1989-2005 V10 / V12
+199915,1999,15,Malaysian Grand Prix,1999 R15 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,1999-10-17,Completed,,1989-2005 V10 / V12
+199916,1999,16,Japanese Grand Prix,1999 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,1999-10-31,Completed,,1989-2005 V10 / V12
+200001,2000,1,Australian Grand Prix,2000 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2000-03-12,Completed,,1989-2005 V10 / V12
+200002,2000,2,Brazilian Grand Prix,2000 R02 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2000-03-26,Completed,,1989-2005 V10 / V12
+200003,2000,3,San Marino Grand Prix,2000 R03 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2000-04-09,Completed,,1989-2005 V10 / V12
+200004,2000,4,British Grand Prix,2000 R04 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2000-04-23,Completed,,1989-2005 V10 / V12
+200005,2000,5,Spanish Grand Prix,2000 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2000-05-07,Completed,,1989-2005 V10 / V12
+200006,2000,6,European Grand Prix,2000 R06 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2000-05-21,Completed,,1989-2005 V10 / V12
+200007,2000,7,Monaco Grand Prix,2000 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2000-06-04,Completed,,1989-2005 V10 / V12
+200008,2000,8,Canadian Grand Prix,2000 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2000-06-18,Completed,,1989-2005 V10 / V12
+200009,2000,9,French Grand Prix,2000 R09 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2000-07-02,Completed,,1989-2005 V10 / V12
+200010,2000,10,Austrian Grand Prix,2000 R10 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2000-07-16,Completed,,1989-2005 V10 / V12
+200011,2000,11,German Grand Prix,2000 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2000-07-30,Completed,,1989-2005 V10 / V12
+200012,2000,12,Hungarian Grand Prix,2000 R12 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2000-08-13,Completed,,1989-2005 V10 / V12
+200013,2000,13,Belgian Grand Prix,2000 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2000-08-27,Completed,,1989-2005 V10 / V12
+200014,2000,14,Italian Grand Prix,2000 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2000-09-10,Completed,,1989-2005 V10 / V12
+200015,2000,15,United States Grand Prix,2000 R15 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2000-09-24,Completed,,1989-2005 V10 / V12
+200016,2000,16,Japanese Grand Prix,2000 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2000-10-08,Completed,,1989-2005 V10 / V12
+200017,2000,17,Malaysian Grand Prix,2000 R17 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2000-10-22,Completed,,1989-2005 V10 / V12
+200101,2001,1,Australian Grand Prix,2001 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2001-03-04,Completed,,1989-2005 V10 / V12
+200102,2001,2,Malaysian Grand Prix,2001 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2001-03-18,Completed,,1989-2005 V10 / V12
+200103,2001,3,Brazilian Grand Prix,2001 R03 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2001-04-01,Completed,,1989-2005 V10 / V12
+200104,2001,4,San Marino Grand Prix,2001 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2001-04-15,Completed,,1989-2005 V10 / V12
+200105,2001,5,Spanish Grand Prix,2001 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2001-04-29,Completed,,1989-2005 V10 / V12
+200106,2001,6,Austrian Grand Prix,2001 R06 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2001-05-13,Completed,,1989-2005 V10 / V12
+200107,2001,7,Monaco Grand Prix,2001 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2001-05-27,Completed,,1989-2005 V10 / V12
+200108,2001,8,Canadian Grand Prix,2001 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2001-06-10,Completed,,1989-2005 V10 / V12
+200109,2001,9,European Grand Prix,2001 R09 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2001-06-24,Completed,,1989-2005 V10 / V12
+200110,2001,10,French Grand Prix,2001 R10 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2001-07-01,Completed,,1989-2005 V10 / V12
+200111,2001,11,British Grand Prix,2001 R11 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2001-07-15,Completed,,1989-2005 V10 / V12
+200112,2001,12,German Grand Prix,2001 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2001-07-29,Completed,,1989-2005 V10 / V12
+200113,2001,13,Hungarian Grand Prix,2001 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2001-08-19,Completed,,1989-2005 V10 / V12
+200114,2001,14,Belgian Grand Prix,2001 R14 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2001-09-02,Completed,,1989-2005 V10 / V12
+200115,2001,15,Italian Grand Prix,2001 R15 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2001-09-16,Completed,,1989-2005 V10 / V12
+200116,2001,16,United States Grand Prix,2001 R16 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2001-09-30,Completed,,1989-2005 V10 / V12
+200117,2001,17,Japanese Grand Prix,2001 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2001-10-14,Completed,,1989-2005 V10 / V12
+200201,2002,1,Australian Grand Prix,2002 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2002-03-03,Completed,,1989-2005 V10 / V12
+200202,2002,2,Malaysian Grand Prix,2002 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2002-03-17,Completed,,1989-2005 V10 / V12
+200203,2002,3,Brazilian Grand Prix,2002 R03 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2002-03-31,Completed,,1989-2005 V10 / V12
+200204,2002,4,San Marino Grand Prix,2002 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2002-04-14,Completed,,1989-2005 V10 / V12
+200205,2002,5,Spanish Grand Prix,2002 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2002-04-28,Completed,,1989-2005 V10 / V12
+200206,2002,6,Austrian Grand Prix,2002 R06 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2002-05-12,Completed,,1989-2005 V10 / V12
+200207,2002,7,Monaco Grand Prix,2002 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2002-05-26,Completed,,1989-2005 V10 / V12
+200208,2002,8,Canadian Grand Prix,2002 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2002-06-09,Completed,,1989-2005 V10 / V12
+200209,2002,9,European Grand Prix,2002 R09 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2002-06-23,Completed,,1989-2005 V10 / V12
+200210,2002,10,British Grand Prix,2002 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2002-07-07,Completed,,1989-2005 V10 / V12
+200211,2002,11,French Grand Prix,2002 R11 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2002-07-21,Completed,,1989-2005 V10 / V12
+200212,2002,12,German Grand Prix,2002 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2002-07-28,Completed,,1989-2005 V10 / V12
+200213,2002,13,Hungarian Grand Prix,2002 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2002-08-18,Completed,,1989-2005 V10 / V12
+200214,2002,14,Belgian Grand Prix,2002 R14 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2002-09-01,Completed,,1989-2005 V10 / V12
+200215,2002,15,Italian Grand Prix,2002 R15 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2002-09-15,Completed,,1989-2005 V10 / V12
+200216,2002,16,United States Grand Prix,2002 R16 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2002-09-29,Completed,,1989-2005 V10 / V12
+200217,2002,17,Japanese Grand Prix,2002 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2002-10-13,Completed,,1989-2005 V10 / V12
+200301,2003,1,Australian Grand Prix,2003 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2003-03-09,Completed,,1989-2005 V10 / V12
+200302,2003,2,Malaysian Grand Prix,2003 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2003-03-23,Completed,,1989-2005 V10 / V12
+200303,2003,3,Brazilian Grand Prix,2003 R03 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2003-04-06,Completed,,1989-2005 V10 / V12
+200304,2003,4,San Marino Grand Prix,2003 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2003-04-20,Completed,,1989-2005 V10 / V12
+200305,2003,5,Spanish Grand Prix,2003 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2003-05-04,Completed,,1989-2005 V10 / V12
+200306,2003,6,Austrian Grand Prix,2003 R06 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2003-05-18,Completed,,1989-2005 V10 / V12
+200307,2003,7,Monaco Grand Prix,2003 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2003-06-01,Completed,,1989-2005 V10 / V12
+200308,2003,8,Canadian Grand Prix,2003 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2003-06-15,Completed,,1989-2005 V10 / V12
+200309,2003,9,European Grand Prix,2003 R09 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2003-06-29,Completed,,1989-2005 V10 / V12
+200310,2003,10,French Grand Prix,2003 R10 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2003-07-06,Completed,,1989-2005 V10 / V12
+200311,2003,11,British Grand Prix,2003 R11 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2003-07-20,Completed,,1989-2005 V10 / V12
+200312,2003,12,German Grand Prix,2003 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2003-08-03,Completed,,1989-2005 V10 / V12
+200313,2003,13,Hungarian Grand Prix,2003 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2003-08-24,Completed,,1989-2005 V10 / V12
+200314,2003,14,Italian Grand Prix,2003 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2003-09-14,Completed,,1989-2005 V10 / V12
+200315,2003,15,United States Grand Prix,2003 R15 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2003-09-28,Completed,,1989-2005 V10 / V12
+200316,2003,16,Japanese Grand Prix,2003 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2003-10-12,Completed,,1989-2005 V10 / V12
+200401,2004,1,Australian Grand Prix,2004 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2004-03-07,Completed,,1989-2005 V10 / V12
+200402,2004,2,Malaysian Grand Prix,2004 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2004-03-21,Completed,,1989-2005 V10 / V12
+200403,2004,3,Bahrain Grand Prix,2004 R03 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2004-04-04,Completed,,1989-2005 V10 / V12
+200404,2004,4,San Marino Grand Prix,2004 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2004-04-25,Completed,,1989-2005 V10 / V12
+200405,2004,5,Spanish Grand Prix,2004 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2004-05-09,Completed,,1989-2005 V10 / V12
+200406,2004,6,Monaco Grand Prix,2004 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2004-05-23,Completed,,1989-2005 V10 / V12
+200407,2004,7,European Grand Prix,2004 R07 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2004-05-30,Completed,,1989-2005 V10 / V12
+200408,2004,8,Canadian Grand Prix,2004 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2004-06-13,Completed,,1989-2005 V10 / V12
+200409,2004,9,United States Grand Prix,2004 R09 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2004-06-20,Completed,,1989-2005 V10 / V12
+200410,2004,10,French Grand Prix,2004 R10 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2004-07-04,Completed,,1989-2005 V10 / V12
+200411,2004,11,British Grand Prix,2004 R11 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2004-07-11,Completed,,1989-2005 V10 / V12
+200412,2004,12,German Grand Prix,2004 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2004-07-25,Completed,,1989-2005 V10 / V12
+200413,2004,13,Hungarian Grand Prix,2004 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2004-08-15,Completed,,1989-2005 V10 / V12
+200414,2004,14,Belgian Grand Prix,2004 R14 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2004-08-29,Completed,,1989-2005 V10 / V12
+200415,2004,15,Italian Grand Prix,2004 R15 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2004-09-12,Completed,,1989-2005 V10 / V12
+200416,2004,16,Chinese Grand Prix,2004 R16 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2004-09-26,Completed,,1989-2005 V10 / V12
+200417,2004,17,Japanese Grand Prix,2004 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2004-10-10,Completed,,1989-2005 V10 / V12
+200418,2004,18,Brazilian Grand Prix,2004 R18 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2004-10-24,Completed,,1989-2005 V10 / V12
+200501,2005,1,Australian Grand Prix,2005 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2005-03-06,Completed,,1989-2005 V10 / V12
+200502,2005,2,Malaysian Grand Prix,2005 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2005-03-20,Completed,,1989-2005 V10 / V12
+200503,2005,3,Bahrain Grand Prix,2005 R03 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2005-04-03,Completed,,1989-2005 V10 / V12
+200504,2005,4,San Marino Grand Prix,2005 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2005-04-24,Completed,,1989-2005 V10 / V12
+200505,2005,5,Spanish Grand Prix,2005 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2005-05-08,Completed,,1989-2005 V10 / V12
+200506,2005,6,Monaco Grand Prix,2005 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2005-05-22,Completed,,1989-2005 V10 / V12
+200507,2005,7,European Grand Prix,2005 R07 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2005-05-29,Completed,,1989-2005 V10 / V12
+200508,2005,8,Canadian Grand Prix,2005 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2005-06-12,Completed,,1989-2005 V10 / V12
+200509,2005,9,United States Grand Prix,2005 R09 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2005-06-19,Completed,,1989-2005 V10 / V12
+200510,2005,10,French Grand Prix,2005 R10 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2005-07-03,Completed,,1989-2005 V10 / V12
+200511,2005,11,British Grand Prix,2005 R11 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2005-07-10,Completed,,1989-2005 V10 / V12
+200512,2005,12,German Grand Prix,2005 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2005-07-24,Completed,,1989-2005 V10 / V12
+200513,2005,13,Hungarian Grand Prix,2005 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2005-07-31,Completed,,1989-2005 V10 / V12
+200514,2005,14,Turkish Grand Prix,2005 R14 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2005-08-21,Completed,,1989-2005 V10 / V12
+200515,2005,15,Italian Grand Prix,2005 R15 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2005-09-04,Completed,,1989-2005 V10 / V12
+200516,2005,16,Belgian Grand Prix,2005 R16 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2005-09-11,Completed,,1989-2005 V10 / V12
+200517,2005,17,Brazilian Grand Prix,2005 R17 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2005-09-25,Completed,,1989-2005 V10 / V12
+200518,2005,18,Japanese Grand Prix,2005 R18 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2005-10-09,Completed,,1989-2005 V10 / V12
+200519,2005,19,Chinese Grand Prix,2005 R19 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2005-10-16,Completed,,1989-2005 V10 / V12
+200601,2006,1,Bahrain Grand Prix,2006 R01 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2006-03-12,Completed,,2006-13 V8
+200602,2006,2,Malaysian Grand Prix,2006 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2006-03-19,Completed,,2006-13 V8
+200603,2006,3,Australian Grand Prix,2006 R03 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2006-04-02,Completed,,2006-13 V8
+200604,2006,4,San Marino Grand Prix,2006 R04 San Marino Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2006-04-23,Completed,,2006-13 V8
+200605,2006,5,European Grand Prix,2006 R05 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2006-05-07,Completed,,2006-13 V8
+200606,2006,6,Spanish Grand Prix,2006 R06 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2006-05-14,Completed,,2006-13 V8
+200607,2006,7,Monaco Grand Prix,2006 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2006-05-28,Completed,,2006-13 V8
+200608,2006,8,British Grand Prix,2006 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2006-06-11,Completed,,2006-13 V8
+200609,2006,9,Canadian Grand Prix,2006 R09 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2006-06-25,Completed,,2006-13 V8
+200610,2006,10,United States Grand Prix,2006 R10 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2006-07-02,Completed,,2006-13 V8
+200611,2006,11,French Grand Prix,2006 R11 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2006-07-16,Completed,,2006-13 V8
+200612,2006,12,German Grand Prix,2006 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2006-07-30,Completed,,2006-13 V8
+200613,2006,13,Hungarian Grand Prix,2006 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2006-08-06,Completed,,2006-13 V8
+200614,2006,14,Turkish Grand Prix,2006 R14 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2006-08-27,Completed,,2006-13 V8
+200615,2006,15,Italian Grand Prix,2006 R15 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2006-09-10,Completed,,2006-13 V8
+200616,2006,16,Chinese Grand Prix,2006 R16 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2006-10-01,Completed,,2006-13 V8
+200617,2006,17,Japanese Grand Prix,2006 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2006-10-08,Completed,,2006-13 V8
+200618,2006,18,Brazilian Grand Prix,2006 R18 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2006-10-22,Completed,,2006-13 V8
+200701,2007,1,Australian Grand Prix,2007 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2007-03-18,Completed,,2006-13 V8
+200702,2007,2,Malaysian Grand Prix,2007 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2007-04-08,Completed,,2006-13 V8
+200703,2007,3,Bahrain Grand Prix,2007 R03 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2007-04-15,Completed,,2006-13 V8
+200704,2007,4,Spanish Grand Prix,2007 R04 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2007-05-13,Completed,,2006-13 V8
+200705,2007,5,Monaco Grand Prix,2007 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2007-05-27,Completed,,2006-13 V8
+200706,2007,6,Canadian Grand Prix,2007 R06 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2007-06-10,Completed,,2006-13 V8
+200707,2007,7,United States Grand Prix,2007 R07 United States Grand Prix,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,2007-06-17,Completed,,2006-13 V8
+200708,2007,8,French Grand Prix,2007 R08 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2007-07-01,Completed,,2006-13 V8
+200709,2007,9,British Grand Prix,2007 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2007-07-08,Completed,,2006-13 V8
+200710,2007,10,European Grand Prix,2007 R10 European Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2007-07-22,Completed,,2006-13 V8
+200711,2007,11,Hungarian Grand Prix,2007 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2007-08-05,Completed,,2006-13 V8
+200712,2007,12,Turkish Grand Prix,2007 R12 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2007-08-26,Completed,,2006-13 V8
+200713,2007,13,Italian Grand Prix,2007 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2007-09-09,Completed,,2006-13 V8
+200714,2007,14,Belgian Grand Prix,2007 R14 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2007-09-16,Completed,,2006-13 V8
+200715,2007,15,Japanese Grand Prix,2007 R15 Japanese Grand Prix,fuji,Fuji Speedway,Oyama,Japan,2007-09-30,Completed,,2006-13 V8
+200716,2007,16,Chinese Grand Prix,2007 R16 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2007-10-07,Completed,,2006-13 V8
+200717,2007,17,Brazilian Grand Prix,2007 R17 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2007-10-21,Completed,,2006-13 V8
+200801,2008,1,Australian Grand Prix,2008 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2008-03-16,Completed,,2006-13 V8
+200802,2008,2,Malaysian Grand Prix,2008 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2008-03-23,Completed,,2006-13 V8
+200803,2008,3,Bahrain Grand Prix,2008 R03 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2008-04-06,Completed,,2006-13 V8
+200804,2008,4,Spanish Grand Prix,2008 R04 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2008-04-27,Completed,,2006-13 V8
+200805,2008,5,Turkish Grand Prix,2008 R05 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2008-05-11,Completed,,2006-13 V8
+200806,2008,6,Monaco Grand Prix,2008 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2008-05-25,Completed,,2006-13 V8
+200807,2008,7,Canadian Grand Prix,2008 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2008-06-08,Completed,,2006-13 V8
+200808,2008,8,French Grand Prix,2008 R08 French Grand Prix,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,2008-06-22,Completed,,2006-13 V8
+200809,2008,9,British Grand Prix,2008 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2008-07-06,Completed,,2006-13 V8
+200810,2008,10,German Grand Prix,2008 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2008-07-20,Completed,,2006-13 V8
+200811,2008,11,Hungarian Grand Prix,2008 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2008-08-03,Completed,,2006-13 V8
+200812,2008,12,European Grand Prix,2008 R12 European Grand Prix,valencia,Valencia Street Circuit,Valencia,Spain,2008-08-24,Completed,,2006-13 V8
+200813,2008,13,Belgian Grand Prix,2008 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2008-09-07,Completed,,2006-13 V8
+200814,2008,14,Italian Grand Prix,2008 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2008-09-14,Completed,,2006-13 V8
+200815,2008,15,Singapore Grand Prix,2008 R15 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2008-09-28,Completed,,2006-13 V8
+200816,2008,16,Japanese Grand Prix,2008 R16 Japanese Grand Prix,fuji,Fuji Speedway,Oyama,Japan,2008-10-12,Completed,,2006-13 V8
+200817,2008,17,Chinese Grand Prix,2008 R17 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2008-10-19,Completed,,2006-13 V8
+200818,2008,18,Brazilian Grand Prix,2008 R18 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2008-11-02,Completed,,2006-13 V8
+200901,2009,1,Australian Grand Prix,2009 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2009-03-29,Completed,,2006-13 V8
+200902,2009,2,Malaysian Grand Prix,2009 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2009-04-05,Completed,,2006-13 V8
+200903,2009,3,Chinese Grand Prix,2009 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2009-04-19,Completed,,2006-13 V8
+200904,2009,4,Bahrain Grand Prix,2009 R04 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2009-04-26,Completed,,2006-13 V8
+200905,2009,5,Spanish Grand Prix,2009 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2009-05-10,Completed,,2006-13 V8
+200906,2009,6,Monaco Grand Prix,2009 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2009-05-24,Completed,,2006-13 V8
+200907,2009,7,Turkish Grand Prix,2009 R07 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2009-06-07,Completed,,2006-13 V8
+200908,2009,8,British Grand Prix,2009 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2009-06-21,Completed,,2006-13 V8
+200909,2009,9,German Grand Prix,2009 R09 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2009-07-12,Completed,,2006-13 V8
+200910,2009,10,Hungarian Grand Prix,2009 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2009-07-26,Completed,,2006-13 V8
+200911,2009,11,European Grand Prix,2009 R11 European Grand Prix,valencia,Valencia Street Circuit,Valencia,Spain,2009-08-23,Completed,,2006-13 V8
+200912,2009,12,Belgian Grand Prix,2009 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2009-08-30,Completed,,2006-13 V8
+200913,2009,13,Italian Grand Prix,2009 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2009-09-13,Completed,,2006-13 V8
+200914,2009,14,Singapore Grand Prix,2009 R14 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2009-09-27,Completed,,2006-13 V8
+200915,2009,15,Japanese Grand Prix,2009 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2009-10-04,Completed,,2006-13 V8
+200916,2009,16,Brazilian Grand Prix,2009 R16 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2009-10-18,Completed,,2006-13 V8
+200917,2009,17,Abu Dhabi Grand Prix,2009 R17 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2009-11-01,Completed,,2006-13 V8
+201001,2010,1,Bahrain Grand Prix,2010 R01 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2010-03-14,Completed,,2006-13 V8
+201002,2010,2,Australian Grand Prix,2010 R02 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2010-03-28,Completed,,2006-13 V8
+201003,2010,3,Malaysian Grand Prix,2010 R03 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2010-04-04,Completed,,2006-13 V8
+201004,2010,4,Chinese Grand Prix,2010 R04 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2010-04-18,Completed,,2006-13 V8
+201005,2010,5,Spanish Grand Prix,2010 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2010-05-09,Completed,,2006-13 V8
+201006,2010,6,Monaco Grand Prix,2010 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2010-05-16,Completed,,2006-13 V8
+201007,2010,7,Turkish Grand Prix,2010 R07 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2010-05-30,Completed,,2006-13 V8
+201008,2010,8,Canadian Grand Prix,2010 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2010-06-13,Completed,,2006-13 V8
+201009,2010,9,European Grand Prix,2010 R09 European Grand Prix,valencia,Valencia Street Circuit,Valencia,Spain,2010-06-27,Completed,,2006-13 V8
+201010,2010,10,British Grand Prix,2010 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2010-07-11,Completed,,2006-13 V8
+201011,2010,11,German Grand Prix,2010 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2010-07-25,Completed,,2006-13 V8
+201012,2010,12,Hungarian Grand Prix,2010 R12 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2010-08-01,Completed,,2006-13 V8
+201013,2010,13,Belgian Grand Prix,2010 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2010-08-29,Completed,,2006-13 V8
+201014,2010,14,Italian Grand Prix,2010 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2010-09-12,Completed,,2006-13 V8
+201015,2010,15,Singapore Grand Prix,2010 R15 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2010-09-26,Completed,,2006-13 V8
+201016,2010,16,Japanese Grand Prix,2010 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2010-10-10,Completed,,2006-13 V8
+201017,2010,17,Korean Grand Prix,2010 R17 Korean Grand Prix,yeongam,Korean International Circuit,Yeongam County,Korea,2010-10-24,Completed,,2006-13 V8
+201018,2010,18,Brazilian Grand Prix,2010 R18 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2010-11-07,Completed,,2006-13 V8
+201019,2010,19,Abu Dhabi Grand Prix,2010 R19 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2010-11-14,Completed,,2006-13 V8
+201101,2011,1,Australian Grand Prix,2011 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2011-03-27,Completed,,2006-13 V8
+201102,2011,2,Malaysian Grand Prix,2011 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2011-04-10,Completed,,2006-13 V8
+201103,2011,3,Chinese Grand Prix,2011 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2011-04-17,Completed,,2006-13 V8
+201104,2011,4,Turkish Grand Prix,2011 R04 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2011-05-08,Completed,,2006-13 V8
+201105,2011,5,Spanish Grand Prix,2011 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2011-05-22,Completed,,2006-13 V8
+201106,2011,6,Monaco Grand Prix,2011 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2011-05-29,Completed,,2006-13 V8
+201107,2011,7,Canadian Grand Prix,2011 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2011-06-12,Completed,,2006-13 V8
+201108,2011,8,European Grand Prix,2011 R08 European Grand Prix,valencia,Valencia Street Circuit,Valencia,Spain,2011-06-26,Completed,,2006-13 V8
+201109,2011,9,British Grand Prix,2011 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2011-07-10,Completed,,2006-13 V8
+201110,2011,10,German Grand Prix,2011 R10 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2011-07-24,Completed,,2006-13 V8
+201111,2011,11,Hungarian Grand Prix,2011 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2011-07-31,Completed,,2006-13 V8
+201112,2011,12,Belgian Grand Prix,2011 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2011-08-28,Completed,,2006-13 V8
+201113,2011,13,Italian Grand Prix,2011 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2011-09-11,Completed,,2006-13 V8
+201114,2011,14,Singapore Grand Prix,2011 R14 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2011-09-25,Completed,,2006-13 V8
+201115,2011,15,Japanese Grand Prix,2011 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2011-10-09,Completed,,2006-13 V8
+201116,2011,16,Korean Grand Prix,2011 R16 Korean Grand Prix,yeongam,Korean International Circuit,Yeongam County,Korea,2011-10-16,Completed,,2006-13 V8
+201117,2011,17,Indian Grand Prix,2011 R17 Indian Grand Prix,buddh,Buddh International Circuit,Uttar Pradesh,India,2011-10-30,Completed,,2006-13 V8
+201118,2011,18,Abu Dhabi Grand Prix,2011 R18 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2011-11-13,Completed,,2006-13 V8
+201119,2011,19,Brazilian Grand Prix,2011 R19 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2011-11-27,Completed,,2006-13 V8
+201201,2012,1,Australian Grand Prix,2012 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2012-03-18,Completed,,2006-13 V8
+201202,2012,2,Malaysian Grand Prix,2012 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2012-03-25,Completed,,2006-13 V8
+201203,2012,3,Chinese Grand Prix,2012 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2012-04-15,Completed,,2006-13 V8
+201204,2012,4,Bahrain Grand Prix,2012 R04 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2012-04-22,Completed,,2006-13 V8
+201205,2012,5,Spanish Grand Prix,2012 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2012-05-13,Completed,,2006-13 V8
+201206,2012,6,Monaco Grand Prix,2012 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2012-05-27,Completed,,2006-13 V8
+201207,2012,7,Canadian Grand Prix,2012 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2012-06-10,Completed,,2006-13 V8
+201208,2012,8,European Grand Prix,2012 R08 European Grand Prix,valencia,Valencia Street Circuit,Valencia,Spain,2012-06-24,Completed,,2006-13 V8
+201209,2012,9,British Grand Prix,2012 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2012-07-08,Completed,,2006-13 V8
+201210,2012,10,German Grand Prix,2012 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2012-07-22,Completed,,2006-13 V8
+201211,2012,11,Hungarian Grand Prix,2012 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2012-07-29,Completed,,2006-13 V8
+201212,2012,12,Belgian Grand Prix,2012 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2012-09-02,Completed,,2006-13 V8
+201213,2012,13,Italian Grand Prix,2012 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2012-09-09,Completed,,2006-13 V8
+201214,2012,14,Singapore Grand Prix,2012 R14 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2012-09-23,Completed,,2006-13 V8
+201215,2012,15,Japanese Grand Prix,2012 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2012-10-07,Completed,,2006-13 V8
+201216,2012,16,Korean Grand Prix,2012 R16 Korean Grand Prix,yeongam,Korean International Circuit,Yeongam County,Korea,2012-10-14,Completed,,2006-13 V8
+201217,2012,17,Indian Grand Prix,2012 R17 Indian Grand Prix,buddh,Buddh International Circuit,Uttar Pradesh,India,2012-10-28,Completed,,2006-13 V8
+201218,2012,18,Abu Dhabi Grand Prix,2012 R18 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2012-11-04,Completed,,2006-13 V8
+201219,2012,19,United States Grand Prix,2012 R19 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2012-11-18,Completed,,2006-13 V8
+201220,2012,20,Brazilian Grand Prix,2012 R20 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2012-11-25,Completed,,2006-13 V8
+201301,2013,1,Australian Grand Prix,2013 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2013-03-17,Completed,,2006-13 V8
+201302,2013,2,Malaysian Grand Prix,2013 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2013-03-24,Completed,,2006-13 V8
+201303,2013,3,Chinese Grand Prix,2013 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2013-04-14,Completed,,2006-13 V8
+201304,2013,4,Bahrain Grand Prix,2013 R04 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2013-04-21,Completed,,2006-13 V8
+201305,2013,5,Spanish Grand Prix,2013 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2013-05-12,Completed,,2006-13 V8
+201306,2013,6,Monaco Grand Prix,2013 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2013-05-26,Completed,,2006-13 V8
+201307,2013,7,Canadian Grand Prix,2013 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2013-06-09,Completed,,2006-13 V8
+201308,2013,8,British Grand Prix,2013 R08 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2013-06-30,Completed,,2006-13 V8
+201309,2013,9,German Grand Prix,2013 R09 German Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2013-07-07,Completed,,2006-13 V8
+201310,2013,10,Hungarian Grand Prix,2013 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2013-07-28,Completed,,2006-13 V8
+201311,2013,11,Belgian Grand Prix,2013 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2013-08-25,Completed,,2006-13 V8
+201312,2013,12,Italian Grand Prix,2013 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2013-09-08,Completed,,2006-13 V8
+201313,2013,13,Singapore Grand Prix,2013 R13 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2013-09-22,Completed,,2006-13 V8
+201314,2013,14,Korean Grand Prix,2013 R14 Korean Grand Prix,yeongam,Korean International Circuit,Yeongam County,Korea,2013-10-06,Completed,,2006-13 V8
+201315,2013,15,Japanese Grand Prix,2013 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2013-10-13,Completed,,2006-13 V8
+201316,2013,16,Indian Grand Prix,2013 R16 Indian Grand Prix,buddh,Buddh International Circuit,Uttar Pradesh,India,2013-10-27,Completed,,2006-13 V8
+201317,2013,17,Abu Dhabi Grand Prix,2013 R17 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2013-11-03,Completed,,2006-13 V8
+201318,2013,18,United States Grand Prix,2013 R18 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2013-11-17,Completed,,2006-13 V8
+201319,2013,19,Brazilian Grand Prix,2013 R19 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2013-11-24,Completed,,2006-13 V8
+201401,2014,1,Australian Grand Prix,2014 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2014-03-16,Completed,,2014-21 Hybrid V6
+201402,2014,2,Malaysian Grand Prix,2014 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2014-03-30,Completed,,2014-21 Hybrid V6
+201403,2014,3,Bahrain Grand Prix,2014 R03 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2014-04-06,Completed,,2014-21 Hybrid V6
+201404,2014,4,Chinese Grand Prix,2014 R04 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2014-04-20,Completed,,2014-21 Hybrid V6
+201405,2014,5,Spanish Grand Prix,2014 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2014-05-11,Completed,,2014-21 Hybrid V6
+201406,2014,6,Monaco Grand Prix,2014 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2014-05-25,Completed,,2014-21 Hybrid V6
+201407,2014,7,Canadian Grand Prix,2014 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2014-06-08,Completed,,2014-21 Hybrid V6
+201408,2014,8,Austrian Grand Prix,2014 R08 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2014-06-22,Completed,,2014-21 Hybrid V6
+201409,2014,9,British Grand Prix,2014 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2014-07-06,Completed,,2014-21 Hybrid V6
+201410,2014,10,German Grand Prix,2014 R10 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2014-07-20,Completed,,2014-21 Hybrid V6
+201411,2014,11,Hungarian Grand Prix,2014 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2014-07-27,Completed,,2014-21 Hybrid V6
+201412,2014,12,Belgian Grand Prix,2014 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2014-08-24,Completed,,2014-21 Hybrid V6
+201413,2014,13,Italian Grand Prix,2014 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2014-09-07,Completed,,2014-21 Hybrid V6
+201414,2014,14,Singapore Grand Prix,2014 R14 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2014-09-21,Completed,,2014-21 Hybrid V6
+201415,2014,15,Japanese Grand Prix,2014 R15 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2014-10-05,Completed,,2014-21 Hybrid V6
+201416,2014,16,Russian Grand Prix,2014 R16 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2014-10-12,Completed,,2014-21 Hybrid V6
+201417,2014,17,United States Grand Prix,2014 R17 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2014-11-02,Completed,,2014-21 Hybrid V6
+201418,2014,18,Brazilian Grand Prix,2014 R18 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2014-11-09,Completed,,2014-21 Hybrid V6
+201419,2014,19,Abu Dhabi Grand Prix,2014 R19 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2014-11-23,Completed,,2014-21 Hybrid V6
+201501,2015,1,Australian Grand Prix,2015 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2015-03-15,Completed,,2014-21 Hybrid V6
+201502,2015,2,Malaysian Grand Prix,2015 R02 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2015-03-29,Completed,,2014-21 Hybrid V6
+201503,2015,3,Chinese Grand Prix,2015 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2015-04-12,Completed,,2014-21 Hybrid V6
+201504,2015,4,Bahrain Grand Prix,2015 R04 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2015-04-19,Completed,,2014-21 Hybrid V6
+201505,2015,5,Spanish Grand Prix,2015 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2015-05-10,Completed,,2014-21 Hybrid V6
+201506,2015,6,Monaco Grand Prix,2015 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2015-05-24,Completed,,2014-21 Hybrid V6
+201507,2015,7,Canadian Grand Prix,2015 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2015-06-07,Completed,,2014-21 Hybrid V6
+201508,2015,8,Austrian Grand Prix,2015 R08 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2015-06-21,Completed,,2014-21 Hybrid V6
+201509,2015,9,British Grand Prix,2015 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2015-07-05,Completed,,2014-21 Hybrid V6
+201510,2015,10,Hungarian Grand Prix,2015 R10 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2015-07-26,Completed,,2014-21 Hybrid V6
+201511,2015,11,Belgian Grand Prix,2015 R11 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2015-08-23,Completed,,2014-21 Hybrid V6
+201512,2015,12,Italian Grand Prix,2015 R12 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2015-09-06,Completed,,2014-21 Hybrid V6
+201513,2015,13,Singapore Grand Prix,2015 R13 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2015-09-20,Completed,,2014-21 Hybrid V6
+201514,2015,14,Japanese Grand Prix,2015 R14 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2015-09-27,Completed,,2014-21 Hybrid V6
+201515,2015,15,Russian Grand Prix,2015 R15 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2015-10-11,Completed,,2014-21 Hybrid V6
+201516,2015,16,United States Grand Prix,2015 R16 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2015-10-25,Completed,,2014-21 Hybrid V6
+201517,2015,17,Mexican Grand Prix,2015 R17 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2015-11-01,Completed,,2014-21 Hybrid V6
+201518,2015,18,Brazilian Grand Prix,2015 R18 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2015-11-15,Completed,,2014-21 Hybrid V6
+201519,2015,19,Abu Dhabi Grand Prix,2015 R19 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2015-11-29,Completed,,2014-21 Hybrid V6
+201601,2016,1,Australian Grand Prix,2016 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2016-03-20,Completed,,2014-21 Hybrid V6
+201602,2016,2,Bahrain Grand Prix,2016 R02 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2016-04-03,Completed,,2014-21 Hybrid V6
+201603,2016,3,Chinese Grand Prix,2016 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2016-04-17,Completed,,2014-21 Hybrid V6
+201604,2016,4,Russian Grand Prix,2016 R04 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2016-05-01,Completed,,2014-21 Hybrid V6
+201605,2016,5,Spanish Grand Prix,2016 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2016-05-15,Completed,,2014-21 Hybrid V6
+201606,2016,6,Monaco Grand Prix,2016 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2016-05-29,Completed,,2014-21 Hybrid V6
+201607,2016,7,Canadian Grand Prix,2016 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2016-06-12,Completed,,2014-21 Hybrid V6
+201608,2016,8,European Grand Prix,2016 R08 European Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2016-06-19,Completed,,2014-21 Hybrid V6
+201609,2016,9,Austrian Grand Prix,2016 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2016-07-03,Completed,,2014-21 Hybrid V6
+201610,2016,10,British Grand Prix,2016 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2016-07-10,Completed,,2014-21 Hybrid V6
+201611,2016,11,Hungarian Grand Prix,2016 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2016-07-24,Completed,,2014-21 Hybrid V6
+201612,2016,12,German Grand Prix,2016 R12 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2016-07-31,Completed,,2014-21 Hybrid V6
+201613,2016,13,Belgian Grand Prix,2016 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2016-08-28,Completed,,2014-21 Hybrid V6
+201614,2016,14,Italian Grand Prix,2016 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2016-09-04,Completed,,2014-21 Hybrid V6
+201615,2016,15,Singapore Grand Prix,2016 R15 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2016-09-18,Completed,,2014-21 Hybrid V6
+201616,2016,16,Malaysian Grand Prix,2016 R16 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2016-10-02,Completed,,2014-21 Hybrid V6
+201617,2016,17,Japanese Grand Prix,2016 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2016-10-09,Completed,,2014-21 Hybrid V6
+201618,2016,18,United States Grand Prix,2016 R18 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2016-10-23,Completed,,2014-21 Hybrid V6
+201619,2016,19,Mexican Grand Prix,2016 R19 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2016-10-30,Completed,,2014-21 Hybrid V6
+201620,2016,20,Brazilian Grand Prix,2016 R20 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2016-11-13,Completed,,2014-21 Hybrid V6
+201621,2016,21,Abu Dhabi Grand Prix,2016 R21 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2016-11-27,Completed,,2014-21 Hybrid V6
+201701,2017,1,Australian Grand Prix,2017 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2017-03-26,Completed,,2014-21 Hybrid V6
+201702,2017,2,Chinese Grand Prix,2017 R02 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2017-04-09,Completed,,2014-21 Hybrid V6
+201703,2017,3,Bahrain Grand Prix,2017 R03 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2017-04-16,Completed,,2014-21 Hybrid V6
+201704,2017,4,Russian Grand Prix,2017 R04 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2017-04-30,Completed,,2014-21 Hybrid V6
+201705,2017,5,Spanish Grand Prix,2017 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2017-05-14,Completed,,2014-21 Hybrid V6
+201706,2017,6,Monaco Grand Prix,2017 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2017-05-28,Completed,,2014-21 Hybrid V6
+201707,2017,7,Canadian Grand Prix,2017 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2017-06-11,Completed,,2014-21 Hybrid V6
+201708,2017,8,Azerbaijan Grand Prix,2017 R08 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2017-06-25,Completed,,2014-21 Hybrid V6
+201709,2017,9,Austrian Grand Prix,2017 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2017-07-09,Completed,,2014-21 Hybrid V6
+201710,2017,10,British Grand Prix,2017 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2017-07-16,Completed,,2014-21 Hybrid V6
+201711,2017,11,Hungarian Grand Prix,2017 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2017-07-30,Completed,,2014-21 Hybrid V6
+201712,2017,12,Belgian Grand Prix,2017 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2017-08-27,Completed,,2014-21 Hybrid V6
+201713,2017,13,Italian Grand Prix,2017 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2017-09-03,Completed,,2014-21 Hybrid V6
+201714,2017,14,Singapore Grand Prix,2017 R14 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2017-09-17,Completed,,2014-21 Hybrid V6
+201715,2017,15,Malaysian Grand Prix,2017 R15 Malaysian Grand Prix,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2017-10-01,Completed,,2014-21 Hybrid V6
+201716,2017,16,Japanese Grand Prix,2017 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2017-10-08,Completed,,2014-21 Hybrid V6
+201717,2017,17,United States Grand Prix,2017 R17 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2017-10-22,Completed,,2014-21 Hybrid V6
+201718,2017,18,Mexican Grand Prix,2017 R18 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2017-10-29,Completed,,2014-21 Hybrid V6
+201719,2017,19,Brazilian Grand Prix,2017 R19 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2017-11-12,Completed,,2014-21 Hybrid V6
+201720,2017,20,Abu Dhabi Grand Prix,2017 R20 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2017-11-26,Completed,,2014-21 Hybrid V6
+201801,2018,1,Australian Grand Prix,2018 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2018-03-25,Completed,,2014-21 Hybrid V6
+201802,2018,2,Bahrain Grand Prix,2018 R02 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2018-04-08,Completed,,2014-21 Hybrid V6
+201803,2018,3,Chinese Grand Prix,2018 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2018-04-15,Completed,,2014-21 Hybrid V6
+201804,2018,4,Azerbaijan Grand Prix,2018 R04 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2018-04-29,Completed,,2014-21 Hybrid V6
+201805,2018,5,Spanish Grand Prix,2018 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2018-05-13,Completed,,2014-21 Hybrid V6
+201806,2018,6,Monaco Grand Prix,2018 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2018-05-27,Completed,,2014-21 Hybrid V6
+201807,2018,7,Canadian Grand Prix,2018 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2018-06-10,Completed,,2014-21 Hybrid V6
+201808,2018,8,French Grand Prix,2018 R08 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,2018-06-24,Completed,,2014-21 Hybrid V6
+201809,2018,9,Austrian Grand Prix,2018 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2018-07-01,Completed,,2014-21 Hybrid V6
+201810,2018,10,British Grand Prix,2018 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2018-07-08,Completed,,2014-21 Hybrid V6
+201811,2018,11,German Grand Prix,2018 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2018-07-22,Completed,,2014-21 Hybrid V6
+201812,2018,12,Hungarian Grand Prix,2018 R12 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2018-07-29,Completed,,2014-21 Hybrid V6
+201813,2018,13,Belgian Grand Prix,2018 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2018-08-26,Completed,,2014-21 Hybrid V6
+201814,2018,14,Italian Grand Prix,2018 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2018-09-02,Completed,,2014-21 Hybrid V6
+201815,2018,15,Singapore Grand Prix,2018 R15 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2018-09-16,Completed,,2014-21 Hybrid V6
+201816,2018,16,Russian Grand Prix,2018 R16 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2018-09-30,Completed,,2014-21 Hybrid V6
+201817,2018,17,Japanese Grand Prix,2018 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2018-10-07,Completed,,2014-21 Hybrid V6
+201818,2018,18,United States Grand Prix,2018 R18 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2018-10-21,Completed,,2014-21 Hybrid V6
+201819,2018,19,Mexican Grand Prix,2018 R19 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2018-10-28,Completed,,2014-21 Hybrid V6
+201820,2018,20,Brazilian Grand Prix,2018 R20 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2018-11-11,Completed,,2014-21 Hybrid V6
+201821,2018,21,Abu Dhabi Grand Prix,2018 R21 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2018-11-25,Completed,,2014-21 Hybrid V6
+201901,2019,1,Australian Grand Prix,2019 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2019-03-17,Completed,,2014-21 Hybrid V6
+201902,2019,2,Bahrain Grand Prix,2019 R02 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2019-03-31,Completed,,2014-21 Hybrid V6
+201903,2019,3,Chinese Grand Prix,2019 R03 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2019-04-14,Completed,,2014-21 Hybrid V6
+201904,2019,4,Azerbaijan Grand Prix,2019 R04 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2019-04-28,Completed,,2014-21 Hybrid V6
+201905,2019,5,Spanish Grand Prix,2019 R05 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2019-05-12,Completed,,2014-21 Hybrid V6
+201906,2019,6,Monaco Grand Prix,2019 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2019-05-26,Completed,,2014-21 Hybrid V6
+201907,2019,7,Canadian Grand Prix,2019 R07 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2019-06-09,Completed,,2014-21 Hybrid V6
+201908,2019,8,French Grand Prix,2019 R08 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,2019-06-23,Completed,,2014-21 Hybrid V6
+201909,2019,9,Austrian Grand Prix,2019 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2019-06-30,Completed,,2014-21 Hybrid V6
+201910,2019,10,British Grand Prix,2019 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2019-07-14,Completed,,2014-21 Hybrid V6
+201911,2019,11,German Grand Prix,2019 R11 German Grand Prix,hockenheimring,Hockenheimring,Hockenheim,Germany,2019-07-28,Completed,,2014-21 Hybrid V6
+201912,2019,12,Hungarian Grand Prix,2019 R12 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2019-08-04,Completed,,2014-21 Hybrid V6
+201913,2019,13,Belgian Grand Prix,2019 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2019-09-01,Completed,,2014-21 Hybrid V6
+201914,2019,14,Italian Grand Prix,2019 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2019-09-08,Completed,,2014-21 Hybrid V6
+201915,2019,15,Singapore Grand Prix,2019 R15 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2019-09-22,Completed,,2014-21 Hybrid V6
+201916,2019,16,Russian Grand Prix,2019 R16 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2019-09-29,Completed,,2014-21 Hybrid V6
+201917,2019,17,Japanese Grand Prix,2019 R17 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2019-10-13,Completed,,2014-21 Hybrid V6
+201918,2019,18,Mexican Grand Prix,2019 R18 Mexican Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2019-10-27,Completed,,2014-21 Hybrid V6
+201919,2019,19,United States Grand Prix,2019 R19 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2019-11-03,Completed,,2014-21 Hybrid V6
+201920,2019,20,Brazilian Grand Prix,2019 R20 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2019-11-17,Completed,,2014-21 Hybrid V6
+201921,2019,21,Abu Dhabi Grand Prix,2019 R21 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2019-12-01,Completed,,2014-21 Hybrid V6
+202001,2020,1,Austrian Grand Prix,2020 R01 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2020-07-05,Completed,,2014-21 Hybrid V6
+202002,2020,2,Styrian Grand Prix,2020 R02 Styrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2020-07-12,Completed,,2014-21 Hybrid V6
+202003,2020,3,Hungarian Grand Prix,2020 R03 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2020-07-19,Completed,,2014-21 Hybrid V6
+202004,2020,4,British Grand Prix,2020 R04 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2020-08-02,Completed,,2014-21 Hybrid V6
+202005,2020,5,70th Anniversary Grand Prix,2020 R05 70th Anniversary Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2020-08-09,Completed,,2014-21 Hybrid V6
+202006,2020,6,Spanish Grand Prix,2020 R06 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2020-08-16,Completed,,2014-21 Hybrid V6
+202007,2020,7,Belgian Grand Prix,2020 R07 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2020-08-30,Completed,,2014-21 Hybrid V6
+202008,2020,8,Italian Grand Prix,2020 R08 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2020-09-06,Completed,,2014-21 Hybrid V6
+202009,2020,9,Tuscan Grand Prix,2020 R09 Tuscan Grand Prix,mugello,Autodromo Internazionale del Mugello,Mugello,Italy,2020-09-13,Completed,,2014-21 Hybrid V6
+202010,2020,10,Russian Grand Prix,2020 R10 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2020-09-27,Completed,,2014-21 Hybrid V6
+202011,2020,11,Eifel Grand Prix,2020 R11 Eifel Grand Prix,nurburgring,Nürburgring,Nürburg,Germany,2020-10-11,Completed,,2014-21 Hybrid V6
+202012,2020,12,Portuguese Grand Prix,2020 R12 Portuguese Grand Prix,portimao,Autódromo Internacional do Algarve,Portimão,Portugal,2020-10-25,Completed,,2014-21 Hybrid V6
+202013,2020,13,Emilia Romagna Grand Prix,2020 R13 Emilia Romagna Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2020-11-01,Completed,,2014-21 Hybrid V6
+202014,2020,14,Turkish Grand Prix,2020 R14 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2020-11-15,Completed,,2014-21 Hybrid V6
+202015,2020,15,Bahrain Grand Prix,2020 R15 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2020-11-29,Completed,,2014-21 Hybrid V6
+202016,2020,16,Sakhir Grand Prix,2020 R16 Sakhir Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2020-12-06,Completed,,2014-21 Hybrid V6
+202017,2020,17,Abu Dhabi Grand Prix,2020 R17 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2020-12-13,Completed,,2014-21 Hybrid V6
+202101,2021,1,Bahrain Grand Prix,2021 R01 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2021-03-28,Completed,,2014-21 Hybrid V6
+202102,2021,2,Emilia Romagna Grand Prix,2021 R02 Emilia Romagna Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2021-04-18,Completed,,2014-21 Hybrid V6
+202103,2021,3,Portuguese Grand Prix,2021 R03 Portuguese Grand Prix,portimao,Autódromo Internacional do Algarve,Portimão,Portugal,2021-05-02,Completed,,2014-21 Hybrid V6
+202104,2021,4,Spanish Grand Prix,2021 R04 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2021-05-09,Completed,,2014-21 Hybrid V6
+202105,2021,5,Monaco Grand Prix,2021 R05 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2021-05-23,Completed,,2014-21 Hybrid V6
+202106,2021,6,Azerbaijan Grand Prix,2021 R06 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2021-06-06,Completed,,2014-21 Hybrid V6
+202107,2021,7,French Grand Prix,2021 R07 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,2021-06-20,Completed,,2014-21 Hybrid V6
+202108,2021,8,Styrian Grand Prix,2021 R08 Styrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2021-06-27,Completed,,2014-21 Hybrid V6
+202109,2021,9,Austrian Grand Prix,2021 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2021-07-04,Completed,,2014-21 Hybrid V6
+202110,2021,10,British Grand Prix,2021 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2021-07-18,Completed,,2014-21 Hybrid V6
+202111,2021,11,Hungarian Grand Prix,2021 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2021-08-01,Completed,,2014-21 Hybrid V6
+202112,2021,12,Belgian Grand Prix,2021 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2021-08-29,Completed,,2014-21 Hybrid V6
+202113,2021,13,Dutch Grand Prix,2021 R13 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2021-09-05,Completed,,2014-21 Hybrid V6
+202114,2021,14,Italian Grand Prix,2021 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2021-09-12,Completed,,2014-21 Hybrid V6
+202115,2021,15,Russian Grand Prix,2021 R15 Russian Grand Prix,sochi,Sochi Autodrom,Sochi,Russia,2021-09-26,Completed,,2014-21 Hybrid V6
+202116,2021,16,Turkish Grand Prix,2021 R16 Turkish Grand Prix,istanbul,Istanbul Park,Istanbul,Turkey,2021-10-10,Completed,,2014-21 Hybrid V6
+202117,2021,17,United States Grand Prix,2021 R17 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2021-10-24,Completed,,2014-21 Hybrid V6
+202118,2021,18,Mexico City Grand Prix,2021 R18 Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2021-11-07,Completed,,2014-21 Hybrid V6
+202119,2021,19,São Paulo Grand Prix,2021 R19 São Paulo Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2021-11-14,Completed,,2014-21 Hybrid V6
+202120,2021,20,Qatar Grand Prix,2021 R20 Qatar Grand Prix,losail,Lusail International Circuit,Lusail,Qatar,2021-11-21,Completed,,2014-21 Hybrid V6
+202121,2021,21,Saudi Arabian Grand Prix,2021 R21 Saudi Arabian Grand Prix,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,2021-12-05,Completed,,2014-21 Hybrid V6
+202122,2021,22,Abu Dhabi Grand Prix,2021 R22 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2021-12-12,Completed,,2014-21 Hybrid V6
+202201,2022,1,Bahrain Grand Prix,2022 R01 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2022-03-20,Completed,,2022-25 Ground effect
+202202,2022,2,Saudi Arabian Grand Prix,2022 R02 Saudi Arabian Grand Prix,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,2022-03-27,Completed,,2022-25 Ground effect
+202203,2022,3,Australian Grand Prix,2022 R03 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2022-04-10,Completed,,2022-25 Ground effect
+202204,2022,4,Emilia Romagna Grand Prix,2022 R04 Emilia Romagna Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2022-04-24,Completed,,2022-25 Ground effect
+202205,2022,5,Miami Grand Prix,2022 R05 Miami Grand Prix,miami,Miami International Autodrome,Miami,USA,2022-05-08,Completed,,2022-25 Ground effect
+202206,2022,6,Spanish Grand Prix,2022 R06 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2022-05-22,Completed,,2022-25 Ground effect
+202207,2022,7,Monaco Grand Prix,2022 R07 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2022-05-29,Completed,,2022-25 Ground effect
+202208,2022,8,Azerbaijan Grand Prix,2022 R08 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2022-06-12,Completed,,2022-25 Ground effect
+202209,2022,9,Canadian Grand Prix,2022 R09 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2022-06-19,Completed,,2022-25 Ground effect
+202210,2022,10,British Grand Prix,2022 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2022-07-03,Completed,,2022-25 Ground effect
+202211,2022,11,Austrian Grand Prix,2022 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2022-07-10,Completed,,2022-25 Ground effect
+202212,2022,12,French Grand Prix,2022 R12 French Grand Prix,ricard,Circuit Paul Ricard,Le Castellet,France,2022-07-24,Completed,,2022-25 Ground effect
+202213,2022,13,Hungarian Grand Prix,2022 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2022-07-31,Completed,,2022-25 Ground effect
+202214,2022,14,Belgian Grand Prix,2022 R14 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2022-08-28,Completed,,2022-25 Ground effect
+202215,2022,15,Dutch Grand Prix,2022 R15 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2022-09-04,Completed,,2022-25 Ground effect
+202216,2022,16,Italian Grand Prix,2022 R16 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2022-09-11,Completed,,2022-25 Ground effect
+202217,2022,17,Singapore Grand Prix,2022 R17 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2022-10-02,Completed,,2022-25 Ground effect
+202218,2022,18,Japanese Grand Prix,2022 R18 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2022-10-09,Completed,,2022-25 Ground effect
+202219,2022,19,United States Grand Prix,2022 R19 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2022-10-23,Completed,,2022-25 Ground effect
+202220,2022,20,Mexico City Grand Prix,2022 R20 Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2022-10-30,Completed,,2022-25 Ground effect
+202221,2022,21,São Paulo Grand Prix,2022 R21 São Paulo Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2022-11-13,Completed,,2022-25 Ground effect
+202222,2022,22,Abu Dhabi Grand Prix,2022 R22 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2022-11-20,Completed,,2022-25 Ground effect
+202301,2023,1,Bahrain Grand Prix,2023 R01 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2023-03-05,Completed,,2022-25 Ground effect
+202302,2023,2,Saudi Arabian Grand Prix,2023 R02 Saudi Arabian Grand Prix,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,2023-03-19,Completed,,2022-25 Ground effect
+202303,2023,3,Australian Grand Prix,2023 R03 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2023-04-02,Completed,,2022-25 Ground effect
+202304,2023,4,Azerbaijan Grand Prix,2023 R04 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2023-04-30,Completed,,2022-25 Ground effect
+202305,2023,5,Miami Grand Prix,2023 R05 Miami Grand Prix,miami,Miami International Autodrome,Miami,USA,2023-05-07,Completed,,2022-25 Ground effect
+202306,2023,6,Monaco Grand Prix,2023 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2023-05-28,Completed,,2022-25 Ground effect
+202307,2023,7,Spanish Grand Prix,2023 R07 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2023-06-04,Completed,,2022-25 Ground effect
+202308,2023,8,Canadian Grand Prix,2023 R08 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2023-06-18,Completed,,2022-25 Ground effect
+202309,2023,9,Austrian Grand Prix,2023 R09 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2023-07-02,Completed,,2022-25 Ground effect
+202310,2023,10,British Grand Prix,2023 R10 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2023-07-09,Completed,,2022-25 Ground effect
+202311,2023,11,Hungarian Grand Prix,2023 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2023-07-23,Completed,,2022-25 Ground effect
+202312,2023,12,Belgian Grand Prix,2023 R12 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2023-07-30,Completed,,2022-25 Ground effect
+202313,2023,13,Dutch Grand Prix,2023 R13 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2023-08-27,Completed,,2022-25 Ground effect
+202314,2023,14,Italian Grand Prix,2023 R14 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2023-09-03,Completed,,2022-25 Ground effect
+202315,2023,15,Singapore Grand Prix,2023 R15 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2023-09-17,Completed,,2022-25 Ground effect
+202316,2023,16,Japanese Grand Prix,2023 R16 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2023-09-24,Completed,,2022-25 Ground effect
+202317,2023,17,Qatar Grand Prix,2023 R17 Qatar Grand Prix,losail,Lusail International Circuit,Lusail,Qatar,2023-10-08,Completed,,2022-25 Ground effect
+202318,2023,18,United States Grand Prix,2023 R18 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2023-10-22,Completed,,2022-25 Ground effect
+202319,2023,19,Mexico City Grand Prix,2023 R19 Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2023-10-29,Completed,,2022-25 Ground effect
+202320,2023,20,São Paulo Grand Prix,2023 R20 São Paulo Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2023-11-05,Completed,,2022-25 Ground effect
+202321,2023,21,Las Vegas Grand Prix,2023 R21 Las Vegas Grand Prix,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,2023-11-19,Completed,,2022-25 Ground effect
+202322,2023,22,Abu Dhabi Grand Prix,2023 R22 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2023-11-26,Completed,,2022-25 Ground effect
+202401,2024,1,Bahrain Grand Prix,2024 R01 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2024-03-02,Completed,,2022-25 Ground effect
+202402,2024,2,Saudi Arabian Grand Prix,2024 R02 Saudi Arabian Grand Prix,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,2024-03-09,Completed,,2022-25 Ground effect
+202403,2024,3,Australian Grand Prix,2024 R03 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2024-03-24,Completed,,2022-25 Ground effect
+202404,2024,4,Japanese Grand Prix,2024 R04 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2024-04-07,Completed,,2022-25 Ground effect
+202405,2024,5,Chinese Grand Prix,2024 R05 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2024-04-21,Completed,,2022-25 Ground effect
+202406,2024,6,Miami Grand Prix,2024 R06 Miami Grand Prix,miami,Miami International Autodrome,Miami,USA,2024-05-05,Completed,,2022-25 Ground effect
+202407,2024,7,Emilia Romagna Grand Prix,2024 R07 Emilia Romagna Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2024-05-19,Completed,,2022-25 Ground effect
+202408,2024,8,Monaco Grand Prix,2024 R08 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2024-05-26,Completed,,2022-25 Ground effect
+202409,2024,9,Canadian Grand Prix,2024 R09 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2024-06-09,Completed,,2022-25 Ground effect
+202410,2024,10,Spanish Grand Prix,2024 R10 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2024-06-23,Completed,,2022-25 Ground effect
+202411,2024,11,Austrian Grand Prix,2024 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2024-06-30,Completed,,2022-25 Ground effect
+202412,2024,12,British Grand Prix,2024 R12 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2024-07-07,Completed,,2022-25 Ground effect
+202413,2024,13,Hungarian Grand Prix,2024 R13 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2024-07-21,Completed,,2022-25 Ground effect
+202414,2024,14,Belgian Grand Prix,2024 R14 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2024-07-28,Completed,,2022-25 Ground effect
+202415,2024,15,Dutch Grand Prix,2024 R15 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2024-08-25,Completed,,2022-25 Ground effect
+202416,2024,16,Italian Grand Prix,2024 R16 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2024-09-01,Completed,,2022-25 Ground effect
+202417,2024,17,Azerbaijan Grand Prix,2024 R17 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2024-09-15,Completed,,2022-25 Ground effect
+202418,2024,18,Singapore Grand Prix,2024 R18 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2024-09-22,Completed,,2022-25 Ground effect
+202419,2024,19,United States Grand Prix,2024 R19 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2024-10-20,Completed,,2022-25 Ground effect
+202420,2024,20,Mexico City Grand Prix,2024 R20 Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2024-10-27,Completed,,2022-25 Ground effect
+202421,2024,21,São Paulo Grand Prix,2024 R21 São Paulo Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2024-11-03,Completed,,2022-25 Ground effect
+202422,2024,22,Las Vegas Grand Prix,2024 R22 Las Vegas Grand Prix,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,2024-11-23,Completed,,2022-25 Ground effect
+202423,2024,23,Qatar Grand Prix,2024 R23 Qatar Grand Prix,losail,Lusail International Circuit,Lusail,Qatar,2024-12-01,Completed,,2022-25 Ground effect
+202424,2024,24,Abu Dhabi Grand Prix,2024 R24 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2024-12-08,Completed,,2022-25 Ground effect
+202501,2025,1,Australian Grand Prix,2025 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2025-03-16,Completed,,2022-25 Ground effect
+202502,2025,2,Chinese Grand Prix,2025 R02 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2025-03-23,Completed,,2022-25 Ground effect
+202503,2025,3,Japanese Grand Prix,2025 R03 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2025-04-06,Completed,,2022-25 Ground effect
+202504,2025,4,Bahrain Grand Prix,2025 R04 Bahrain Grand Prix,bahrain,Bahrain International Circuit,Sakhir,Bahrain,2025-04-13,Completed,,2022-25 Ground effect
+202505,2025,5,Saudi Arabian Grand Prix,2025 R05 Saudi Arabian Grand Prix,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,2025-04-20,Completed,,2022-25 Ground effect
+202506,2025,6,Miami Grand Prix,2025 R06 Miami Grand Prix,miami,Miami International Autodrome,Miami,USA,2025-05-04,Completed,,2022-25 Ground effect
+202507,2025,7,Emilia Romagna Grand Prix,2025 R07 Emilia Romagna Grand Prix,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,2025-05-18,Completed,,2022-25 Ground effect
+202508,2025,8,Monaco Grand Prix,2025 R08 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2025-05-25,Completed,,2022-25 Ground effect
+202509,2025,9,Spanish Grand Prix,2025 R09 Spanish Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2025-06-01,Completed,,2022-25 Ground effect
+202510,2025,10,Canadian Grand Prix,2025 R10 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2025-06-15,Completed,,2022-25 Ground effect
+202511,2025,11,Austrian Grand Prix,2025 R11 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2025-06-29,Completed,,2022-25 Ground effect
+202512,2025,12,British Grand Prix,2025 R12 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2025-07-06,Completed,,2022-25 Ground effect
+202513,2025,13,Belgian Grand Prix,2025 R13 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2025-07-27,Completed,,2022-25 Ground effect
+202514,2025,14,Hungarian Grand Prix,2025 R14 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2025-08-03,Completed,,2022-25 Ground effect
+202515,2025,15,Dutch Grand Prix,2025 R15 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2025-08-31,Completed,,2022-25 Ground effect
+202516,2025,16,Italian Grand Prix,2025 R16 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2025-09-07,Completed,,2022-25 Ground effect
+202517,2025,17,Azerbaijan Grand Prix,2025 R17 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2025-09-21,Completed,,2022-25 Ground effect
+202518,2025,18,Singapore Grand Prix,2025 R18 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2025-10-05,Completed,,2022-25 Ground effect
+202519,2025,19,United States Grand Prix,2025 R19 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2025-10-19,Completed,,2022-25 Ground effect
+202520,2025,20,Mexico City Grand Prix,2025 R20 Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2025-10-26,Completed,,2022-25 Ground effect
+202521,2025,21,São Paulo Grand Prix,2025 R21 São Paulo Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2025-11-09,Completed,,2022-25 Ground effect
+202522,2025,22,Las Vegas Grand Prix,2025 R22 Las Vegas Grand Prix,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,2025-11-23,Completed,,2022-25 Ground effect
+202523,2025,23,Qatar Grand Prix,2025 R23 Qatar Grand Prix,losail,Lusail International Circuit,Lusail,Qatar,2025-11-30,Completed,,2022-25 Ground effect
+202524,2025,24,Abu Dhabi Grand Prix,2025 R24 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2025-12-07,Completed,,2022-25 Ground effect
+202601,2026,1,Australian Grand Prix,2026 R01 Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2026-03-08,Completed,,2026+ New regulations
+202602,2026,2,Chinese Grand Prix,2026 R02 Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2026-03-15,Completed,,2026+ New regulations
+202603,2026,3,Japanese Grand Prix,2026 R03 Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2026-03-29,Completed,,2026+ New regulations
+202604,2026,4,Miami Grand Prix,2026 R04 Miami Grand Prix,miami,Miami International Autodrome,Miami,USA,2026-05-03,Completed,,2026+ New regulations
+202605,2026,5,Canadian Grand Prix,2026 R05 Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2026-05-24,Completed,,2026+ New regulations
+202606,2026,6,Monaco Grand Prix,2026 R06 Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2026-06-07,Completed,,2026+ New regulations
+202607,2026,7,Barcelona Grand Prix,2026 R07 Barcelona Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2026-06-14,Completed,,2026+ New regulations
+202608,2026,8,Austrian Grand Prix,2026 R08 Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2026-06-28,Completed,,2026+ New regulations
+202609,2026,9,British Grand Prix,2026 R09 British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2026-07-05,Completed,,2026+ New regulations
+202610,2026,10,Belgian Grand Prix,2026 R10 Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2026-07-19,Completed,,2026+ New regulations
+202611,2026,11,Hungarian Grand Prix,2026 R11 Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2026-07-26,Completed,,2026+ New regulations
+202612,2026,12,Dutch Grand Prix,2026 R12 Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2026-08-23,Completed,,2026+ New regulations
+202613,2026,13,Italian Grand Prix,2026 R13 Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2026-09-06,Completed,,2026+ New regulations
+202614,2026,14,Spanish Grand Prix,2026 R14 Spanish Grand Prix,madring,Madring,Madrid,Spain,2026-09-13,Completed,,2026+ New regulations
+202615,2026,15,Azerbaijan Grand Prix,2026 R15 Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2026-09-26,Completed,,2026+ New regulations
+202616,2026,16,Bahrain Grand Prix in Malaysia,2026 R16 Bahrain Grand Prix in Malaysia,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2026-10-04,Completed,,2026+ New regulations
+202617,2026,17,Singapore Grand Prix,2026 R17 Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2026-10-11,Completed,,2026+ New regulations
+202618,2026,18,United States Grand Prix,2026 R18 United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2026-10-25,Completed,,2026+ New regulations
+202619,2026,19,Mexico City Grand Prix,2026 R19 Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2026-11-01,Completed,,2026+ New regulations
+202620,2026,20,Brazilian Grand Prix,2026 R20 Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2026-11-08,Completed,,2026+ New regulations
+202621,2026,21,Las Vegas Grand Prix,2026 R21 Las Vegas Grand Prix,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,2026-11-22,Completed,,2026+ New regulations
+202622,2026,22,Qatar Grand Prix,2026 R22 Qatar Grand Prix,losail,Lusail International Circuit,Lusail,Qatar,2026-11-29,Completed,,2026+ New regulations
+202623,2026,23,Abu Dhabi Grand Prix,2026 R23 Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2026-12-06,Upcoming,3.0,2026+ New regulations
