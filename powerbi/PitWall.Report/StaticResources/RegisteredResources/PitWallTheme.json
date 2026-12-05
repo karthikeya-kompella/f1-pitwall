@@ -1,0 +1,186 @@
+{
+  "name": "PitWall Dark Glass",
+  "dataColors": [
+    "#E10600",
+    "#F4F4F6",
+    "#7A7A86",
+    "#FF4D4D",
+    "#B30500",
+    "#FF8A80",
+    "#5C0000",
+    "#C9C9CF",
+    "#27F4D2",
+    "#3671C6",
+    "#FF8000",
+    "#229971"
+  ],
+  "background": "#121218",
+  "foreground": "#F4F4F6",
+  "tableAccent": "#E10600",
+  "good": "#27F4D2",
+  "neutral": "#C9A227",
+  "bad": "#E10600",
+  "textClasses": {
+    "label": {
+      "color": "#F4F4F6",
+      "fontFace": "Segoe UI"
+    },
+    "title": {
+      "color": "#F4F4F6",
+      "fontFace": "Segoe UI Semibold"
+    },
+    "header": {
+      "color": "#F4F4F6",
+      "fontFace": "Segoe UI Semibold"
+    },
+    "callout": {
+      "color": "#F4F4F6",
+      "fontFace": "Segoe UI Semibold"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 92
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#3B3B46"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#A9A9B3"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#A9A9B3"
+              }
+            },
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#A9A9B3"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A2A33"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#A9A9B3"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F4F6"
+              }
+            }
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#1A0002"
+              }
+            }
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#F4F4F6"
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": "#111117"
+              }
+            },
+            "fontColorSecondary": {
+              "solid": {
+                "color": "#F4F4F6"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#18181F"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#2A2A33"
+              }
+            },
+            "gridVerticalColor": {
+              "solid": {
+                "color": "#2A2A33"
+              }
+            },
+            "imageHeight": 34
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#07070A"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

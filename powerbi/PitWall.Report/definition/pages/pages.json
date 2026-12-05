@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_overview",
+    "p02_history",
+    "p03_pace",
+    "p04_conditions",
+    "p05_next",
+    "p06_strategy",
+    "p07_championship",
+    "p08_mining",
+    "p09_laptime",
+    "p10_drivers",
+    "p11_notes"
+  ],
+  "activePageName": "p01_overview"
+}
