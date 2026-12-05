@@ -1,0 +1,30 @@
+Fetching 2026 season schedule...
+  R01 Australian Grand Prix: race 22 drivers, quali 19 drivers
+  R02 Chinese Grand Prix: race 22 drivers, quali 22 drivers
+  R03 Japanese Grand Prix: race 22 drivers, quali 22 drivers
+  R04 Miami Grand Prix: race 22 drivers, quali 22 drivers
+  R05 Canadian Grand Prix: race 22 drivers, quali 22 drivers
+  R06 Monaco Grand Prix: race 22 drivers, quali 22 drivers
+  R07 Barcelona Grand Prix: race 22 drivers, quali 22 drivers
+  R08 Austrian Grand Prix: race 22 drivers, quali 22 drivers
+  R09 British Grand Prix: race 22 drivers, quali 22 drivers
+  R10 Belgian Grand Prix: race 22 drivers, quali 22 drivers
+  R11 Hungarian Grand Prix: race 0 drivers, quali 22 drivers
+  R12 Dutch Grand Prix: race 22 drivers, quali 22 drivers
+  R13 Italian Grand Prix: race 22 drivers, quali 22 drivers
+  R14 Spanish Grand Prix: race 22 drivers, quali 20 drivers
+  R15 Azerbaijan Grand Prix: race 22 drivers, quali 22 drivers
+  R16 Bahrain Grand Prix: race 22 drivers, quali 22 drivers
+  R17 Singapore Grand Prix: race 22 drivers, quali 22 drivers
+  R18 United States Grand Prix: race 22 drivers, quali 22 drivers
+  R19 Mexico City Grand Prix: race 22 drivers, quali 22 drivers
+  R20 São Paulo Grand Prix: race 22 drivers, quali 22 drivers
+  R21 Las Vegas Grand Prix: race 22 drivers, quali 22 drivers
+Saved season results: race (440, 24), quali (457, 24)
+2021 Qatar (R20): 1114 laps saved; 20 drivers
+2023 Qatar FAILED: DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
+2024 Qatar FAILED: DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
+2026 R21 laps FAILED: DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
+2026 R20 laps FAILED: DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
+2026 R19 laps FAILED: DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
+=== FETCH COMPLETE ===
