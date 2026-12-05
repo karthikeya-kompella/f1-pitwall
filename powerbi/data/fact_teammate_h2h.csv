@@ -1,0 +1,16 @@
+TeamKey,DriverA,DriverB,RaceA,RaceB,QualiA,QualiB,PointsA,PointsB,Races
+alpine,colapinto,gasly,9,12,5,17,35.0,50.0,22
+aston_martin,alonso,stroll,11,4,18,2,7.0,0.0,22
+audi,bortoleto,hulkenberg,10,12,10,12,15.0,12.0,22
+cadillac,bottas,perez,5,15,10,12,0.0,0.0,22
+ferrari,hamilton,leclerc,12,10,9,13,248.0,222.0,22
+haas,bearman,ocon,10,7,13,4,19.0,7.0,18
+haas,bearman,rafael_camara,3,0,2,1,0.0,0.0,3
+haas,bearman,ryo_hirakawa,0,1,1,0,0.0,1.0,1
+mclaren,norris,piastri,13,8,15,7,241.0,161.0,22
+mercedes,antonelli,russell,16,6,12,10,396.0,248.0,22
+rb,arvid_lindblad,lawson,4,15,9,10,31.0,70.0,19
+rb,arvid_lindblad,tsunoda,2,1,3,0,6.0,1.0,3
+red_bull,hadjar,max_verstappen,3,16,5,13,126.0,263.0,19
+red_bull,lawson,max_verstappen,1,2,0,3,14.0,33.0,3
+williams,albon,sainz,9,13,4,17,5.0,11.0,22

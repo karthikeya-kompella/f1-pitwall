@@ -1,0 +1,12 @@
+TeamKey,TeamName,TeamColor,Lineage,FirstSeason,CarImageUrl
+alpine,Alpine,#0093CC,Toleman > Benetton > Renault > Lotus F1 > Alpine F1 Team,1977,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/alpine/2026alpinecarright.png"
+aston_martin,Aston Martin,#229971,Jordan > MF1 > Spyker MF1 > Spyker > Force India > Racing Point > Aston Martin,1959,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/astonmartin/2026astonmartincarright.png"
+audi,Audi,#BB0A30,Sauber > BMW Sauber > Alfa Romeo > Audi,1950,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/audi/2026audicarright.png"
+cadillac,Cadillac,#C9A227,Cadillac F1 Team,2026,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/cadillac/2026cadillaccarright.png"
+ferrari,Ferrari,#E8002D,Ferrari,1950,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/ferrari/2026ferraricarright.png"
+haas,Haas,#B6BABD,Haas F1 Team,2016,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/haas/2026haascarright.png"
+mclaren,McLaren,#FF8000,McLaren,1968,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/mclaren/2026mclarencarright.png"
+mercedes,Mercedes,#27F4D2,Tyrrell > BAR > Honda > Brawn > Mercedes,1954,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/mercedes/2026mercedescarright.png"
+rb,Racing Bulls,#6692FF,Minardi > Toro Rosso > AlphaTauri > RB F1 Team,1985,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/racingbulls/2026racingbullscarright.png"
+red_bull,Red Bull,#3671C6,Stewart > Jaguar > Red Bull,1997,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/redbullracing/2026redbullracingcarright.png"
+williams,Williams,#64C4FF,Williams,1975,"https://media.formula1.com/image/upload/c_lfill,w_1200/q_auto/v1740000000/common/f1/2026/williams/2026williamscarright.png"
