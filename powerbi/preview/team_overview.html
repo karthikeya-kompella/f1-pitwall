@@ -212,6 +212,7 @@ async function liveTick(){if(cur!=='live')return;const el=document.getElementByI
  const ctrl=`<div style="margin-top:8px">${m.source==='live'&&m.status!=='ended'?'':`<button class="btn" onclick="liveCmd('/api/replay?speed=20')">Replay last race (20x)</button><button class="btn g2" onclick="liveCmd('/api/replay?speed=60')">60x</button>`}${m.source==='replay'&&m.status==='replay'?`<button class="btn g2" onclick="liveCmd('/api/stop')">Stop replay</button>`:''}</div>`;
  if(!s){el.innerHTML=`<div class="row" style="grid-template-columns:1fr 1fr">${box('No session running',`<p>The live feed connects automatically 10 minutes before every session (practice, qualifying, sprint, race) and stops after it.</p><p>Next session: <b>${nxt}</b></p><p class="mut">Status: ${m.status||'idle'} ${m.detail?'- '+m.detail:''}</p>${ctrl}`)}${box('After each session',`<p>Results, tyre models, strategy and championship odds rebuild automatically about 1 h and 6 h after qualifying, sprints and races, and every page reloads with the new data.</p>`)}</div>`;return}
  const cars=d.cars||[],mine=cars.filter(c=>c.teamKey===key),tr=s.track||{},w=s.weather||{};
+ const P=d.pred||null,pre=P&&P.pre?P.pre.drivers:null,H=P?P.history||[]:[],now=H.length?H[H.length-1].cars:null,hasPred=s.isRace&&!!(pre||now);
  const age=m.updated?Math.round(Date.now()/1000-m.updated):null;
  const head=`<div class="row" style="grid-template-columns:1.5fr repeat(5,1fr)">${box(m.source==='replay'?'Replay':'Live',`<div style="font-size:20px;font-weight:700">${s.meeting} - ${s.name}</div><div class="mut">${m.detail||''}${age!=null?' &middot; updated '+age+' s ago':''}</div>${ctrl}`)}
   ${kt(s.isRace?'Lap':'Remaining',s.isRace?`${s.lap??'-'} / ${s.totalLaps??'-'}`:(s.clock||'-'),1)}
@@ -219,8 +220,8 @@ async function liveTick(){if(cur!=='live')return;const el=document.getElementByI
   ${kt('Track / air',`${w.track??'-'}° / ${w.air??'-'}°`)}${kt('Rain',w.rain==='1'?'Yes':'No')}${kt('Pit loss now',(s.model||{}).pitLossNow+' s')}</div>`;
  const rows=cars.map(c=>`<tr class="${c.teamKey===key?'hi':''}" style="${c.retired?'opacity:.45':''}"><td class="n">${c.retired?'OUT':c.pos}</td><td><span class="tb" style="background:${c.color}"></span><b>${c.tla}</b> <span class="mut">${c.team}</span></td>
   <td class="n">${c.gap||''}</td><td class="n">${c.interval||''}</td><td class="n">${c.last||''}</td><td>${c.inPit?'<b style="color:#FFD12E">PIT</b>':tyre(c.compound,c.age)}</td><td>${life(c.stintLife)}</td><td class="n">${c.stops}</td>
-  ${s.isRace?`<td class="n">${c.points||''}</td><td class="n">${c.rejoin?'P'+c.rejoin:''}</td><td class="n">${c.undercut&&c.undercut.prob>=.05?Math.round(c.undercut.prob*100)+'%':''}</td>`:''}</tr>`).join('');
- const tower=box(`Timing - ${t.n} highlighted`,`<div style="max-height:610px;overflow:auto"><table class="tw"><tr><th class="n">Pos</th><th>Driver</th><th class="n">Gap</th><th class="n">Int</th><th class="n">Last lap</th><th>Tyre</th><th>Life</th><th class="n">Stops</th>${s.isRace?'<th class="n">Pts</th><th class="n">Box now</th><th class="n">Undercut</th>':''}</tr>${rows}</table></div>`);
+  ${s.isRace?`<td class="n">${c.points||''}</td><td class="n">${c.rejoin?'P'+c.rejoin:''}</td><td class="n">${c.undercut&&c.undercut.prob>=.05?Math.round(c.undercut.prob*100)+'%':''}</td>`:''}${hasPred?predCells(c,pre,now):''}</tr>`).join('');
+ const tower=box(`Timing - ${t.n} highlighted`,`<div style="max-height:610px;overflow:auto"><table class="tw"><tr><th class="n">Pos</th><th>Driver</th><th class="n">Gap</th><th class="n">Int</th><th class="n">Last lap</th><th>Tyre</th><th>Life</th><th class="n">Stops</th>${s.isRace?'<th class="n">Pts</th><th class="n">Box now</th><th class="n">Undercut</th>':''}${hasPred?'<th class="n" title="our pre-race predicted finishing position; arrow = places ahead/behind it now">Pred</th><th class="n" title="win chance now, recomputed every lap">Win now</th>':''}</tr>${rows}</table></div>`);
  const calls=mine.length?mine.map(c=>{const loss=c.rejoin?c.rejoin-c.pos:null;return `<div class="call"><b>${c.tla}</b> P${c.pos} on ${c.compound||'-'} (${c.age??'-'} laps, ${c.stintLife??'-'}% of a typical stint)<br>
   ${c.retired?'Out of the race.':c.inPit?'In the pit lane now.':s.isRace&&c.rejoin?`Box now: rejoin <b>P${c.rejoin}</b> (${loss>0?'-'+loss+' places':'no places lost'})`:''}
   ${c.undercut&&c.undercut.prob>=.05?`<br>Undercut on ${c.undercut.on}: <b style="color:${RED}">${Math.round(c.undercut.prob*100)}%</b>`:''}${c.threat&&c.threat.prob>=.05?`<br>Threat: ${c.threat.by} undercut ${Math.round(c.threat.prob*100)}%`:''}</div>`}).join(''):'<p class="mut">This team has no cars in the session.</p>';
@@ -230,12 +231,46 @@ async function liveTick(){if(cur!=='live')return;const el=document.getElementByI
  el.innerHTML=head+`<div class="row" style="grid-template-columns:1.55fr 1fr">${tower}<div style="display:grid;gap:8px;align-content:start">
   ${box(t.n+' - pit wall calls',calls+`<div class="mut" style="margin-top:6px">Tyre and pit-loss model: ${(s.model||{}).source}, pit loss ${(s.model||{}).pitLoss} s (cheaper under SC/VSC).</div>`)}
   ${s.isRace?box('Championship if it finished now',`<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><table><tr><th class="n">#</th><th>Team</th><th class="n">Pts</th><th class="n">Live</th><th></th></tr>${cc}</table><table><tr><th class="n">#</th><th>Driver</th><th class="n">Pts</th><th class="n">Live</th><th></th></tr>${cd}</table></div>`):''}
-  ${box('Race control',rc||'<p class="mut">No messages.</p>')}</div></div>`;
+  ${box('Race control',rc||'<p class="mut">No messages.</p>')}</div></div>`+(hasPred?`<div class="row" style="grid-template-columns:1fr 1.25fr">${box('Our prediction vs the race',`<div id="lpCmp"></div>`)}${box('Win chance, lap by lap - recomputed every lap from gaps, tyres, stops still to make and pace',cv('lpChart',300)+`<div id="lpSlide" style="margin-top:8px"></div>`)}</div>`:'');
+ liveData=d;if(hasPred){drawPredChart(d,key);drawPredPanel()}
 }
+let liveData=null,liveChart=null,liveSel=null;
+const arrow=n=>n>0?`<span style="color:#1DB954">&#9650;${n}</span>`:n<0?`<span style="color:${RED}">&#9660;${-n}</span>`:'<span class="mut">=</span>';
+function predCells(c,pre,now){const p=pre&&pre[c.tla],l=now&&now[c.tla];
+ return `<td class="n">${p?'P'+p.predPos+' '+(c.retired?'':arrow(p.predPos-c.pos)):'-'}</td><td class="n"><b>${l&&!l.out?pct(l.win):'-'}</b></td>`}
+function drawPredChart(d,key){if(liveChart){liveChart.destroy();liveChart=null}const P=d.pred,H=P.history||[],pre=P.pre?P.pre.drivers:{},cars=d.cars||[];
+ const col=Object.fromEntries(cars.map(c=>[c.tla,c.color])),team=Object.fromEntries(cars.map(c=>[c.tla,c.teamKey]));
+ const best={};H.forEach(h=>Object.entries(h.cars).forEach(([k,v])=>{best[k]=Math.max(best[k]||0,v.win||0)}));Object.entries(pre).forEach(([k,v])=>{best[k]=Math.max(best[k]||0,v.win||0)});
+ const who=[...new Set([...Object.keys(best).sort((a,b)=>best[b]-best[a]).slice(0,6),...cars.filter(c=>c.teamKey===key).map(c=>c.tla)])];
+ const labels=['Pre',...H.map(h=>h.lap)];
+ const ds=who.map(k=>({label:k,data:[pre[k]?pre[k].win*100:null,...H.map(h=>h.cars[k]?h.cars[k].win*100:null)],borderColor:col[k]||'#888',backgroundColor:col[k]||'#888',
+  borderWidth:team[k]===key?3.5:1.6,borderDash:team[k]===key?[]:[],pointRadius:0,tension:.25,spanGaps:true}));
+ const el=document.getElementById('lpChart');if(!el)return;
+ liveChart=new Chart(el,{type:'line',data:{labels,datasets:ds},options:{animation:false,responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
+  plugins:{legend:{display:true,labels:{color:GREY,boxWidth:12}},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y==null?'-':c.parsed.y.toFixed(1)+'%'}`}}},
+  scales:{x:ax({title:{display:true,text:'lap ("Pre" = our pre-race prediction)'},ticks:{color:GREY,maxTicksLimit:15}}),y:ax({min:0,max:100,title:{display:true,text:'win chance %'}})},
+  onClick:(e,els)=>{if(els.length){const i=els[0].index;liveSel=i===0?'pre':H[i-1].lap;drawPredPanel()}}}})}
+function drawPredPanel(){const d=liveData;if(!d||!d.pred)return;const P=d.pred,H=P.history||[],pre=P.pre,cars=d.cars||[],key=sel.value,s=d.session;
+ const slide=document.getElementById('lpSlide'),cmp=document.getElementById('lpCmp');if(!slide||!cmp)return;
+ const laps=H.map(h=>h.lap),showPre=liveSel==='pre'||!H.length,h=showPre?null:(liveSel==null?H[H.length-1]:(H.find(x=>x.lap===liveSel)||H[H.length-1]));
+ slide.innerHTML=H.length?`<div style="display:flex;gap:10px;align-items:center"><span class="mut">Show lap</span><input type="range" min="0" max="${H.length}" value="${showPre?0:H.indexOf(h)+1}" style="flex:1" oninput="liveSel=this.value==0?'pre':liveData.pred.history[this.value-1].lap;drawPredPanel()">
+  <b>${showPre?'Pre-race':'Lap '+h.lap+' / '+(s.totalLaps||'-')}</b><button class="btn g2" onclick="liveSel=null;drawPredPanel()" ${liveSel==null?'disabled':''}>Follow live</button></div>`:'<p class="mut">The per-lap prediction starts when lap 1 is complete.</p>';
+ const lead=cars.filter(c=>!c.retired).slice(0,3).map(c=>c.tla);
+ const fav=h?Object.entries(h.cars).sort((a,b)=>b[1].win-a[1].win)[0]:null;
+ const top=pre?`<div class="row" style="grid-template-columns:repeat(3,1fr);margin:0 0 8px">${kt('Our pre-race winner',pre.winner.code+' <span style="font-size:13px">'+pct(pre.winner.prob)+'</span>',1)}
+  ${kt(H.length&&!showPre?'Leader at lap '+h.lap:'Leader now',(h?Object.entries(h.cars).find(([k,v])=>v.pos===1)||[lead[0]]:[lead[0]])[0]||'-')}
+  ${kt('Favourite '+(showPre?'pre-race':'at lap '+h.lap),fav?fav[0]+' <span style="font-size:13px">'+pct(fav[1].win)+'</span>':pre.winner.code,1)}</div>
+  <div class="mut" style="margin-bottom:6px">Pre-race podium: <b>${pre.podium.join(' ')}</b> &middot; podium ${h&&!showPre?'at lap '+h.lap:'now'}: <b>${(h?Object.entries(h.cars).filter(([k,v])=>v.pos<=3&&!v.out).sort((a,b)=>a[1].pos-b[1].pos).map(x=>x[0]):lead).join(' ')}</b><br>Pre-race source: ${pre.source}${pre.made?' ('+pre.made+')':''}</div>`:'<p class="mut">No pre-race prediction stored for this race.</p>';
+ const rowsSrc=h?Object.entries(h.cars).sort((a,b)=>b[1].win-a[1].win||(a[1].expPos??99)-(b[1].expPos??99)):Object.entries(pre?pre.drivers:{}).sort((a,b)=>a[1].predPos-b[1].predPos);
+ const tm=Object.fromEntries(cars.map(c=>[c.tla,c.teamKey]));
+ const tbl=table([['Driver',r=>`<b>${r[0]}</b>`],['Pos then',r=>h?(r[1].out?'OUT':'P'+r[1].pos):'-','n'],['Pre-race pred',r=>pre&&pre.drivers[r[0]]?'P'+pre.drivers[r[0]].predPos+' / '+pct(pre.drivers[r[0]].win):'-','n'],
+  ['Win',r=>pct(r[1].win),'n'],['Podium',r=>pct(r[1].podium),'n'],['Points',r=>h?pct(r[1].points):'-','n'],['Exp. finish',r=>r[1].expPos==null?'-':f(r[1].expPos,1),'n'],['Stops left',r=>h&&r[1].stops!=null?r[1].stops:'-','n']],
+  rowsSrc.slice(0,12),r=>tm[r[0]]===key);
+ cmp.innerHTML=top+`<div style="max-height:330px;overflow:auto">${tbl}</div>`}
 // reload every page when the server's data pipeline has refreshed data.js
 let dataVer=null;setInterval(async()=>{if(hasServer===false)return;try{const v=await (await fetch('/api/version',{cache:'no-store'})).json();if(dataVer!==null&&v.data!==dataVer)location.reload();dataVer=v.data;hasServer=true}catch(e){}},60000);
 
-function show(id){if(!R[id])id='team';cur=id;charts.forEach(c=>c.destroy());charts=[];if(liveTimer){clearInterval(liveTimer);liveTimer=null}
+function show(id){if(!R[id])id='team';cur=id;charts.forEach(c=>c.destroy());charts=[];if(typeof liveChart!=='undefined'&&liveChart){liveChart.destroy();liveChart=null}if(liveTimer){clearInterval(liveTimer);liveTimer=null}
  const p=PAGES.find(x=>x[0]===id);document.getElementById('ptitle').textContent=p[2];document.getElementById('psub').textContent=p[3];
  [...nav.children].forEach(b=>b.classList.toggle('on',b.dataset.p===id));R[id](T());}
 show(location.hash.slice(1));
