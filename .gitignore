@@ -1,0 +1,15 @@
+# secrets
+.f1creds.env
+_creds.py
+# large / regenerable
+f1cache/
+data/raw/
+data/*.duckdb
+__pycache__/
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
+.pitwall.env
+data/raw/live/
+notebook_build/
+*.env
+.claude/settings.local.json
