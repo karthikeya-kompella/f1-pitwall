@@ -1,0 +1,3 @@
+Split,Races,WinnerHitRate,PoleWinRate,AvgPodiumHits,AvgActualWinnerProb,WinLogLoss,BaselineWinLogLoss,PodiumLogLoss,BaselinePodiumLogLoss,PodiumBrier,BaselinePodiumBrier,Spearman,beta,sigma,traffic,w,ScoredRounds
+walk-forward,13,0.6153846153846154,0.6923076923076923,1.9230769230769231,0.3910287089279546,1.6344573288152053,1.684143020872805,1.395271988900213,1.6656287983755507,0.0599593522057552,0.06647613315545833,0.8461739756631398,1.0,10.0,0.0,0.5,10-22
+live,0,,,,,,,,,,,,1.0,10.0,0.0,0.5,10-22
