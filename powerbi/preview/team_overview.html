@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>PitWall preview - all pages (dark glass)</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;color:#F4F4F6;background:#07070A url(pitwall_bg.png) center/cover fixed;min-height:100vh}
+.wrap{width:1280px;margin:0 auto}
+.hd{height:60px;display:flex;align-items:center;gap:18px;padding:0 16px;background:rgba(0,0,0,.7)}
+.logo{font-size:24px;font-weight:700;letter-spacing:1px}.logo b{color:#E10600}
+.hd .t{font-size:16px;font-weight:600;text-transform:uppercase}.hd .s{font-size:12px;color:#B4B4BC}
+select{background:#16161D;color:#fff;border:1px solid #3B3B46;border-radius:8px;padding:8px 12px;font-size:13px}
+.hd select{margin-left:auto}
+.nv{display:flex;gap:4px;padding:4px 10px;background:rgba(0,0,0,.45)}
+.nv button{flex:1;font:inherit;font-size:12px;color:#B4B4BC;padding:7px 0;border-radius:6px;background:none;border:0;cursor:pointer}
+.nv button:hover{background:rgba(255,255,255,.08);color:#fff}.nv .on,.nv .on:hover{background:#E10600;color:#fff;font-weight:600}
+.g{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;backdrop-filter:blur(14px);padding:10px 12px;min-width:0}
+.tt{font-size:11px;color:#A9A9B3;font-weight:600;margin-bottom:6px;letter-spacing:.3px;text-transform:uppercase}
+.k{background:rgba(0,0,0,.65);border:1.5px solid #E10600;border-radius:12px;padding:10px 12px}
+.k .l{font-size:11px;color:#C9C9CF}.k .v{font-size:24px;font-weight:600}
+.row{display:grid;gap:8px;margin:8px 10px}
+.drv{display:flex;align-items:center;gap:10px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.drv img{width:62px;height:62px;object-fit:cover;object-position:top;border-radius:50%;background:rgba(255,255,255,.06);border:2px solid #E10600}
+.brief div,.txt p{font-size:12.5px;line-height:1.55;color:#E6E6EA;margin:0 0 4px}
+.txt h3{font-size:14px;margin:12px 0 4px}
+table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;color:#A9A9B3;font-weight:600;padding:5px 6px;border-bottom:1px solid #3B3B46}
+td{padding:5px 6px;border-bottom:1px solid rgba(255,255,255,.06)}td.n,th.n{text-align:right}
+tr.hi td{background:rgba(225,6,0,.18)}
+.gauges{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gauge{text-align:center;min-width:0;overflow:hidden}.gauge .tt{margin:0}
+.pill{display:inline-block;padding:2px 8px;border-radius:10px;background:rgba(225,6,0,.2);border:1px solid #E10600;font-size:11px;margin:2px}
+.dcard{display:flex;gap:12px;align-items:center}.dcard img.h{width:110px;height:110px;object-fit:cover;object-position:top;border-radius:12px;border:2px solid #E10600;background:rgba(255,255,255,.05)}
+.dcard img.f{width:26px;vertical-align:middle;margin-right:6px;border-radius:2px}
+.bar{display:flex;align-items:center;gap:6px;font-size:12px;margin:5px 0}.bar .m{width:90px;text-align:center;color:#A9A9B3}
+.bar .a,.bar .b{flex:1;display:flex;align-items:center;gap:6px}.bar .a{justify-content:flex-end}
+.bar i{display:block;height:14px;border-radius:3px}
+.note{font-size:11px;color:#8E8E99;margin:6px 10px 14px}
+.hide{display:none}
+.tw td{padding:3px 6px;white-space:nowrap}.tw .tb{display:inline-block;width:4px;height:16px;vertical-align:middle;margin-right:6px;border-radius:2px}
+.ty{display:inline-block;width:18px;height:18px;line-height:16px;border-radius:50%;border:2px solid;text-align:center;font-size:10px;font-weight:700;margin-right:4px}
+.life{display:inline-block;width:46px;height:6px;border-radius:3px;background:rgba(255,255,255,.12);vertical-align:middle}.life i{display:block;height:100%;border-radius:3px}
+.flag{display:inline-block;padding:3px 10px;border-radius:12px;font-weight:700;font-size:12px}
+.call{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:12.5px}.call b{font-size:14px}
+.btn{background:#E10600;color:#fff;border:0;border-radius:8px;padding:9px 14px;font:inherit;font-size:13px;cursor:pointer;margin:4px 6px 0 0}
+.btn.g2{background:rgba(255,255,255,.12)}.mut{color:#A9A9B3;font-size:12px}
+</style></head><body><div class="wrap">
+<div class="hd"><span class="logo"><b>PIT</b>WALL</span><span class="t" id="ptitle"></span><span class="s" id="psub"></span><select id="sel" aria-label="Team"></select></div>
+<div class="nv" id="nav"></div>
+<div id="page"></div>
+<div class="note">PitWall: the Power BI report's 11 pages plus live timing, built from the pipeline's CSVs by <code>pitwall/build_preview.py</code>. Car renders and headshots load from formula1.com. Power BI cannot blur behind panels, so the report uses translucent panels over the red-glow wallpaper; this preview adds a real blur.</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="data.js"></script>
+<script>
+const RED='#E10600',GREY='#A9A9B3',DIM='rgba(255,255,255,.22)',GRID='rgba(255,255,255,.08)';
+Chart.defaults.color=GREY;Chart.defaults.font.family="'Segoe UI',system-ui,sans-serif";
+const PAGES=[['team','Team','Team overview','pick a team'],['live','Live','Live timing','F1 live timing, refreshed every 5 s'],['history','History','Team history','every season since the first entry, across renames'],
+ ['pace','Pace & Tyres','Pace & tyres','2026 pace gaps and tyre degradation'],['cond','Conditions','Conditions & track fit','how the car reacts to heat, rain and track type'],
+ ['next','Next Race','Next race outlook','20,000 simulated races per scenario'],['strat','Strategy','Strategy room','pit plans and undercut odds for the next race'],
+ ['champ','Championship','Championship','standings and final-position odds'],['acc','Accuracy','Prediction vs result','every 2026 race: what the model said before the race, and what happened'],['mine','Data Mining','Data mining lab','grid conversion and circuit clusters'],
+ ['lap','Lap Time','Where the lap time goes','corner-by-corner loss to the fastest car'],['drivers','Drivers','Drivers','career head-to-head'],
+ ['method','Method','Method & limits','what this dashboard claims, and what it does not']];
+const sel=document.getElementById('sel'),page=document.getElementById('page'),nav=document.getElementById('nav');
+let charts=[],cur='team';
+Object.entries(DATA).sort((a,b)=>a[1].pos-b[1].pos).forEach(([k,t])=>sel.add(new Option(t.n,k)));
+sel.value='ferrari';
+PAGES.forEach(([id,label])=>{const b=document.createElement('button');b.textContent=label;b.dataset.p=id;b.onclick=()=>{location.hash=id};nav.appendChild(b)});
+window.onhashchange=()=>show(location.hash.slice(1));sel.onchange=()=>show(cur);
+const T=()=>DATA[sel.value],f=(x,d=1)=>x==null?'-':(+x).toFixed(d),pct=x=>x==null?'-':Math.round(x*100)+'%',sg=(x,d=2)=>x==null?'-':(x>0?'+':'')+(+x).toFixed(d);
+const kt=(l,v,red)=>`<div class="k"><div class="l">${l}</div><div class="v" style="${red?'color:'+RED:''}">${v}</div></div>`;
+const box=(title,inner,style='')=>`<div class="g" style="${style}"><div class="tt">${title}</div>${inner}</div>`;
+const cv=(id,h=220)=>`<div style="height:${h}px;position:relative"><canvas id="${id}"></canvas></div>`;
+function mk(id,cfg){cfg.options=Object.assign({responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}}},cfg.options||{});charts.push(new Chart(document.getElementById(id),cfg))}
+const ax=(extra={})=>Object.assign({ticks:{color:GREY},grid:{color:GRID}},extra);
+const short=s=>s.replace(/^\d{4} R\d+ /,'').replace(' Grand Prix','');
+function teamLines(key,{label='',rev=false}={}){return Object.entries(DATA).map(([k,d])=>({label:d.n,data:d[key],borderColor:k===sel.value?RED:DIM,borderWidth:k===sel.value?3:1.2,pointRadius:0,order:k===sel.value?0:1,spanGaps:true}))}
+function table(cols,rows,hi){return `<table><tr>${cols.map(c=>`<th class="${c[2]||''}">${c[0]}</th>`).join('')}</tr>${rows.map(r=>`<tr class="${hi&&hi(r)?'hi':''}">${cols.map(c=>`<td class="${c[2]||''}">${c[1](r)}</td>`).join('')}</tr>`).join('')}</table>`}
+
+const R={};
+R.team=t=>{
+ page.innerHTML=`<div class="row" style="grid-template-columns:300px 560px 1fr">
+ ${box('Team',`<div style="font-size:28px;font-weight:700">${t.n}</div><div style="margin-top:6px;font-size:12px;color:${GREY}">CONSTRUCTORS</div><div style="font-size:22px;font-weight:600;color:${RED}">P${t.pos}</div><div style="margin-top:6px;font-size:12px;color:${GREY}">LINEAGE</div><div style="font-size:12px">${t.lin}</div>`)}
+ ${box('2026 car',`<img src="${t.car}" alt="2026 car" style="width:100%;height:150px;object-fit:contain">`)}
+ ${box('Race drivers',t.drv.map(d=>`<div class="drv"><img src="${d.img}" alt="${d.n}"><div><div style="font-size:15px;font-weight:600">#${d.num} ${d.n}</div><div style="font-size:12px;color:${GREY}">P${d.pos} in championship &middot; ${d.p} pts &middot; ${d.w} wins</div></div></div>`).join(''))}</div>
+ <div class="row" style="grid-template-columns:repeat(7,1fr)">${kt('Points',t.pts,1)+kt('Wins',t.w)+kt('Podiums',t.pod)+kt('Poles',t.pol)+kt('Finish rate',t.rel+'%')+kt('Quali gap to pole',t.qg+'%')+kt('Race pace gap',t.rg+'%')}</div>
+ <div class="row" style="grid-template-columns:760px 1fr">${box('Championship race - cumulative points (selected team in red)',cv('c1',260))}
+ ${box(G.next.name+' - pit-wall brief',`<div class="brief">${t.brief.split('\n').map(x=>'<div>'+x+'</div>').join('')}</div><div class="row" style="grid-template-columns:repeat(3,1fr);margin:10px 0 0">${kt('Exp. points',t.ep,1)+kt('Podium',t.pp+'%')+kt('Win',t.wp+'%')}</div>`)}</div>`;
+ mk('c1',{type:'line',data:{labels:G.rounds.map((_,i)=>'R'+(i+1)),datasets:teamLines('cum')},options:{scales:{x:ax({grid:{display:false}}),y:ax()}}});
+};
+R.history=t=>{const h=t.hist,n=h.seasons.length;
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(7,1fr)">${kt('Constructors titles',h.titlesC,1)+kt('Drivers titles',h.titlesD)+kt('Seasons',n)+kt('Race entries',h.starts)+kt('Wins',h.winsT)+kt('Podiums',h.podT)+kt('Poles',h.polT)}</div>
+ <div class="row" style="grid-template-columns:1fr">${box(`Points and wins per season, ${h.seasons[0]}-${h.seasons[n-1]} (${t.lin})`,cv('h1',230))}</div>
+ <div class="row" style="grid-template-columns:1.3fr 1fr 1fr">${box('Constructors championship position (1 = champion)',cv('h2',230))}${box('Why the cars stopped - top DNF reasons, all time',cv('h3',230))}
+ ${box('Last 10 seasons',`<div style="max-height:230px;overflow:auto">${table([['Season',r=>r[0]],['Entrant',r=>r[1]],['Pos',r=>r[2]??'-','n'],['Pts',r=>f(r[3],0),'n'],['Wins',r=>r[4],'n']],h.seasons.map((s,i)=>[s,h.names[i],h.pos[i],h.points[i],h.wins[i]]).slice(-10).reverse())}</div>`)}</div>`;
+ mk('h1',{data:{labels:h.seasons,datasets:[{type:'bar',label:'Points',data:h.points,backgroundColor:RED,yAxisID:'y'},{type:'line',label:'Wins',data:h.wins,borderColor:'#fff',borderWidth:1.5,pointRadius:0,yAxisID:'y1'}]},
+  options:{plugins:{legend:{display:true,labels:{color:GREY}}},scales:{x:ax({grid:{display:false}}),y:ax({title:{display:true,text:'points'}}),y1:ax({position:'right',grid:{display:false},title:{display:true,text:'wins'}})}}});
+ mk('h2',{type:'line',data:{labels:h.seasons,datasets:[{data:h.pos,borderColor:RED,backgroundColor:RED,pointRadius:2,spanGaps:true}]},options:{scales:{x:ax({grid:{display:false}}),y:ax({reverse:true,min:1})}}});
+ mk('h3',{type:'bar',data:{labels:t.dnf.map(d=>d.Reason),datasets:[{data:t.dnf.map(d=>d.Count),backgroundColor:RED}]},options:{indexAxis:'y',scales:{x:ax(),y:ax({grid:{display:false}})}}});
+};
+R.pace=t=>{const comp={SOFT:'#E10600',MEDIUM:'#F4F4F6',HARD:'#7A7A86'};
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(6,1fr)">${kt('Race pace gap',t.rg+'%',1)+kt('Quali gap to pole',t.qg+'%')+kt('Avg grid',t.avgGrid)+kt('Avg finish',t.avgFin)+kt('Places gained / race',sg(t.pgain))+kt('Pit lane vs field',sg(t.pitd)+' s')}</div>
+ <div class="row" style="grid-template-columns:1fr 1fr">${box('Race pace gap to fastest team, % (lower is better)',cv('p1',240))}${box('Qualifying gap to pole, % (lower is better)',cv('p2',240))}</div>
+ <div class="row" style="grid-template-columns:1.2fr 1fr">${box('Tyre degradation, s lost per lap of tyre age (with 95% CI)',cv('p3',200))}
+ ${box('Degradation vs the field',table([['Compound',r=>`<span style="color:${comp[r.Compound]||'#fff'}">&#9679;</span> ${r.Compound}`],['s/lap',r=>f(r.DegPerLap,3),'n'],['vs field',r=>sg(r.VsFieldPct,0)+'%','n'],['Races',r=>r.Races,'n']],t.deg)+`<p style="font-size:11px;color:${GREY}">Development trend (points per race, last 5 minus first 5): <b style="color:#fff">${sg(t.trend,1)}</b></p>`)}</div>`;
+ const o={scales:{x:ax({grid:{display:false}}),y:ax()}};
+ mk('p1',{type:'line',data:{labels:G.rounds.map((_,i)=>'R'+(i+1)),datasets:teamLines('racePace')},options:o});
+ mk('p2',{type:'line',data:{labels:G.rounds.map((_,i)=>'R'+(i+1)),datasets:teamLines('qualiGap')},options:o});
+ mk('p3',{type:'bar',data:{labels:t.deg.map(d=>d.Compound),datasets:[{label:'Low',data:t.deg.map(d=>[d.CI_Low,d.CI_High]),backgroundColor:'rgba(225,6,0,.25)',barPercentage:.5},{label:'Deg',data:t.deg.map(d=>d.DegPerLap),backgroundColor:t.deg.map(d=>comp[d.Compound]||RED),barPercentage:.25}]},options:{indexAxis:'y',scales:{x:ax({stacked:false}),y:ax({stacked:true,grid:{display:false}})}}});
+};
+R.cond=t=>{const c=t.cond||{},cl={'Cool track · Short pit loss':'#64C4FF','High top speed · Fast flowing':RED,'Long pit loss · Safety-car prone':'#C9A227','Slow corners · Hard to overtake':'#F4F4F6'};
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(4,1fr) 1.6fr">${kt('Pace change per +10°C track',sg(c.temp)+'%',1)+kt('Wet-race pace delta',sg(c.wet)+'%')+kt('Points delta with safety car',sg(c.sc,1))+kt('Race rank vs quali rank',sg(c.qr,2))}
+ ${box('Condition profile',(c.profile||'').split('; ').map(x=>`<span class="pill">${x}</span>`).join(''))}</div>
+ <div class="row" style="grid-template-columns:1fr 1fr">${box('Track-type fit: pace vs team average, % (negative = stronger)',cv('k1',260))}${box('Circuit fingerprints - top speed vs degradation, coloured by cluster',cv('k2',260))}</div>
+ <div class="row" style="grid-template-columns:1fr">${box('By circuit type',table([['Cluster',r=>r.ClusterName],['Races',r=>r.Races,'n'],['Pace gap %',r=>f(r.RacePaceGapPct,2),'n'],['vs team avg',r=>sg(r.DeltaVsTeamAvg),'n'],['Pts / race',r=>f(r.Points,1),'n']],t.aff,r=>r.ClusterName===G.next.cluster))}</div>`;
+ mk('k1',{type:'bar',data:{labels:t.aff.map(a=>a.ClusterName),datasets:[{data:t.aff.map(a=>a.DeltaVsTeamAvg),backgroundColor:t.aff.map(a=>a.DeltaVsTeamAvg<0?RED:'#7A7A86')}]},options:{indexAxis:'y',scales:{x:ax(),y:ax({grid:{display:false}})}}});
+ const groups=[...new Set(G.circuits.map(c=>c.ClusterName))];
+ mk('k2',{type:'scatter',data:{datasets:groups.map(g=>({label:g,data:G.circuits.filter(c=>c.ClusterName===g).map(c=>({x:c.TopSpeed,y:c.Deg,n:c.CircuitName})),backgroundColor:cl[g]||'#fff',pointRadius:5}))},
+  options:{plugins:{legend:{display:true,position:'bottom',labels:{color:GREY,boxWidth:10}},tooltip:{callbacks:{label:x=>x.raw.n}}},scales:{x:ax({title:{display:true,text:'top speed km/h'}}),y:ax({title:{display:true,text:'deg s/lap'}})}}});
+};
+R.next=t=>{const n=G.next,c=t.circ;
+ page.innerHTML=`<div class="row" style="grid-template-columns:1.4fr repeat(6,1fr)">${box('Next race',`<div style="font-size:20px;font-weight:700">${n.name}</div><div style="font-size:12px;color:${GREY}">${n.circuit}, ${n.country} &middot; ${n.date} &middot; ${n.laps} laps</div><span class="pill">${n.cluster}</span>`)}
+ ${kt('Days to race',n.days,1)+kt('Track temp',n.track+'°C')+kt('Air temp',n.air+'°C')+kt('Rain chance',n.rain+'%')+kt('Safety car chance',n.sc+'%')+kt('Pit loss',n.pitloss+' s')}</div>
+ <div class="row" style="grid-template-columns:1.3fr 1fr">${box(t.n+' - expected conditions',`<div class="gauges">${['Win','Podium','Points','Both in points'].map((l,i)=>`<div class="gauge"><div style="height:120px;position:relative"><canvas id="g${i}"></canvas></div><div class="tt">${l}</div></div>`).join('')}</div>
+ <div style="margin-top:8px;font-size:13px">Expected points <b style="color:${RED};font-size:20px">${t.ep}</b> &nbsp;&middot;&nbsp; grid-to-finish correlation here ${n.rho}: qualifying decides most of the race.</div>`)}
+ ${box(t.n+' at '+n.circuit+' (all time)',c?`<div class="row" style="grid-template-columns:repeat(3,1fr);margin:0">${kt('Races',c.Races)+kt('Wins',c.Wins,1)+kt('Podiums',c.Podiums)+kt('Avg finish',f(c.AvgFinish,1))+kt('Best',c.BestFinish?'P'+c.BestFinish:'-')+kt('Last win',c.LastWin||'-')}</div>`:'<p>No races here yet.</p>')}</div>
+ <div class="row" style="grid-template-columns:1fr 1fr">${box('Points by scenario (P10 to P90 range, mean)',cv('n1',220))}${box('Scenario table',table([['Scenario',r=>r.Scenario],['Exp pts',r=>f(r.ExpPoints,1),'n'],['P10-P90',r=>f(r.P10Points,0)+'-'+f(r.P90Points,0),'n'],['Win',r=>pct(r.WinProb),'n'],['Podium',r=>pct(r.PodiumProb),'n'],['Points',r=>pct(r.PointsProb),'n']],t.scen,r=>r.Scenario==='Expected conditions'))}</div>`;
+ [t.wp,t.pp,t.ptp,t.dpp].forEach((v,i)=>mk('g'+i,{type:'doughnut',data:{datasets:[{data:[v,100-v],backgroundColor:[RED,'rgba(255,255,255,.1)'],borderWidth:0}]},
+  options:{rotation:-90,circumference:180,cutout:'72%',plugins:{legend:{display:false},tooltip:{enabled:false}}},plugins:[{id:'t',afterDraw(ch){const{ctx,chartArea:a}=ch;ctx.save();ctx.fillStyle='#fff';ctx.font='600 20px Segoe UI';ctx.textAlign='center';ctx.fillText(v+'%',(a.left+a.right)/2,a.bottom-6);ctx.restore()}}]}));
+ mk('n1',{type:'bar',data:{labels:t.scen.map(s=>s.Scenario),datasets:[{data:t.scen.map(s=>[s.P10Points,s.P90Points]),backgroundColor:'rgba(225,6,0,.35)',barPercentage:.6},{type:'line',data:t.scen.map(s=>s.ExpPoints),borderColor:'#fff',backgroundColor:'#fff',showLine:false,pointRadius:5}]},options:{indexAxis:'y',scales:{x:ax({title:{display:true,text:'points'}}),y:ax({grid:{display:false}})}}});
+};
+R.strat=t=>{const s=G.strategy,best=s[0],safe=[...s].sort((a,b)=>a.RankProtectWorstCase-b.RankProtectWorstCase)[0];
+ const ages=[...new Set(G.undercut.map(u=>u.RivalTyreAge))],gaps=[...new Set(G.undercut.map(u=>u.GapSec))];
+ const cell=(a,g)=>{const u=G.undercut.find(x=>x.RivalTyreAge===a&&x.GapSec===g);const p=u?u.UndercutProb:0;return `<td class="n" style="background:rgba(225,6,0,${(p*.85).toFixed(2)})">${Math.round(p*100)}</td>`};
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(4,1fr)">${kt('Fastest on average',best.Strategy,1)+kt('Pit window',best.PitWindow)+kt('Protects the worst case',safe.Strategy)+kt('Pit loss at '+G.next.circuit,G.next.pitloss+' s')}</div>
+ <div class="row" style="grid-template-columns:1.1fr 1fr">${box('Race time vs best plan, s (bar = P10 to P90, dot = mean)',cv('s1',280))}
+ ${box('All plans',table([['Plan',r=>r.Strategy],['Stops',r=>r.Stops,'n'],['Window',r=>r.PitWindow],['Mean',r=>sg(r.MeanDelta,1),'n'],['P90',r=>sg(r.P90Delta,1),'n'],['Rank avg',r=>r.RankMaxAverage,'n'],['Rank safe',r=>r.RankProtectWorstCase,'n']],s,r=>r===best))}</div>
+ <div class="row" style="grid-template-columns:1fr">${box('Undercut success chance, % - rows: rival tyre age (laps), columns: gap to rival (s)',`<div style="overflow:auto">${'<table><tr><th>Age</th>'+gaps.map(g=>`<th class="n">${g}</th>`).join('')+'</tr>'+ages.map(a=>`<tr><td>${a}</td>${gaps.map(g=>cell(a,g)).join('')}</tr>`).join('')+'</table>'}</div>`)}</div>`;
+ mk('s1',{type:'bar',data:{labels:s.map(x=>x.Strategy),datasets:[{data:s.map(x=>[x.P10Delta,x.P90Delta]),backgroundColor:s.map(x=>x===best?RED:'rgba(255,255,255,.25)'),barPercentage:.6},{type:'line',data:s.map(x=>x.MeanDelta),showLine:false,pointRadius:4,backgroundColor:'#fff',borderColor:'#fff'}]},options:{indexAxis:'y',scales:{x:ax(),y:ax({grid:{display:false}})}}});
+};
+R.champ=t=>{const C=G.champ.filter(c=>c.Championship==='Constructors').sort((a,b)=>a.Position-b.Position),D=G.champ.filter(c=>c.Championship==='Drivers').sort((a,b)=>a.Position-b.Position);
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(5,1fr)">${kt('Position','P'+t.pos,1)+kt('Points',t.pts)+kt('Gap to car ahead',t.ahead==null?'-':t.ahead)+kt('Gap to car behind',t.behind==null?'-':t.behind)+kt('Most likely final',t.odds.length?'P'+[...t.odds].sort((a,b)=>b.Probability-a.Probability)[0].FinalPosition:'-')}</div>
+ <div class="row" style="grid-template-columns:1fr 1fr 0.8fr">${box('Constructors standings',cv('ch1',380))}${box('Drivers standings',cv('ch2',380))}${box(t.n+' - final position odds',cv('ch3',380))}</div>`;
+ mk('ch1',{type:'bar',data:{labels:C.map(c=>c.EntityName),datasets:[{data:C.map(c=>c.Points),backgroundColor:C.map(c=>c.TeamKey===sel.value?RED:'rgba(255,255,255,.3)')}]},options:{indexAxis:'y',scales:{x:ax(),y:ax({grid:{display:false}})}}});
+ mk('ch2',{type:'bar',data:{labels:D.map(c=>c.EntityName),datasets:[{data:D.map(c=>c.Points),backgroundColor:D.map(c=>c.TeamKey===sel.value?RED:'rgba(255,255,255,.3)')}]},options:{indexAxis:'y',scales:{x:ax(),y:ax({grid:{display:false},ticks:{color:GREY,font:{size:10},autoSkip:false}})}}});
+ mk('ch3',{type:'bar',data:{labels:t.odds.map(o=>'P'+o.FinalPosition),datasets:[{data:t.odds.map(o=>o.Probability*100),backgroundColor:RED}]},options:{scales:{x:ax({grid:{display:false}}),y:ax({max:100,title:{display:true,text:'%'}})}}});
+};
+R.acc=t=>{const P=G.pred;if(!P){page.innerHTML=box('Prediction vs result','<p>Run python pitwall/predict.py to build this page.</p>');return}
+ const fin=P.races.filter(r=>r.Status==='Final'),wf=P.model.find(m=>m.Split==='walk-forward')||{},nx=P.races.find(r=>r.Status==='Pending');
+ const tag=r=>r.Source==='pre-race log'?'<span class="pill">frozen pre-race</span>':r.Status==='Pending'?'<span class="pill">pending</span>':'<span class="pill" style="background:rgba(255,255,255,.08);border-color:#555">walk-forward</span>';
+ const ok=v=>v?'<b style="color:#1DB954">&#10003;</b>':'<span style="color:#888">&#10007;</span>';
+ const better=(a,b)=>a!=null&&b!=null&&a<b;
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(6,1fr)">${kt('Races scored',fin.length)+kt('Winner called',pct(wf.WinnerHitRate),1)+kt('Pole-sitter won',pct(wf.PoleWinRate))+kt('Podium places right',f(wf.AvgPodiumHits,1)+' / 3',1)+kt('Win log-loss (model / grid)',f(wf.WinLogLoss,2)+' / '+f(wf.BaselineWinLogLoss,2),better(wf.WinLogLoss,wf.BaselineWinLogLoss))+kt('Podium Brier (model / grid)',f(wf.PodiumBrier,3)+' / '+f(wf.BaselinePodiumBrier,3),better(wf.PodiumBrier,wf.BaselinePodiumBrier))}</div>
+ ${nx?`<div class="row" style="grid-template-columns:1fr 1.2fr">${box('Next: '+nx.RaceLabel+' - prediction locked before the race',cv('a2',300))}${box('Prediction table (result fills in after the race)',predTable(nx.RaceKey))}</div>`:''}
+ <div class="row" style="grid-template-columns:1fr 1fr">${box('Probability the model gave the actual winner, per race',cv('a1',260))}${box('How to read this',`<div class="txt"><p><b>Walk-forward:</b> each race is predicted only with data and settings from the races before it, the same way a live prediction works. Nothing from the race itself is used.</p><p><b>Frozen pre-race:</b> saved to data/predictions before the lights went out and never rewritten.</p><p><b>Grid baseline:</b> how often each grid slot won or reached the podium in 2014-2025. A model that cannot beat this adds nothing.</p><p>Lower log-loss and Brier = better calibrated odds. Picking the winner is the hardest test: the pole-sitter often wins, so "winner called" is shown next to "pole-sitter won".</p></div>`)}</div>
+ <div class="row" style="grid-template-columns:1fr">${box('Race by race',table([['Race',r=>r.RaceLabel],['',tag],['Predicted winner',r=>r.PredWinner+' <span class="mut">'+pct(r.PredWinnerProb)+'</span>'],['Actual winner',r=>r.ActualWinner?r.ActualWinner+' <span class="mut">(model gave '+pct(r.ActualWinnerProb)+', #'+r.ActualWinnerPredRank+')</span>':'-'],['Winner',r=>r.Status==='Final'?ok(r.WinnerHit):'-','n'],['Predicted podium',r=>r.PredPodium],['Actual podium',r=>r.ActualPodium||'-'],['Podium right',r=>r.Status==='Final'?r.PodiumHits+'/3':'-','n'],['Pole-sitter',r=>r.Polesitter+(r.Status==='Final'?' '+ok(r.PolesitterWon):'')]],[...P.races].reverse(),r=>r.Status==='Pending'))}</div>`;
+ mk('a1',{type:'bar',data:{labels:fin.map(r=>short(r.RaceLabel)),datasets:[{data:fin.map(r=>r.ActualWinnerProb*100),backgroundColor:fin.map(r=>r.WinnerHit?'#1DB954':RED)}]},options:{scales:{x:ax({grid:{display:false},ticks:{color:GREY,font:{size:10},autoSkip:false,maxRotation:60}}),y:ax({max:100,title:{display:true,text:'% the model gave the actual winner'}})}}});
+ if(nx){const D=P.drivers.filter(d=>d.RaceKey===nx.RaceKey).sort((a,b)=>b.WinProb-a.WinProb).slice(0,10);
+  mk('a2',{type:'bar',data:{labels:D.map(d=>d.DriverCode+' P'+d.Grid),datasets:[{label:'Win',data:D.map(d=>d.WinProb*100),backgroundColor:RED},{label:'Podium',data:D.map(d=>d.PodiumProb*100),backgroundColor:'rgba(255,255,255,.35)'}]},options:{indexAxis:'y',plugins:{legend:{display:true,labels:{color:GREY}}},scales:{x:ax({max:100,title:{display:true,text:'%'}}),y:ax({grid:{display:false}})}}})}
+};
+function predTable(rk){const D=G.pred.drivers.filter(d=>d.RaceKey===rk).sort((a,b)=>a.PredRank-b.PredRank);
+ return table([['#',d=>d.PredRank,'n'],['Driver',d=>d.DriverCode],['Grid',d=>'P'+d.Grid,'n'],['Win',d=>pct(d.WinProb),'n'],['Podium',d=>pct(d.PodiumProb),'n'],['Sim avg finish',d=>f(d.ExpFinish,1),'n'],['Result',d=>d.ActualFinishText==null?'-':(/^\d+$/.test(d.ActualFinishText)?'P'+d.ActualFinishText:'DNF'),'n']],D,d=>d.PredRank<=3)}
+R.mine=t=>{const periods=[...new Set(G.grid.map(g=>g.Period))],outs=[...new Set(G.grid.map(g=>g.Outcome))].sort();
+ page.innerHTML=`<div class="row" style="grid-template-columns:1.2fr 1fr">${box('Grid slot to result - share of starts, % <select id="per" style="float:right;padding:2px 6px;font-size:11px">'+periods.map(p=>`<option>${p}</option>`).join('')+'</select>',`<div id="gt" style="max-height:560px;overflow:auto"></div>`)}
+ ${box('Circuit clusters (k-means, k=4) - overtaking vs degradation',cv('m1',300))+'<div style="height:8px"></div>'+box('Circuits by cluster',`<div style="max-height:210px;overflow:auto">${table([['Circuit',r=>r.CircuitName],['Cluster',r=>r.ClusterName],['Top km/h',r=>f(r.TopSpeed,0),'n'],['Passes/lap',r=>f(r.PosChangesPerLap,2),'n']],[...G.circuits].sort((a,b)=>a.ClusterName.localeCompare(b.ClusterName)))}</div>`)}</div>`;
+ const per=document.getElementById('per');per.value=periods.includes('2022-25 Ground effect')?'2022-25 Ground effect':periods[0];
+ const draw=()=>{const rows=G.grid.filter(g=>g.Period===per.value),grids=[...new Set(rows.map(r=>r.Grid))].sort((a,b)=>a-b);
+  document.getElementById('gt').innerHTML='<table><tr><th>Grid</th>'+outs.map(o=>`<th class="n">${o.replace(/^\d /,'')}</th>`).join('')+'</tr>'+grids.map(g=>`<tr><td>P${g}</td>${outs.map(o=>{const x=rows.find(r=>r.Grid===g&&r.Outcome===o),p=x?x.Probability:0;return `<td class="n" style="background:rgba(225,6,0,${(p*.9).toFixed(2)})">${Math.round(p*100)}</td>`}).join('')}</tr>`).join('')+'</table>'};
+ per.onchange=draw;draw();
+ const cl={'Cool track · Short pit loss':'#64C4FF','High top speed · Fast flowing':RED,'Long pit loss · Safety-car prone':'#C9A227','Slow corners · Hard to overtake':'#F4F4F6'},groups=[...new Set(G.circuits.map(c=>c.ClusterName))];
+ mk('m1',{type:'scatter',data:{datasets:groups.map(g=>({label:g,data:G.circuits.filter(c=>c.ClusterName===g).map(c=>({x:c.PosChangesPerLap,y:c.Deg,n:c.CircuitName})),backgroundColor:cl[g]||'#fff',pointRadius:5}))},
+  options:{plugins:{legend:{display:true,position:'bottom',labels:{color:GREY,boxWidth:10}},tooltip:{callbacks:{label:x=>x.raw.n}}},scales:{x:ax({title:{display:true,text:'position changes per lap'}}),y:ax({title:{display:true,text:'deg s/lap'}})}}});
+};
+R.lap=t=>{const c=t.corner,tot=c.reduce((s,x)=>s+x.TimeLoss,0);
+ if(!c.length){page.innerHTML=`<div class="row">${box('Where the lap time goes',`<p>No qualifying telemetry for ${t.n} in the reference session.</p>`)}</div>`;return}
+ const worst=[...c].sort((a,b)=>b.TimeLoss-a.TimeLoss)[0];
+ page.innerHTML=`<div class="row" style="grid-template-columns:repeat(4,1fr)">${kt('Lap deficit (sum of corners)',sg(tot,3)+' s',1)+kt('Official gap',f(c[0].OfficialGap,3)+' s')+kt('Biggest loss',worst.Corner+' ('+sg(worst.TimeLoss,3)+' s)')+kt('Driver vs reference',c[0].Driver+' vs '+c[0].Reference)}</div>
+ <div class="row" style="grid-template-columns:1fr">${box('Time lost per corner zone vs the fastest car, s (red = losing, grey = gaining) - 2025 '+G.next.circuit+' qualifying',cv('l1',230))}</div>
+ <div class="row" style="grid-template-columns:1fr">${box('Speed trace, km/h - '+t.n+' (red) vs '+G.refTrace.team+' (white)',cv('l2',250))}</div>`;
+ mk('l1',{type:'bar',data:{labels:c.map(x=>x.Corner),datasets:[{data:c.map(x=>x.TimeLoss),backgroundColor:c.map(x=>x.TimeLoss>0?RED:'#7A7A86')}]},options:{scales:{x:ax({grid:{display:false}}),y:ax()}}});
+ mk('l2',{type:'line',data:{datasets:[{data:G.refTrace.d.map((d,i)=>({x:d,y:G.refTrace.v[i]})),borderColor:'rgba(255,255,255,.7)',borderWidth:1.2,pointRadius:0},{data:t.trace.d.map((d,i)=>({x:d,y:t.trace.v[i]})),borderColor:RED,borderWidth:1.8,pointRadius:0}]},options:{scales:{x:ax({type:'linear',title:{display:true,text:'distance m'}}),y:ax()}}});
+};
+R.drivers=t=>{const D=G.drivers,byId=Object.fromEntries(D.map(d=>[d.DriverId,d]));const opts=D.map(d=>`<option value="${d.DriverId}">${d.DriverName}${d.Titles?' ('+d.Titles+'x champion)':''}</option>`).join('');
+ page.innerHTML=`<div class="row" style="grid-template-columns:1fr 1fr">${box('Driver A <select id="da" style="float:right;padding:2px 6px;font-size:11px">'+opts+'</select>','<div id="ca"></div>')}${box('Driver B <select id="db" style="float:right;padding:2px 6px;font-size:11px">'+opts+'</select>','<div id="cb"></div>')}</div>
+ <div class="row" style="grid-template-columns:1.2fr 1fr">${box('Career head-to-head','<div id="hb"></div>')}${box(t.n+' - 2026 teammate battle',table([['Pair',r=>r.DriverA+' vs '+r.DriverB],['Race',r=>r.RaceA+'-'+r.RaceB,'n'],['Quali',r=>r.QualiA+'-'+r.QualiB,'n'],['Points',r=>r.PointsA+'-'+r.PointsB,'n'],['Races',r=>r.Races,'n']],t.h2h))}</div>`;
+ const da=document.getElementById('da'),db=document.getElementById('db'),ids=t.drv.map(d=>d.id).filter(i=>byId[i]);
+ da.value=ids[0]||D[0].DriverId;db.value=ids[1]||D[1].DriverId;
+ const card=d=>`<div class="dcard"><img class="h" src="${d.HeadshotUrl}" alt="${d.DriverName}" onerror="this.style.visibility='hidden'"><div><div style="font-size:20px;font-weight:700"><img class="f" src="${d.FlagUrl}" alt="">${d.DriverName}</div><div style="font-size:12px;color:${GREY}">${d.Nationality} &middot; ${d.FirstSeason}-${d.LastSeason}${d.Active?' &middot; on the 2026 grid':''}</div>
+  <div class="row" style="grid-template-columns:repeat(4,1fr);margin:8px 0 0">${kt('Titles',d.Titles,1)+kt('Wins',d.Wins)+kt('Podiums',d.Podiums)+kt('Races',d.Races)}</div></div></div>`;
+ const draw=()=>{const a=byId[da.value],b=byId[db.value];document.getElementById('ca').innerHTML=card(a);document.getElementById('cb').innerHTML=card(b);
+  const m=[['Titles','Titles'],['Wins','Wins'],['Podiums','Podiums'],['Poles','Poles'],['Points','Points'],['Races','Races'],['Win rate %',d=>d.Races?100*d.Wins/d.Races:0],['Podium rate %',d=>d.Races?100*d.Podiums/d.Races:0],['DNFs','DNFs']];
+  document.getElementById('hb').innerHTML=m.map(([l,k])=>{const g=d=>typeof k==='function'?k(d):d[k],x=g(a),y=g(b),mx=Math.max(x,y)||1;
+   return `<div class="bar"><div class="a">${f(x,l.includes('%')||l==='Points'?1:0)}<i style="width:${45*x/mx}%;background:${x>=y?RED:'#7A7A86'}"></i></div><div class="m">${l}</div><div class="b"><i style="width:${45*y/mx}%;background:${y>=x?RED:'#7A7A86'}"></i>${f(y,l.includes('%')||l==='Points'?1:0)}</div></div>`}).join('')};
+ da.onchange=db.onchange=draw;draw();
+};
+R.method=t=>{page.innerHTML=`<div class="row" style="grid-template-columns:1fr 1fr">${box('Data',`<div class="txt"><p>Results 1950-today: Jolpica (Ergast) API. Lap timing, tyres and weather: FastF1 (2025-26 races plus the next circuit's history). Every visual traces to a CSV in powerbi/data.</p>
+ <h3>Not in any public source</h3><p>Tyre temperature and pressure, fuel load, brake pressure, ERS deployment and set-up. Degradation is inferred from lap-time decay, never measured. Fuel effect is an assumed 0.055 s/lap.</p>
+ <h3>Lineage</h3><p>History follows the entry, e.g. Alpine = Toleman &gt; Benetton &gt; Renault &gt; Lotus F1 &gt; Alpine. Poles before 2026 use grid P1 as a proxy (penalties can shift it).</p></div>`)}
+ ${box('Models',`<div class="txt"><p><b>Degradation:</b> within-stint OLS of fuel-corrected lap time on tyre age, per team, compound and race. Linear - no tyre cliff, no track evolution.</p>
+ <p><b>Circuit clusters:</b> k-means (k=4) on top speed, trap speed, pit loss, overtaking rate, degradation, safety-car share and track temperature, z-scored within season.</p>
+ <p><b>Prediction vs result:</b> race-winner model (pitwall/predict.py) tuned walk-forward and blended with grid history; scored on every race and against a grid-only baseline (Accuracy page).</p>
+ <p><b>Race outlook:</b> 20,000 simulated races per scenario from recency-weighted quali and race pace, circuit-type affinity, temperature/wet sensitivity and reliability. Overtaking difficulty is calibrated so simulated grid-to-finish correlation matches the circuit's 2014+ history.</p>
+ <h3>What we do not claim</h3><p>Accuracy comparable to a real F1 team, or the ability to predict a race result. Probabilities are decision aids with explicit uncertainty.</p></div>`)}</div>`};
+
+const TY={S:['#E10600','S'],M:['#FFD12E','M'],H:['#F4F4F6','H'],I:['#43B02A','I'],W:['#0067AD','W']};
+const FLAG={'1':'#1DB954','2':'#FFD12E','4':'#FF9F1C','5':'#E10600','6':'#FF9F1C','7':'#FFD12E'};
+let liveTimer=null,hasServer=null;
+const tyre=(c,age)=>{const k=(c||'?')[0],t=TY[k]||['#777',k];return `<span class="ty" style="border-color:${t[0]};color:${t[0]}">${t[1]}</span>${age??''}`};
+const life=v=>v==null?'':`<span class="life"><i style="width:${Math.min(v,100)}%;background:${v>=90?RED:v>=70?'#FFD12E':'#1DB954'}"></i></span>`;
+async function liveFetch(){const r=await fetch('/api/live',{cache:'no-store'});if(r.status===401){location.href='/login';return null}if(!r.ok)throw new Error(r.status);return r.json()}
+async function liveCmd(url){await fetch(url,{method:'POST'});setTimeout(liveTick,800)}
+R.live=t=>{page.innerHTML=`<div id="lv"><div class="row">${box('Live timing','<p class="mut">Connecting to the PitWall server...</p>')}</div></div>`;liveTick();liveTimer=setInterval(liveTick,5000)};
+async function liveTick(){if(cur!=='live')return;const el=document.getElementById('lv');if(!el)return;let d;
+ try{d=await liveFetch();hasServer=true}catch(e){hasServer=false;el.innerHTML=`<div class="row">${box('Live timing',`<p>Live timing needs the PitWall server (it is not available in this static preview).</p><p class="mut">Start it with <code>python pitwall/live/server.py</code> and open http://127.0.0.1:8770</p>`)}</div>`;return}
+ if(!d)return;const t=T(),m=d.meta||{},s=d.session,sc=d.schedule||{},key=sel.value;
+ const nxt=sc.next?`${sc.next.event} - ${sc.next.session}, ${new Date(sc.next.start*1000).toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`:'-';
+ const ctrl=`<div style="margin-top:8px">${m.source==='live'&&m.status!=='ended'?'':`<button class="btn" onclick="liveCmd('/api/replay?speed=20')">Replay last race (20x)</button><button class="btn g2" onclick="liveCmd('/api/replay?speed=60')">60x</button>`}${m.source==='replay'&&m.status==='replay'?`<button class="btn g2" onclick="liveCmd('/api/stop')">Stop replay</button>`:''}</div>`;
+ if(!s){el.innerHTML=`<div class="row" style="grid-template-columns:1fr 1fr">${box('No session running',`<p>The live feed connects automatically 10 minutes before every session (practice, qualifying, sprint, race) and stops after it.</p><p>Next session: <b>${nxt}</b></p><p class="mut">Status: ${m.status||'idle'} ${m.detail?'- '+m.detail:''}</p>${ctrl}`)}${box('After each session',`<p>Results, tyre models, strategy and championship odds rebuild automatically about 1 h and 6 h after qualifying, sprints and races, and every page reloads with the new data.</p>`)}</div>`;return}
+ const cars=d.cars||[],mine=cars.filter(c=>c.teamKey===key),tr=s.track||{},w=s.weather||{};
+ const age=m.updated?Math.round(Date.now()/1000-m.updated):null;
+ const head=`<div class="row" style="grid-template-columns:1.5fr repeat(5,1fr)">${box(m.source==='replay'?'Replay':'Live',`<div style="font-size:20px;font-weight:700">${s.meeting} - ${s.name}</div><div class="mut">${m.detail||''}${age!=null?' &middot; updated '+age+' s ago':''}</div>${ctrl}`)}
+  ${kt(s.isRace?'Lap':'Remaining',s.isRace?`${s.lap??'-'} / ${s.totalLaps??'-'}`:(s.clock||'-'),1)}
+  <div class="k"><div class="l">Track status</div><div style="margin-top:6px"><span class="flag" style="background:${FLAG[tr.code]||'#555'};color:#000">${tr.label||'-'}</span></div></div>
+  ${kt('Track / air',`${w.track??'-'}° / ${w.air??'-'}°`)}${kt('Rain',w.rain==='1'?'Yes':'No')}${kt('Pit loss now',(s.model||{}).pitLossNow+' s')}</div>`;
+ const rows=cars.map(c=>`<tr class="${c.teamKey===key?'hi':''}" style="${c.retired?'opacity:.45':''}"><td class="n">${c.retired?'OUT':c.pos}</td><td><span class="tb" style="background:${c.color}"></span><b>${c.tla}</b> <span class="mut">${c.team}</span></td>
+  <td class="n">${c.gap||''}</td><td class="n">${c.interval||''}</td><td class="n">${c.last||''}</td><td>${c.inPit?'<b style="color:#FFD12E">PIT</b>':tyre(c.compound,c.age)}</td><td>${life(c.stintLife)}</td><td class="n">${c.stops}</td>
+  ${s.isRace?`<td class="n">${c.points||''}</td><td class="n">${c.rejoin?'P'+c.rejoin:''}</td><td class="n">${c.undercut&&c.undercut.prob>=.05?Math.round(c.undercut.prob*100)+'%':''}</td>`:''}</tr>`).join('');
+ const tower=box(`Timing - ${t.n} highlighted`,`<div style="max-height:610px;overflow:auto"><table class="tw"><tr><th class="n">Pos</th><th>Driver</th><th class="n">Gap</th><th class="n">Int</th><th class="n">Last lap</th><th>Tyre</th><th>Life</th><th class="n">Stops</th>${s.isRace?'<th class="n">Pts</th><th class="n">Box now</th><th class="n">Undercut</th>':''}</tr>${rows}</table></div>`);
+ const calls=mine.length?mine.map(c=>{const loss=c.rejoin?c.rejoin-c.pos:null;return `<div class="call"><b>${c.tla}</b> P${c.pos} on ${c.compound||'-'} (${c.age??'-'} laps, ${c.stintLife??'-'}% of a typical stint)<br>
+  ${c.retired?'Out of the race.':c.inPit?'In the pit lane now.':s.isRace&&c.rejoin?`Box now: rejoin <b>P${c.rejoin}</b> (${loss>0?'-'+loss+' places':'no places lost'})`:''}
+  ${c.undercut&&c.undercut.prob>=.05?`<br>Undercut on ${c.undercut.on}: <b style="color:${RED}">${Math.round(c.undercut.prob*100)}%</b>`:''}${c.threat&&c.threat.prob>=.05?`<br>Threat: ${c.threat.by} undercut ${Math.round(c.threat.prob*100)}%`:''}</div>`}).join(''):'<p class="mut">This team has no cars in the session.</p>';
+ const cc=(d.champC||[]).map(r=>`<tr class="${r.teamKey===key?'hi':''}"><td class="n">${r.pos}</td><td>${r.name}</td><td class="n">${r.total}</td><td class="n" style="color:${r.live?'#1DB954':GREY}">${r.live?'+'+r.live:''}</td><td class="n">${r.move>0?'&#9650;'+r.move:r.move<0?'&#9660;'+(-r.move):''}</td></tr>`).join('');
+ const cd=(d.champD||[]).slice(0,10).map(r=>`<tr class="${r.teamKey===key?'hi':''}"><td class="n">${r.pos}</td><td>${r.code}</td><td class="n">${r.total}</td><td class="n" style="color:${r.live?'#1DB954':GREY}">${r.live?'+'+r.live:''}</td><td class="n">${r.move>0?'&#9650;'+r.move:r.move<0?'&#9660;'+(-r.move):''}</td></tr>`).join('');
+ const rc=(d.rc||[]).map(x=>`<div class="mut" style="padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06)">${x.lap?'L'+x.lap+' ':''}${x.msg}</div>`).join('');
+ el.innerHTML=head+`<div class="row" style="grid-template-columns:1.55fr 1fr">${tower}<div style="display:grid;gap:8px;align-content:start">
+  ${box(t.n+' - pit wall calls',calls+`<div class="mut" style="margin-top:6px">Tyre and pit-loss model: ${(s.model||{}).source}, pit loss ${(s.model||{}).pitLoss} s (cheaper under SC/VSC).</div>`)}
+  ${s.isRace?box('Championship if it finished now',`<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><table><tr><th class="n">#</th><th>Team</th><th class="n">Pts</th><th class="n">Live</th><th></th></tr>${cc}</table><table><tr><th class="n">#</th><th>Driver</th><th class="n">Pts</th><th class="n">Live</th><th></th></tr>${cd}</table></div>`):''}
+  ${box('Race control',rc||'<p class="mut">No messages.</p>')}</div></div>`;
+}
+// reload every page when the server's data pipeline has refreshed data.js
+let dataVer=null;setInterval(async()=>{if(hasServer===false)return;try{const v=await (await fetch('/api/version',{cache:'no-store'})).json();if(dataVer!==null&&v.data!==dataVer)location.reload();dataVer=v.data;hasServer=true}catch(e){}},60000);
+
+function show(id){if(!R[id])id='team';cur=id;charts.forEach(c=>c.destroy());charts=[];if(liveTimer){clearInterval(liveTimer);liveTimer=null}
+ const p=PAGES.find(x=>x[0]===id);document.getElementById('ptitle').textContent=p[2];document.getElementById('psub').textContent=p[3];
+ [...nav.children].forEach(b=>b.classList.toggle('on',b.dataset.p===id));R[id](T());}
+show(location.hash.slice(1));
+</script></body></html>
