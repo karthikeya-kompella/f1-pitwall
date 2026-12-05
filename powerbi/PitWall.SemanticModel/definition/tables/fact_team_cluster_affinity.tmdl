@@ -1,0 +1,67 @@
+table fact_team_cluster_affinity
+	lineageTag: e11a7f64-ef5f-5766-916e-06435920d504
+
+	column TeamKey
+		dataType: string
+		lineageTag: b4fcee41-7e0c-51a8-b3f9-1ed9e9f7ded3
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column ClusterName
+		dataType: string
+		lineageTag: a5d016e9-435e-5b1b-aecf-701706e0fa21
+		summarizeBy: none
+		sourceColumn: ClusterName
+
+		annotation SummarizationSetBy = User
+
+	column RacePaceGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 788c6fef-f0c8-55b0-a643-7ae9025a0f64
+		summarizeBy: none
+		sourceColumn: RacePaceGapPct
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ff640632-d141-5438-a6f8-b9e5d1ec97e4
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b8ae4ce-77b6-5d22-8209-c3219152e46e
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column DeltaVsTeamAvg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 836fadc4-ef36-5ad5-8aec-43c57eba5e96
+		summarizeBy: none
+		sourceColumn: DeltaVsTeamAvg
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_cluster_affinity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_cluster_affinity.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"ClusterName", type text}, {"RacePaceGapPct", type number}, {"Points", type number}, {"Races", Int64.Type}, {"DeltaVsTeamAvg", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

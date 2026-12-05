@@ -1,0 +1,65 @@
+table dim_team
+	lineageTag: 71907d8f-8ac7-5ad7-93a7-5d38038f42d7
+
+	column TeamKey
+		dataType: string
+		lineageTag: 274c9a3b-04a2-5860-83f6-d0e89a926353
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column TeamName
+		dataType: string
+		lineageTag: 1d7c1ca8-1483-5891-bf8a-78c6cd89edc6
+		summarizeBy: none
+		sourceColumn: TeamName
+
+		annotation SummarizationSetBy = User
+
+	column TeamColor
+		dataType: string
+		lineageTag: 24ed49a0-5b78-506c-8afc-3f02f432710e
+		summarizeBy: none
+		sourceColumn: TeamColor
+
+		annotation SummarizationSetBy = User
+
+	column Lineage
+		dataType: string
+		lineageTag: 7b854faf-eaa8-5677-9dd8-7b6e9ffc96e4
+		summarizeBy: none
+		sourceColumn: Lineage
+
+		annotation SummarizationSetBy = User
+
+	column FirstSeason
+		dataType: int64
+		formatString: 0
+		lineageTag: d8d53d58-8933-5249-bb40-b77b75157294
+		summarizeBy: none
+		sourceColumn: FirstSeason
+
+		annotation SummarizationSetBy = User
+
+	column CarImageUrl
+		dataType: string
+		dataCategory: ImageUrl
+		lineageTag: 0bad21e2-c758-53eb-85ed-901edfe69fd7
+		summarizeBy: none
+		sourceColumn: CarImageUrl
+
+		annotation SummarizationSetBy = User
+
+	partition dim_team = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_team.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"TeamName", type text}, {"TeamColor", type text}, {"Lineage", type text}, {"FirstSeason", Int64.Type}, {"CarImageUrl", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

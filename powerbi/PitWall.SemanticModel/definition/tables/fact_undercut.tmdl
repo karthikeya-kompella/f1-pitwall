@@ -1,0 +1,60 @@
+table fact_undercut
+	lineageTag: 4151f2ef-9119-5445-9694-ab5947d14a61
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 9bf29fa9-b4f5-5c01-b03b-3f760de16334
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column RivalTyreAge
+		dataType: int64
+		formatString: 0
+		lineageTag: 860e8bd8-c2e3-5cb5-9b34-5db488630976
+		summarizeBy: none
+		sourceColumn: RivalTyreAge
+
+		annotation SummarizationSetBy = User
+
+	column GapSec
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d791edc4-dec9-58a5-b061-c348949fe865
+		summarizeBy: none
+		sourceColumn: GapSec
+
+		annotation SummarizationSetBy = User
+
+	column UndercutProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3c207bde-ec17-584a-858d-8ea7655d9a12
+		summarizeBy: none
+		sourceColumn: UndercutProb
+
+		annotation SummarizationSetBy = User
+
+	column ExpectedGainSec
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 553b1236-d920-5170-add6-6516daef5189
+		summarizeBy: none
+		sourceColumn: ExpectedGainSec
+
+		annotation SummarizationSetBy = User
+
+	partition fact_undercut = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_undercut.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"RivalTyreAge", Int64.Type}, {"GapSec", type number}, {"UndercutProb", type number}, {"ExpectedGainSec", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

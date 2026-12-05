@@ -1,0 +1,121 @@
+table fact_team_outlook
+	lineageTag: a1cb7b05-d521-5626-8c8c-9281bb565169
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 87237510-55d1-52f2-96fc-c064abe3a6d4
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Scenario
+		dataType: string
+		lineageTag: 227539c4-488b-5bfe-89b9-18c634b2b776
+		summarizeBy: none
+		sourceColumn: Scenario
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 17510bc4-a994-5f18-bd6f-80698a94fa2d
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column ExpPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f2026806-fafb-5766-8e44-d61ea2f4fa3e
+		summarizeBy: none
+		sourceColumn: ExpPoints
+
+		annotation SummarizationSetBy = User
+
+	column P10Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 37ad1ab6-412c-544b-aa1e-c6ea32103ec2
+		summarizeBy: none
+		sourceColumn: P10Points
+
+		annotation SummarizationSetBy = User
+
+	column P90Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8d300617-6f13-5bdd-8edc-66cad401d867
+		summarizeBy: none
+		sourceColumn: P90Points
+
+		annotation SummarizationSetBy = User
+
+	column WinProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 14a48eb2-cda0-5668-9bcd-2692cb44b88b
+		summarizeBy: none
+		sourceColumn: WinProb
+
+		annotation SummarizationSetBy = User
+
+	column PodiumProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7bb150c7-eff7-508a-a0e4-529f0da11a00
+		summarizeBy: none
+		sourceColumn: PodiumProb
+
+		annotation SummarizationSetBy = User
+
+	column PointsProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7bf7bf43-9a85-556a-9f89-ab15a90377a1
+		summarizeBy: none
+		sourceColumn: PointsProb
+
+		annotation SummarizationSetBy = User
+
+	column DoublePointsProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1cf8e4bb-188f-5830-9038-c21314ca1c56
+		summarizeBy: none
+		sourceColumn: DoublePointsProb
+
+		annotation SummarizationSetBy = User
+
+	column ExpBestFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: be15c117-11f2-52df-a0b8-9c1ce9683e5b
+		summarizeBy: none
+		sourceColumn: ExpBestFinish
+
+		annotation SummarizationSetBy = User
+
+	column PaceAdjPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6acc85b5-9a80-5d6e-bd8b-7bee54df8a78
+		summarizeBy: none
+		sourceColumn: PaceAdjPct
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_outlook = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_outlook.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"Scenario", type text}, {"TeamKey", type text}, {"ExpPoints", type number}, {"P10Points", type number}, {"P90Points", type number}, {"WinProb", type number}, {"PodiumProb", type number}, {"PointsProb", type number}, {"DoublePointsProb", type number}, {"ExpBestFinish", type number}, {"PaceAdjPct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

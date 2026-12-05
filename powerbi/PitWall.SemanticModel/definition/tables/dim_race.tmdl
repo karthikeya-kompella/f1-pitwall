@@ -1,0 +1,124 @@
+table dim_race
+	lineageTag: 9b68a182-020b-5337-97b4-71d1d252b5ad
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 4009b53c-d102-59e1-860d-23a1002b3228
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Season
+		dataType: int64
+		formatString: 0
+		lineageTag: 91122a9a-97a8-5542-95a5-2fb0d2623cfc
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = User
+
+	column Round
+		dataType: int64
+		formatString: 0
+		lineageTag: 60c2bb69-79f8-5a64-aa8d-a9176b96c42e
+		summarizeBy: none
+		sourceColumn: Round
+
+		annotation SummarizationSetBy = User
+
+	column RaceName
+		dataType: string
+		lineageTag: ee566889-cef3-5b5a-b828-9f306108f38b
+		summarizeBy: none
+		sourceColumn: RaceName
+
+		annotation SummarizationSetBy = User
+
+	column RaceLabel
+		dataType: string
+		lineageTag: 110bcf63-0c29-5637-a54a-d4fe5a506e18
+		summarizeBy: none
+		sourceColumn: RaceLabel
+
+		annotation SummarizationSetBy = User
+
+	column CircuitId
+		dataType: string
+		lineageTag: b5c7aac7-f569-52f9-9ca1-b266ba42319d
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column CircuitName
+		dataType: string
+		lineageTag: b1f9a0fe-6947-5b78-b72b-bf1ba87e3df1
+		summarizeBy: none
+		sourceColumn: CircuitName
+
+		annotation SummarizationSetBy = User
+
+	column Locality
+		dataType: string
+		lineageTag: c32bb963-1ad6-5941-9ba9-eb20a8bc8b24
+		summarizeBy: none
+		sourceColumn: Locality
+
+		annotation SummarizationSetBy = User
+
+	column Country
+		dataType: string
+		lineageTag: faec855c-1aa5-5f18-bc61-cfb61fb06972
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = User
+
+	column RaceDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 110c2da3-4d24-53ae-8f0f-8443e36ccc75
+		summarizeBy: none
+		sourceColumn: RaceDate
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: d842a06a-d9ad-5c4d-b012-d9480dc24270
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	column DaysToRace
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 24b64c25-3eee-5b67-91f2-eee64229d0ae
+		summarizeBy: none
+		sourceColumn: DaysToRace
+
+		annotation SummarizationSetBy = User
+
+	column Era
+		dataType: string
+		lineageTag: 1aff030e-5dc6-502d-819c-8296e7f2fab6
+		summarizeBy: none
+		sourceColumn: Era
+
+		annotation SummarizationSetBy = User
+
+	partition dim_race = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_race.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"Season", Int64.Type}, {"Round", Int64.Type}, {"RaceName", type text}, {"RaceLabel", type text}, {"CircuitId", type text}, {"CircuitName", type text}, {"Locality", type text}, {"Country", type text}, {"RaceDate", type date}, {"Status", type text}, {"DaysToRace", type number}, {"Era", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

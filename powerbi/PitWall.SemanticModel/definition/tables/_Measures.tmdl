@@ -1,0 +1,603 @@
+table _Measures
+	lineageTag: 5f4adf6c-0fa0-5f09-92a9-051905da4de2
+
+	measure 'Selected Team' = SELECTEDVALUE(dim_team[TeamName], "Select a team  >")
+		displayFolder: Labels
+		lineageTag: ee7fafe5-d62d-5155-b828-75b99463bfd8
+
+	measure 'Team Lineage' = SELECTEDVALUE(dim_team[Lineage], "Pick a team to see its lineage")
+		displayFolder: Labels
+		lineageTag: c1547504-9d7c-5ba2-bfb5-4f15f773a55d
+
+	measure 'Next Race' = VAR k = MIN(dim_upcoming_race[RaceKey]) RETURN LOOKUPVALUE(dim_upcoming_race[RaceLabel], dim_upcoming_race[RaceKey], k)
+		displayFolder: Labels
+		lineageTag: bb81bf35-a3e5-52f1-975e-bd6c00726305
+
+	measure 'Days To Next Race' = MIN(dim_upcoming_race[DaysToRace])
+		formatString: 0
+		displayFolder: Labels
+		lineageTag: cd55317c-6ae3-59fc-bb9d-b4f5120cd2de
+
+	measure 'Team Brief' = IF(HASONEVALUE(dim_team[TeamKey]), CONCATENATEX(fact_team_brief, fact_team_brief[Brief], UNICHAR(10)), "Select a team to get the pit-wall brief.")
+		displayFolder: Labels
+		lineageTag: bcd1908c-9f1e-5eae-91c7-71771ce0c05a
+
+	measure 'Season Points' = IF(HASONEVALUE(dim_team[TeamKey]), SUM(fact_team_kpi[Points]))
+		formatString: 0
+		displayFolder: Season
+		lineageTag: 0bc2f706-65ae-503a-b84e-4435135d790e
+
+	measure 'Championship Position' = IF(HASONEVALUE(dim_team[TeamKey]), "P" & FORMAT(MIN(fact_team_kpi[ChampionshipPos]), "0"), "-")
+		displayFolder: Season
+		lineageTag: cc94bdce-5bd9-52e5-8bda-17d4047b0f3b
+
+	measure Wins = IF(HASONEVALUE(dim_team[TeamKey]), SUM(fact_team_kpi[Wins]))
+		formatString: 0
+		displayFolder: Season
+		lineageTag: 445faec2-15d1-536c-9716-0e1111f16f5f
+
+	measure Podiums = IF(HASONEVALUE(dim_team[TeamKey]), SUM(fact_team_kpi[Podiums]))
+		formatString: 0
+		displayFolder: Season
+		lineageTag: e8e5acc1-1a60-5b38-9d60-6251ebea141b
+
+	measure Poles = IF(HASONEVALUE(dim_team[TeamKey]), SUM(fact_team_kpi[Poles]))
+		formatString: 0
+		displayFolder: Season
+		lineageTag: 90f885f6-6789-579d-8fa5-a1b456b8ab29
+
+	measure 'Reliability %' = IF(HASONEVALUE(dim_team[TeamKey]), AVERAGE(fact_team_kpi[ReliabilityPct]) / 100)
+		formatString: 0.0%
+		displayFolder: Season
+		lineageTag: de81b036-d814-57e6-8ed1-8c34c2805194
+
+	measure 'Points Finish Rate' = IF(HASONEVALUE(dim_team[TeamKey]), AVERAGE(fact_team_kpi[PointsFinishRatePct]) / 100)
+		formatString: 0%
+		displayFolder: Season
+		lineageTag: 7f90d083-7924-5395-804d-b21ba4fb43cb
+
+	measure 'Avg Quali Gap %' = AVERAGE(fact_team_kpi[AvgQualiGapPct]) / 100
+		formatString: 0.00%
+		displayFolder: Season
+		lineageTag: e8eac66f-2b1e-566a-ab90-cfba9de003bd
+
+	measure 'Avg Race Pace Gap %' = AVERAGE(fact_team_kpi[AvgRacePaceGapPct]) / 100
+		formatString: 0.00%
+		displayFolder: Season
+		lineageTag: 17a10969-c86f-57c8-94df-8b800a0b29fc
+
+	measure 'Race Pace Gap Last 5' = AVERAGE(fact_team_kpi[RacePaceGapLast5Pct]) / 100
+		formatString: 0.00%
+		displayFolder: Season
+		lineageTag: 7db527c5-e984-5a35-bc52-053701609a18
+
+	measure 'Development Trend (pts/race)' = IF(HASONEVALUE(dim_team[TeamKey]), AVERAGE(fact_team_kpi[DevelopmentTrend]))
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Season
+		lineageTag: b6b28095-6502-5d2a-97aa-d9405246c7d4
+
+	measure 'Gap To Car Ahead' = IF(HASONEVALUE(dim_team[TeamKey]), AVERAGE(fact_team_kpi[GapToAhead]))
+		formatString: 0
+		displayFolder: Season
+		lineageTag: 80955a8e-ab85-598b-9308-ce3adc07186d
+
+	measure 'Gap To Car Behind' = IF(HASONEVALUE(dim_team[TeamKey]), AVERAGE(fact_team_kpi[GapToBehind]))
+		formatString: 0
+		displayFolder: Season
+		lineageTag: 1c60da73-2bee-53bd-b8e1-6bfca5b090cd
+
+	measure 'Pit Lane Delta vs Field (s)' = IF(HASONEVALUE(dim_team[TeamKey]), AVERAGE(fact_team_kpi[PitLaneDeltaVsField]))
+		formatString: +0.00;-0.00;0.00
+		displayFolder: Season
+		lineageTag: 6a2114b2-0d89-5002-b36b-29139a345790
+
+	measure 'Positions Gained / Race' = AVERAGE(fact_team_kpi[PositionsGainedPerRace])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Season
+		lineageTag: b68e701f-d143-5403-ba0b-b0475794b3b8
+
+	measure 'Avg Grid' = AVERAGE(fact_team_kpi[AvgGrid])
+		formatString: 0.0
+		displayFolder: Season
+		lineageTag: 467f1279-885b-5a4b-bece-99ee402ee3c0
+
+	measure 'Avg Finish' = AVERAGE(fact_team_kpi[AvgFinish])
+		formatString: 0.0
+		displayFolder: Season
+		lineageTag: cc6b6153-0ba5-52c5-a580-d15d714eb39b
+
+	measure 'Race Points' = SUM(fact_team_race[WeekendPoints])
+		formatString: 0
+		displayFolder: Race
+		lineageTag: ff5585ec-46aa-5f57-a723-e9b0c8b84898
+
+	measure 'Cumulative Points' = MAX(fact_team_race[CumPoints])
+		formatString: 0
+		displayFolder: Race
+		lineageTag: 54a35d4e-f015-52dd-844e-d32d1662c1e9
+
+	measure 'Race Pace Gap %' = AVERAGE(fact_team_race[RacePaceGapPct]) / 100
+		formatString: 0.00%
+		displayFolder: Race
+		lineageTag: 21edd83e-af37-5829-8a81-a70b095dd9cb
+
+	measure 'Quali Gap %' = AVERAGE(fact_team_race[QualiGapPct]) / 100
+		formatString: 0.00%
+		displayFolder: Race
+		lineageTag: 4e07941f-950e-58b1-8858-b9cc0d2aa8e1
+
+	measure 'Best Finish' = MIN(fact_team_race[BestFinish])
+		formatString: 0
+		displayFolder: Race
+		lineageTag: 1602bf4e-de63-568c-96ba-040a976e9b7a
+
+	measure 'Top Speed (km/h)' = AVERAGE(fact_team_race[TopSpeed])
+		formatString: 0
+		displayFolder: Race
+		lineageTag: 979d2610-423a-53c1-85de-141568c61a02
+
+	measure 'Track Temp (C)' = CALCULATE(AVERAGE(fact_race_conditions[TrackTemp]), KEEPFILTERS(dim_race[Season] = 2026))
+		formatString: 0.0
+		displayFolder: Race
+		lineageTag: ca01123e-ae7e-5648-904d-8b4901d519b8
+
+	measure 'Driver Points' = SUM(fact_driver_race[WeekendPoints])
+		formatString: 0
+		displayFolder: Race
+		lineageTag: fb3fcfc2-4f8e-5047-8e38-3fb08e54098d
+
+	measure 'Driver Cumulative Points' = MAX(fact_driver_race[CumPoints])
+		formatString: 0
+		displayFolder: Race
+		lineageTag: 50b2d4b0-f495-5d98-9ddb-76b4d82f9c4c
+
+	measure 'Pit Lane Time (s)' = CALCULATE(MEDIAN(fact_pitstops[PitLaneTime]), KEEPFILTERS(dim_race[Season] = 2026))
+		formatString: 0.00
+		displayFolder: Race
+		lineageTag: 415a06da-5acb-54e7-bc71-133ae1dbdd59
+
+	measure 'Pit Stops' = CALCULATE(COUNTROWS(fact_pitstops), KEEPFILTERS(dim_race[Season] = 2026))
+		formatString: 0
+		displayFolder: Race
+		lineageTag: 441ba19d-0635-5d2f-be57-cc81270d8c79
+
+	measure 'Lap Time (s)' = CALCULATE(AVERAGE(fact_laps[LapTime]), KEEPFILTERS(dim_race[Season] = 2026))
+		formatString: 0.000
+		displayFolder: Race
+		lineageTag: b4cd59db-5523-531c-abf5-6681c3c05b33
+
+	measure 'Deg s/lap' = AVERAGE(fact_tyre_deg_season[DegPerLap])
+		formatString: 0.000
+		displayFolder: Tyres
+		lineageTag: b8d92fe3-6c13-5a6a-af03-39d514d595fe
+
+	measure 'Deg CI Low' = AVERAGE(fact_tyre_deg_season[CI_Low])
+		formatString: 0.000
+		displayFolder: Tyres
+		lineageTag: 9e2db9a2-9803-5a34-9dc5-1934959dc311
+
+	measure 'Deg CI High' = AVERAGE(fact_tyre_deg_season[CI_High])
+		formatString: 0.000
+		displayFolder: Tyres
+		lineageTag: d25d43bc-3712-5c36-8034-f7c4efd33fc7
+
+	measure 'Deg vs Field %' = AVERAGE(fact_tyre_deg_season[VsFieldPct]) / 100
+		formatString: +0%;-0%;0%
+		displayFolder: Tyres
+		lineageTag: 8e47c671-c907-5cc4-9234-ac98523119a5
+
+	measure 'Field Deg s/lap' = CALCULATE(MEDIAN(fact_tyre_deg_season[DegPerLap]), REMOVEFILTERS(dim_team))
+		formatString: 0.000
+		displayFolder: Tyres
+		lineageTag: 451525a5-4b44-5da3-a255-75111ced123b
+
+	measure 'Deg R2 (median)' = MEDIAN(fact_tyre_deg_season[MedianR2])
+		formatString: 0.00
+		displayFolder: Tyres
+		lineageTag: 5d76714b-0c01-5f47-8363-3179ffc3088b
+
+	measure 'All-time Wins' = SUM(fact_team_season[Wins])
+		formatString: #,0
+		displayFolder: History
+		lineageTag: 552a149a-051a-5524-9cd6-4f892d0ded2b
+
+	measure 'All-time Podiums' = SUM(fact_team_season[Podiums])
+		formatString: #,0
+		displayFolder: History
+		lineageTag: af8b720a-9b3a-55d1-8602-793938f261df
+
+	measure 'All-time Poles' = SUM(fact_team_season[Poles])
+		formatString: #,0
+		displayFolder: History
+		lineageTag: 46a42346-6e92-562f-9565-3c9d77ac9578
+
+	measure 'All-time Points' = SUM(fact_team_season[Points])
+		formatString: #,0
+		displayFolder: History
+		lineageTag: 897a56a9-697a-509c-a5db-7b3843de2d65
+
+	measure 'Race Entries' = SUM(fact_team_season[Races])
+		formatString: #,0
+		displayFolder: History
+		lineageTag: b8e6efc6-bb6d-578d-b5d9-33a638868862
+
+	measure 'Constructors Titles' = SUM(fact_team_season[ConstructorsTitle])
+		formatString: 0
+		displayFolder: History
+		lineageTag: 40299bc9-caf0-533c-abce-eaa3bb1b325f
+
+	measure 'Drivers Titles' = SUM(fact_team_season[DriversTitle])
+		formatString: 0
+		displayFolder: History
+		lineageTag: bb8b872b-1051-53df-a2b0-5355ecf3e311
+
+	measure Seasons = DISTINCTCOUNT(fact_team_season[Season])
+		formatString: 0
+		displayFolder: History
+		lineageTag: e9bd54c6-495f-51f3-9ace-f46e6d39f0ae
+
+	measure 'Win Rate' = DIVIDE([All-time Wins], [Race Entries])
+		formatString: 0.0%
+		displayFolder: History
+		lineageTag: b0a13b92-b57a-50c3-9a5e-48608207aa3b
+
+	measure 'Best Championship' = VAR b = MIN(fact_team_season[ChampionshipPos]) RETURN IF(ISBLANK(b), "-", "P" & b)
+		displayFolder: History
+		lineageTag: b1025f93-7688-5b21-8b22-ce1f06a5e829
+
+	measure 'Championship Pos (season)' = MIN(fact_team_season[ChampionshipPos])
+		formatString: 0
+		displayFolder: History
+		lineageTag: b5cf738b-caf8-5218-8278-58dbba6d1599
+
+	measure 'DNF Rate (history)' = DIVIDE(SUM(fact_team_season[DNFs]), SUM(fact_team_season[Starts]))
+		formatString: 0%
+		displayFolder: History
+		lineageTag: 3b047de4-e90f-5ed4-9917-06f7dab23eab
+
+	measure 'Circuit Wins' = SUM(fact_team_circuit[Wins])
+		formatString: 0
+		displayFolder: History
+		lineageTag: 323bd854-1c6f-5446-bcd2-3cf7829b5541
+
+	measure 'Circuit Podiums' = SUM(fact_team_circuit[Podiums])
+		formatString: 0
+		displayFolder: History
+		lineageTag: 9ae26d38-2346-5674-aa97-0d9aa64eae40
+
+	measure 'Circuit Avg Finish (2014+)' = AVERAGE(fact_team_circuit[ModernAvgFinish])
+		formatString: 0.0
+		displayFolder: History
+		lineageTag: 72ffb106-a226-5098-a582-42f7bcd6d2b6
+
+	measure 'Temp Sensitivity (%/10C)' = AVERAGE(fact_team_conditions[TempSensitivityPctPer10C]) / 100
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: Conditions
+		lineageTag: bb53222d-a1ea-5e26-8a7e-32919929411c
+
+	measure 'Wet Delta %' = AVERAGE(fact_team_conditions[WetDeltaPct]) / 100
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: Conditions
+		lineageTag: ee3b9d67-0677-58b8-b244-f1f0912a9066
+
+	measure 'Condition Profile' = IF(HASONEVALUE(dim_team[TeamKey]), SELECTEDVALUE(fact_team_conditions[ConditionProfile]), "Select a team")
+		displayFolder: Conditions
+		lineageTag: 4d607d39-4c3e-5b0a-9e44-6de5616bce23
+
+	measure 'Cluster Pace Delta %' = AVERAGE(fact_team_cluster_affinity[DeltaVsTeamAvg]) / 100
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: Conditions
+		lineageTag: 0bd4fd8a-9128-59f2-8e70-8a32b832bc8e
+
+	measure 'Conversion Probability' = SUM(fact_grid_conversion[Probability])
+		formatString: 0%
+		displayFolder: Mining
+		lineageTag: 19c5e28e-586d-5f8f-b6b3-97c5919c6a24
+
+	measure Circuits = DISTINCTCOUNT(fact_circuit_profile[CircuitId])
+		formatString: 0
+		displayFolder: Mining
+		lineageTag: ae8100cb-498b-5395-9577-1748f809fb83
+
+	measure 'Exp Air Temp (C)' = AVERAGE(fact_upcoming_conditions[AirTempExp])
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: 9d1d6de0-68f1-589d-be8c-f094341eae56
+
+	measure 'Exp Track Temp (C)' = AVERAGE(fact_upcoming_conditions[TrackTempExp])
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: 8d0fd18a-889a-5d7e-be2e-0fc4b404c18d
+
+	measure 'Rain Probability' = AVERAGE(fact_upcoming_conditions[RainProb])
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 5c5486b3-48d3-5024-82cd-6d1417e96d7f
+
+	measure 'Safety Car Probability' = AVERAGE(fact_upcoming_conditions[SCProb])
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 13740a1f-eb0e-51fa-848d-95738a82d78f
+
+	measure 'Pit Loss (s)' = AVERAGE(fact_upcoming_conditions[PitLoss])
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: dc92dde2-d6cd-50cc-93f7-697fe862757a
+
+	measure 'Race Laps' = MAX(fact_upcoming_conditions[Laps])
+		formatString: 0
+		displayFolder: Next race
+		lineageTag: c680d052-5dcc-5215-a326-af7c169c4f7d
+
+	measure 'Grid-Finish Correlation' = AVERAGE(fact_upcoming_conditions[GridFinishRho])
+		formatString: 0.00
+		displayFolder: Next race
+		lineageTag: 26d4a8f3-434e-521a-972f-1ff8604d2627
+
+	measure 'Exp Points' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), SUM(fact_team_outlook[ExpPoints]), CALCULATE(SUM(fact_team_outlook[ExpPoints]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: 8b942dd5-0cb3-5f7d-be75-7ea091354a31
+
+	measure 'P10 Points' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), SUM(fact_team_outlook[P10Points]), CALCULATE(SUM(fact_team_outlook[P10Points]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0
+		displayFolder: Next race
+		lineageTag: 838c089c-2e29-5ab3-ad77-cb1c8a6ee934
+
+	measure 'P90 Points' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), SUM(fact_team_outlook[P90Points]), CALCULATE(SUM(fact_team_outlook[P90Points]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0
+		displayFolder: Next race
+		lineageTag: 0cb6abf7-63ac-5b7a-9440-e2206ec481d1
+
+	measure 'Win Probability' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_team_outlook[WinProb]), CALCULATE(AVERAGE(fact_team_outlook[WinProb]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 17251b84-9beb-5fc5-bb2e-28c630cb3264
+
+	measure 'Podium Probability' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_team_outlook[PodiumProb]), CALCULATE(AVERAGE(fact_team_outlook[PodiumProb]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 6f525d74-d677-58f1-a377-702506ac10f3
+
+	measure 'Points Probability' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_team_outlook[PointsProb]), CALCULATE(AVERAGE(fact_team_outlook[PointsProb]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: fa59e4fc-bfb5-50d2-a923-4d7cb8f31c6a
+
+	measure 'Double Points Probability' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_team_outlook[DoublePointsProb]), CALCULATE(AVERAGE(fact_team_outlook[DoublePointsProb]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 87d86931-df52-563f-abd4-26ca7de79da4
+
+	measure 'Exp Best Finish' = IF(HASONEVALUE(dim_team[TeamKey]) || ISINSCOPE(dim_team[TeamName]), IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_team_outlook[ExpBestFinish]), CALCULATE(AVERAGE(fact_team_outlook[ExpBestFinish]), dim_scenario[Scenario] = "Expected conditions")))
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: 8ecf74b9-d3ac-5f83-829f-ea03c5bac57d
+
+	measure 'Driver Exp Points' = IF(HASONEVALUE(dim_scenario[Scenario]), SUM(fact_driver_outlook[ExpPoints]), CALCULATE(SUM(fact_driver_outlook[ExpPoints]), dim_scenario[Scenario] = "Expected conditions"))
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: 5c5190a3-f332-5e36-b7ad-a96044a17aac
+
+	measure 'Driver Win Prob' = IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_driver_outlook[WinProb]), CALCULATE(AVERAGE(fact_driver_outlook[WinProb]), dim_scenario[Scenario] = "Expected conditions"))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 60278575-48c5-5b06-8e45-9f6f65c3424d
+
+	measure 'Driver Podium Prob' = IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_driver_outlook[PodiumProb]), CALCULATE(AVERAGE(fact_driver_outlook[PodiumProb]), dim_scenario[Scenario] = "Expected conditions"))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 6c98a25e-fba5-546a-ba0f-22f234c514ba
+
+	measure 'Driver Top10 Prob' = IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_driver_outlook[Top10Prob]), CALCULATE(AVERAGE(fact_driver_outlook[Top10Prob]), dim_scenario[Scenario] = "Expected conditions"))
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 312ca5b6-1546-580c-97a2-196161c97abc
+
+	measure 'Driver Exp Grid' = IF(HASONEVALUE(dim_scenario[Scenario]), AVERAGE(fact_driver_outlook[ExpGrid]), CALCULATE(AVERAGE(fact_driver_outlook[ExpGrid]), dim_scenario[Scenario] = "Expected conditions"))
+		formatString: 0.0
+		displayFolder: Next race
+		lineageTag: ef64e2f0-c42e-5df1-9148-fd16a28b70a9
+
+	measure 'Strategy Mean Delta (s)' = AVERAGE(fact_strategy[MeanDelta])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Strategy
+		lineageTag: 1ad52227-98b8-56ef-a59b-e3ff1360a5f8
+
+	measure 'Strategy P90 Delta (s)' = AVERAGE(fact_strategy[P90Delta])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Strategy
+		lineageTag: 34dd4d64-2c9d-5b05-b157-9f2500355869
+
+	measure 'Strategy P10 Delta (s)' = AVERAGE(fact_strategy[P10Delta])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Strategy
+		lineageTag: 7ac39a83-1748-52f2-8b4d-ed09aba20785
+
+	measure 'Undercut Probability' = AVERAGE(fact_undercut[UndercutProb])
+		formatString: 0%
+		displayFolder: Strategy
+		lineageTag: a8b8ef10-e707-5255-8403-2e36c5f5600f
+
+	measure 'Best Strategy (avg)' = MAXX(TOPN(1, fact_strategy, fact_strategy[MeanDelta], ASC), fact_strategy[Strategy])
+		displayFolder: Strategy
+		lineageTag: 8daed9c5-d5b8-50b3-ba2b-f70542e88429
+
+	measure 'Best Strategy (worst case)' = MAXX(TOPN(1, fact_strategy, fact_strategy[P90Delta], ASC), fact_strategy[Strategy])
+		displayFolder: Strategy
+		lineageTag: 564cfa54-f1fd-52ac-8a7f-cb842444d3b5
+
+	measure 'Title Odds' = SUM(fact_championship_odds[Probability])
+		formatString: 0%
+		displayFolder: Championship
+		lineageTag: 01c7e963-6ca4-5473-a17f-03ba1b9a37cb
+
+	measure 'Hold Position Probability' = IF(HASONEVALUE(dim_team[TeamKey]), CALCULATE(SUM(fact_championship_odds[Probability]), FILTER(fact_championship_odds, fact_championship_odds[FinalPosition] = fact_championship_odds[CurrentPosition])))
+		formatString: 0%
+		displayFolder: Championship
+		lineageTag: 56eac0e9-7fa8-5319-a1d3-c9871575f3cb
+
+	measure 'Standing Points' = SUM(fact_championship[Points])
+		formatString: 0
+		displayFolder: Championship
+		lineageTag: 6065cb93-62ce-5119-b315-ab7bf7ab0dda
+
+	measure 'Gap To Leader' = SUM(fact_championship[GapToLeader])
+		formatString: 0
+		displayFolder: Championship
+		lineageTag: c83563d2-ddc4-5659-baaa-aba622c2ad6d
+
+	measure 'Driver Metric' = VAR m = SELECTEDVALUE(dim_metric[Metric], "Wins") VAR v = SWITCH(m, "Races", SUM(fact_driver_career[Races]), "Pole positions", SUM(fact_driver_career[Poles]), "Podiums", SUM(fact_driver_career[Podiums]), SUM(fact_driver_career[Wins])) RETURN IF(v = 0, BLANK(), v)
+		formatString: #,0
+		displayFolder: Drivers
+		lineageTag: 5a971bd3-5567-51f5-81f0-c0c27ebd011e
+
+	measure 'Metric Share' = DIVIDE([Driver Metric], CALCULATE([Driver Metric], REMOVEFILTERS(fact_driver_career)))
+		formatString: 0.00%
+		displayFolder: Drivers
+		lineageTag: 90811a90-821c-5aac-bb53-de5bc8284dbf
+
+	measure 'Metric Total' = CALCULATE([Driver Metric], REMOVEFILTERS(fact_driver_career))
+		formatString: #,0
+		displayFolder: Drivers
+		lineageTag: 0735c3bb-c914-5b57-aab5-8b4a1246ab58
+
+	measure 'Number Of Drivers' = DISTINCTCOUNT(fact_driver_career[DriverId])
+		formatString: #,0
+		displayFolder: Drivers
+		lineageTag: 9a2a1458-8f45-5bc4-9d38-ed10a06459b4
+
+	measure 'Active Drivers' = SUM(fact_driver_career[Active])
+		formatString: 0
+		displayFolder: Drivers
+		lineageTag: a8b034e1-c632-5594-bdf9-1ff0c907f39e
+
+	measure 'DNF Count' = SUM(fact_dnf_reasons[Count])
+		formatString: #,0
+		displayFolder: Drivers
+		lineageTag: 36d18c5b-8cc0-5a5e-992b-882d1d7ce461
+
+	measure 'Gauge Max 1' = 1
+		formatString: 0%
+		displayFolder: Next race
+		lineageTag: 23089af0-7ee2-5748-be19-9fdaba48d8bb
+
+	measure 'Gauge Max 60' = 60
+		formatString: 0
+		displayFolder: Next race
+		lineageTag: 428a13f5-56ce-55b4-bc09-fbe50e0e7670
+
+	measure 'A Career' = IF(HASONEVALUE(dim_driver_a[DriverId_A]), SELECTEDVALUE(dim_driver_a[Career_A]), "Pick a driver")
+		displayFolder: Head to head
+		lineageTag: db2add66-28b5-540b-9105-a8a950d627e6
+
+	measure 'A Races' = IF(HASONEVALUE(dim_driver_a[DriverId_A]), CALCULATE(SUM(fact_driver_career[Races]), TREATAS(VALUES(dim_driver_a[DriverId_A]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: 8297ef1e-ac3e-53cd-93eb-ef0e618a23d9
+
+	measure 'A Wins' = IF(HASONEVALUE(dim_driver_a[DriverId_A]), CALCULATE(SUM(fact_driver_career[Wins]), TREATAS(VALUES(dim_driver_a[DriverId_A]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: af0ec2cb-296f-50a4-af19-f45dcf6a7e22
+
+	measure 'A Poles' = IF(HASONEVALUE(dim_driver_a[DriverId_A]), CALCULATE(SUM(fact_driver_career[Poles]), TREATAS(VALUES(dim_driver_a[DriverId_A]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: db4996cb-9222-5c87-9c09-eb5c66c68e94
+
+	measure 'A Podiums' = IF(HASONEVALUE(dim_driver_a[DriverId_A]), CALCULATE(SUM(fact_driver_career[Podiums]), TREATAS(VALUES(dim_driver_a[DriverId_A]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: dc2de2f3-e3a4-52ac-bd3a-5e3d2f4bfb75
+
+	measure 'A Titles' = IF(HASONEVALUE(dim_driver_a[DriverId_A]), CALCULATE(SUM(fact_driver_career[Titles]), TREATAS(VALUES(dim_driver_a[DriverId_A]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: f5ab98f9-6976-53ca-a8fb-f2deeb42251f
+
+	measure 'B Career' = IF(HASONEVALUE(dim_driver_b[DriverId_B]), SELECTEDVALUE(dim_driver_b[Career_B]), "Pick a driver")
+		displayFolder: Head to head
+		lineageTag: 9529d440-28dc-5f72-a012-c8bec32bfc1f
+
+	measure 'B Races' = IF(HASONEVALUE(dim_driver_b[DriverId_B]), CALCULATE(SUM(fact_driver_career[Races]), TREATAS(VALUES(dim_driver_b[DriverId_B]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: e4428e8f-bad8-5c6e-bf90-8c2b37a535ef
+
+	measure 'B Wins' = IF(HASONEVALUE(dim_driver_b[DriverId_B]), CALCULATE(SUM(fact_driver_career[Wins]), TREATAS(VALUES(dim_driver_b[DriverId_B]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: 8e1b9457-4ca8-5d92-9925-c71fdaee9297
+
+	measure 'B Poles' = IF(HASONEVALUE(dim_driver_b[DriverId_B]), CALCULATE(SUM(fact_driver_career[Poles]), TREATAS(VALUES(dim_driver_b[DriverId_B]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: ece19a5d-1504-5e13-ad6f-2f08621d6b1a
+
+	measure 'B Podiums' = IF(HASONEVALUE(dim_driver_b[DriverId_B]), CALCULATE(SUM(fact_driver_career[Podiums]), TREATAS(VALUES(dim_driver_b[DriverId_B]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: 66fc3cfe-a67a-5a5c-ab3f-42f76518cf82
+
+	measure 'B Titles' = IF(HASONEVALUE(dim_driver_b[DriverId_B]), CALCULATE(SUM(fact_driver_career[Titles]), TREATAS(VALUES(dim_driver_b[DriverId_B]), fact_driver_career[DriverId])))
+		formatString: 0
+		displayFolder: Head to head
+		lineageTag: 87c8f250-7d87-5d59-8047-ab60cbc32128
+
+	measure 'Corner Time Loss (s)' = SUM(fact_corner_loss[TimeLoss])
+		formatString: +0.000;-0.000;0.000
+		displayFolder: Circuit
+		lineageTag: 01889c19-4b6d-5f0e-9efa-b70ab6c6bbe0
+
+	measure 'Lap Gap To Fastest (s)' = IF(HASONEVALUE(dim_team[TeamKey]), MAX(fact_corner_loss[OfficialGap]))
+		formatString: +0.000;-0.000;0.000
+		displayFolder: Circuit
+		lineageTag: a114f397-5536-5de2-ab35-8c6c665a0644
+
+	measure 'Worst Corner' = IF(HASONEVALUE(dim_team[TeamKey]), MAXX(TOPN(1, fact_corner_loss, fact_corner_loss[TimeLoss], DESC), fact_corner_loss[Corner]), "-")
+		displayFolder: Circuit
+		lineageTag: e24b4492-7111-5d4e-a0c8-4e5319135505
+
+	measure 'Worst Corner Loss (s)' = IF(HASONEVALUE(dim_team[TeamKey]), MAX(fact_corner_loss[TimeLoss]))
+		formatString: 0.000
+		displayFolder: Circuit
+		lineageTag: b6772ca6-8cbb-5de5-b329-4507d2c359a1
+
+	measure 'Reference Team' = MAX(fact_corner_loss[Reference])
+		displayFolder: Circuit
+		lineageTag: 2e48c8db-4250-53e3-ac2e-cfb64d86c35a
+
+	measure 'Trace Speed (km/h)' = AVERAGE(fact_speed_trace[Speed])
+		formatString: 0
+		displayFolder: Circuit
+		lineageTag: 793effeb-8f42-53cd-bb8c-f6826ef01e9c
+
+	measure 'Circuit TopSpeed' = AVERAGE(fact_circuit_profile[TopSpeed])
+		formatString: 0
+		displayFolder: Mining
+		lineageTag: 0bbef8bb-fe9b-54ec-8fb4-f42fd22ad194
+
+	measure 'Circuit Overtaking' = AVERAGE(fact_circuit_profile[PosChangesPerLap])
+		formatString: 0.000
+		displayFolder: Mining
+		lineageTag: 51d4c4d1-f6ce-55f0-83ca-fd175ec7a63e
+
+	column Dummy
+		dataType: string
+		isHidden
+		lineageTag: fa23d050-cf39-5516-a9db-5bab4224bba6
+		summarizeBy: none
+		sourceColumn: Dummy
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Dummy = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

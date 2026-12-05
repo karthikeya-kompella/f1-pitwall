@@ -1,0 +1,50 @@
+table fact_championship_odds
+	lineageTag: a9a261f8-560a-5d13-ac36-7739e2bc6196
+
+	column TeamKey
+		dataType: string
+		lineageTag: dadc982e-2550-5cea-bfb8-a9c9910c3ce6
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column FinalPosition
+		dataType: int64
+		formatString: 0
+		lineageTag: bb2ac191-2f6c-5092-9bab-929a5bd650cc
+		summarizeBy: none
+		sourceColumn: FinalPosition
+
+		annotation SummarizationSetBy = User
+
+	column Probability
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cbaa8b5d-5795-594e-9a37-8e46ce25e173
+		summarizeBy: none
+		sourceColumn: Probability
+
+		annotation SummarizationSetBy = User
+
+	column CurrentPosition
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a26ae254-6141-5855-8da0-939ed1d8aa10
+		summarizeBy: none
+		sourceColumn: CurrentPosition
+
+		annotation SummarizationSetBy = User
+
+	partition fact_championship_odds = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_championship_odds.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"FinalPosition", Int64.Type}, {"Probability", type number}, {"CurrentPosition", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

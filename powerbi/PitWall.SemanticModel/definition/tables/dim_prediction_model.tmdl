@@ -1,0 +1,175 @@
+table dim_prediction_model
+	lineageTag: a6247744-e01f-5efc-abf4-5839438bac33
+
+	column Split
+		dataType: string
+		lineageTag: eb3efc86-1514-5284-96f7-2fa02ea78748
+		summarizeBy: none
+		sourceColumn: Split
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 74fdcfb3-3052-5cc5-b36b-3bc5d5668191
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column WinnerHitRate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 96cb105c-af0c-578f-be4e-563c407231ee
+		summarizeBy: none
+		sourceColumn: WinnerHitRate
+
+		annotation SummarizationSetBy = User
+
+	column PoleWinRate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ee5bc11e-eb9e-5f82-bbac-3466fa7b87a2
+		summarizeBy: none
+		sourceColumn: PoleWinRate
+
+		annotation SummarizationSetBy = User
+
+	column AvgPodiumHits
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 793126a6-7dc0-55e0-a239-00394615fe4b
+		summarizeBy: none
+		sourceColumn: AvgPodiumHits
+
+		annotation SummarizationSetBy = User
+
+	column AvgActualWinnerProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ddf07f88-c1ff-5b94-8d77-2430a6ee2fad
+		summarizeBy: none
+		sourceColumn: AvgActualWinnerProb
+
+		annotation SummarizationSetBy = User
+
+	column WinLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 66ef7ecd-033d-5245-a03c-a00cc6b2d093
+		summarizeBy: none
+		sourceColumn: WinLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column BaselineWinLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3cf78e19-2027-578d-b3d2-6a1b5f887458
+		summarizeBy: none
+		sourceColumn: BaselineWinLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column PodiumLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c283d150-a9d9-579c-babb-469c966f503b
+		summarizeBy: none
+		sourceColumn: PodiumLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column BaselinePodiumLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8598c54f-73f0-5c2d-8210-c72adff7f4bb
+		summarizeBy: none
+		sourceColumn: BaselinePodiumLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column PodiumBrier
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9d1a759e-81c4-5b20-b95e-001849c0388c
+		summarizeBy: none
+		sourceColumn: PodiumBrier
+
+		annotation SummarizationSetBy = User
+
+	column BaselinePodiumBrier
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 20d431c7-526a-5a77-bf3e-5a62f6dabc65
+		summarizeBy: none
+		sourceColumn: BaselinePodiumBrier
+
+		annotation SummarizationSetBy = User
+
+	column Spearman
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5a260ab4-0498-5003-a027-a71a74e27ba6
+		summarizeBy: none
+		sourceColumn: Spearman
+
+		annotation SummarizationSetBy = User
+
+	column beta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2e29fbad-4fe2-5498-b6e0-7a07af7dbe3e
+		summarizeBy: none
+		sourceColumn: beta
+
+		annotation SummarizationSetBy = User
+
+	column sigma
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a6a010cf-795b-5254-b872-570750d5ca14
+		summarizeBy: none
+		sourceColumn: sigma
+
+		annotation SummarizationSetBy = User
+
+	column traffic
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ffea56d8-993a-562f-9f6e-8cd5bcde566b
+		summarizeBy: none
+		sourceColumn: traffic
+
+		annotation SummarizationSetBy = User
+
+	column w
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0bbaaf83-ad43-585d-b58d-f9293611816b
+		summarizeBy: none
+		sourceColumn: w
+
+		annotation SummarizationSetBy = User
+
+	column ScoredRounds
+		dataType: string
+		lineageTag: c13ab86c-41c3-595f-8afb-88551e122657
+		summarizeBy: none
+		sourceColumn: ScoredRounds
+
+		annotation SummarizationSetBy = User
+
+	partition dim_prediction_model = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_prediction_model.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Split", type text}, {"Races", Int64.Type}, {"WinnerHitRate", type number}, {"PoleWinRate", type number}, {"AvgPodiumHits", type number}, {"AvgActualWinnerProb", type number}, {"WinLogLoss", type number}, {"BaselineWinLogLoss", type number}, {"PodiumLogLoss", type number}, {"BaselinePodiumLogLoss", type number}, {"PodiumBrier", type number}, {"BaselinePodiumBrier", type number}, {"Spearman", type number}, {"beta", type number}, {"sigma", type number}, {"traffic", type number}, {"w", type number}, {"ScoredRounds", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

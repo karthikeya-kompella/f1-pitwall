@@ -1,0 +1,64 @@
+table fact_team_brief
+	lineageTag: 693ca70d-918c-5a1d-b4a0-705fcece32e4
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 2bba5967-fb04-52bd-bbea-302643d2fb81
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 9f7432fe-97f7-5900-83a2-0c2f87d8c80c
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Brief
+		dataType: string
+		lineageTag: 8e239d68-8d12-5286-a482-f75ff7f1eb0d
+		summarizeBy: none
+		sourceColumn: Brief
+
+		annotation SummarizationSetBy = User
+
+	column Headline
+		dataType: string
+		lineageTag: 3313f6a9-f49f-5387-adf4-c4409ed04208
+		summarizeBy: none
+		sourceColumn: Headline
+
+		annotation SummarizationSetBy = User
+
+	column StrategyCall
+		dataType: string
+		lineageTag: 00ed6f8c-ffd3-5a21-9806-0e57400a8362
+		summarizeBy: none
+		sourceColumn: StrategyCall
+
+		annotation SummarizationSetBy = User
+
+	column KeyLever
+		dataType: string
+		lineageTag: 28761ec5-e58d-5235-832e-46c91f50517d
+		summarizeBy: none
+		sourceColumn: KeyLever
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_brief = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_brief.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"TeamKey", type text}, {"Brief", type text}, {"Headline", type text}, {"StrategyCall", type text}, {"KeyLever", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

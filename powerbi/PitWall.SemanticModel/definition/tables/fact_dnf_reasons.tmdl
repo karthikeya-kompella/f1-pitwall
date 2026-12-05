@@ -1,0 +1,40 @@
+table fact_dnf_reasons
+	lineageTag: eb4b0221-ec88-59c1-a3d8-325c0db632a1
+
+	column TeamKey
+		dataType: string
+		lineageTag: de06d539-347c-513a-842d-57f2848b7b72
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Reason
+		dataType: string
+		lineageTag: 7ff82986-9b05-5883-b19b-d114a00e70d6
+		summarizeBy: none
+		sourceColumn: Reason
+
+		annotation SummarizationSetBy = User
+
+	column Count
+		dataType: int64
+		formatString: 0
+		lineageTag: 772d5cd7-3453-561f-84c6-84d098aa35df
+		summarizeBy: none
+		sourceColumn: Count
+
+		annotation SummarizationSetBy = User
+
+	partition fact_dnf_reasons = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_dnf_reasons.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"Reason", type text}, {"Count", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

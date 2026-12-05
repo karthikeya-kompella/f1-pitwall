@@ -1,0 +1,103 @@
+table fact_tyre_deg_race
+	lineageTag: a9290c6b-5416-53ca-8ce9-15980b65323c
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 819ae630-c8f2-5134-856f-84535bee50c8
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 00e59641-8cdd-54a9-bd2c-53c2ac7ad8c9
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Compound
+		dataType: string
+		lineageTag: dcd94366-acf7-5d8a-9ef8-b40f14080665
+		summarizeBy: none
+		sourceColumn: Compound
+
+		annotation SummarizationSetBy = User
+
+	column DegPerLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a33c946c-e21b-51d9-b797-1f8ba15f2510
+		summarizeBy: none
+		sourceColumn: DegPerLap
+
+		annotation SummarizationSetBy = User
+
+	column SE
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dca913e9-53b8-5320-827b-7a4f135486bd
+		summarizeBy: none
+		sourceColumn: SE
+
+		annotation SummarizationSetBy = User
+
+	column CI_Low
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2de0aa2c-7958-5837-b74f-56267377be05
+		summarizeBy: none
+		sourceColumn: CI_Low
+
+		annotation SummarizationSetBy = User
+
+	column CI_High
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 65880f28-1d6b-5037-9740-66057e4c576a
+		summarizeBy: none
+		sourceColumn: CI_High
+
+		annotation SummarizationSetBy = User
+
+	column R2
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c0e8e308-e7ac-5318-955d-28e38e837d06
+		summarizeBy: none
+		sourceColumn: R2
+
+		annotation SummarizationSetBy = User
+
+	column Laps
+		dataType: int64
+		formatString: 0
+		lineageTag: 83046766-49c6-589f-8821-8691318f9709
+		summarizeBy: none
+		sourceColumn: Laps
+
+		annotation SummarizationSetBy = User
+
+	column Stints
+		dataType: int64
+		formatString: 0
+		lineageTag: bd01139b-2854-544a-8f4b-47182927b424
+		summarizeBy: none
+		sourceColumn: Stints
+
+		annotation SummarizationSetBy = User
+
+	partition fact_tyre_deg_race = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_tyre_deg_race.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"TeamKey", type text}, {"Compound", type text}, {"DegPerLap", type number}, {"SE", type number}, {"CI_Low", type number}, {"CI_High", type number}, {"R2", type number}, {"Laps", Int64.Type}, {"Stints", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

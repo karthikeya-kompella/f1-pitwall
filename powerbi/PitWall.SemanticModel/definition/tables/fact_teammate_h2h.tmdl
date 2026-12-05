@@ -1,0 +1,102 @@
+table fact_teammate_h2h
+	lineageTag: 0a14f586-130b-59bf-9066-c54f8efdfb14
+
+	column TeamKey
+		dataType: string
+		lineageTag: 7b1763ad-d19e-5e8d-910e-1f4161868bc8
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column DriverA
+		dataType: string
+		lineageTag: b0922c61-4139-517f-9f9d-370984cc2abe
+		summarizeBy: none
+		sourceColumn: DriverA
+
+		annotation SummarizationSetBy = User
+
+	column DriverB
+		dataType: string
+		lineageTag: ac78e184-624c-5029-a7d9-a26c103977d1
+		summarizeBy: none
+		sourceColumn: DriverB
+
+		annotation SummarizationSetBy = User
+
+	column RaceA
+		dataType: int64
+		formatString: 0
+		lineageTag: 933769d1-49d5-5ce2-beda-7a413c88e6da
+		summarizeBy: none
+		sourceColumn: RaceA
+
+		annotation SummarizationSetBy = User
+
+	column RaceB
+		dataType: int64
+		formatString: 0
+		lineageTag: 1182a78d-ca3e-5ecd-9027-41ff6ff0f6e0
+		summarizeBy: none
+		sourceColumn: RaceB
+
+		annotation SummarizationSetBy = User
+
+	column QualiA
+		dataType: int64
+		formatString: 0
+		lineageTag: 001b1b66-130a-5ce2-99a1-934e13ecea91
+		summarizeBy: none
+		sourceColumn: QualiA
+
+		annotation SummarizationSetBy = User
+
+	column QualiB
+		dataType: int64
+		formatString: 0
+		lineageTag: 89c6c1de-f2d2-5468-a3c8-b301003b03cb
+		summarizeBy: none
+		sourceColumn: QualiB
+
+		annotation SummarizationSetBy = User
+
+	column PointsA
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 28c45450-ceb5-5fd6-8269-362992c3f114
+		summarizeBy: none
+		sourceColumn: PointsA
+
+		annotation SummarizationSetBy = User
+
+	column PointsB
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a66d0f5b-3ff2-585e-a8d7-ab2d9ccbb9c3
+		summarizeBy: none
+		sourceColumn: PointsB
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 99273028-15bc-5c96-be10-ac005c25ba43
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	partition fact_teammate_h2h = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_teammate_h2h.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"DriverA", type text}, {"DriverB", type text}, {"RaceA", Int64.Type}, {"RaceB", Int64.Type}, {"QualiA", Int64.Type}, {"QualiB", Int64.Type}, {"PointsA", type number}, {"PointsB", type number}, {"Races", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

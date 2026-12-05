@@ -1,0 +1,100 @@
+table fact_corner_loss
+	lineageTag: 725abc8d-dc7d-58ef-b12e-25df0f467f46
+
+	column Team
+		dataType: string
+		lineageTag: 553c38bd-42c4-5e8c-88b7-3a6c0af5ac87
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = User
+
+	column Driver
+		dataType: string
+		lineageTag: d8bdfcb8-99c9-5ac0-9c9b-6822d8453360
+		summarizeBy: none
+		sourceColumn: Driver
+
+		annotation SummarizationSetBy = User
+
+	column Corner
+		dataType: string
+		lineageTag: 2e29f370-5f34-5337-bac8-e116526df796
+		summarizeBy: none
+		sourceColumn: Corner
+
+		annotation SummarizationSetBy = User
+
+	column CornerOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: fe993c43-6f9b-5b56-9802-8c85227bdab3
+		summarizeBy: none
+		sourceColumn: CornerOrder
+
+		annotation SummarizationSetBy = User
+
+	column ZoneStart
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2da4d80f-1f6f-545e-abda-3d86ba8c7a7f
+		summarizeBy: none
+		sourceColumn: ZoneStart
+
+		annotation SummarizationSetBy = User
+
+	column ZoneEnd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d3746da5-ae3c-52cb-89c7-943ad3c9c625
+		summarizeBy: none
+		sourceColumn: ZoneEnd
+
+		annotation SummarizationSetBy = User
+
+	column TimeLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 64099620-2881-5103-89cc-0b54f50c3f53
+		summarizeBy: none
+		sourceColumn: TimeLoss
+
+		annotation SummarizationSetBy = User
+
+	column Reference
+		dataType: string
+		lineageTag: 1cb2fff0-2b18-59df-8802-4c21ff07f5ec
+		summarizeBy: none
+		sourceColumn: Reference
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: b4193d15-de4e-5ac6-87bd-a0814a223433
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column OfficialGap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8ce03e03-cf6d-527d-9d03-4dbe076a7554
+		summarizeBy: none
+		sourceColumn: OfficialGap
+
+		annotation SummarizationSetBy = User
+
+	partition fact_corner_loss = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_corner_loss.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Team", type text}, {"Driver", type text}, {"Corner", type text}, {"CornerOrder", Int64.Type}, {"ZoneStart", type number}, {"ZoneEnd", type number}, {"TimeLoss", type number}, {"Reference", type text}, {"TeamKey", type text}, {"OfficialGap", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

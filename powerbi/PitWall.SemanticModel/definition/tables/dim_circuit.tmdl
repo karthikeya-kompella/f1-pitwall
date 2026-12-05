@@ -1,0 +1,73 @@
+table dim_circuit
+	lineageTag: 32cece9f-9e7b-5873-a41f-3c0fe91302b1
+
+	column CircuitId
+		dataType: string
+		lineageTag: c1ec99fc-807a-5b7f-8b55-5cdee2201552
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column CircuitName
+		dataType: string
+		lineageTag: f7654216-72fa-5652-a5d2-2fde9fbdf907
+		summarizeBy: none
+		sourceColumn: CircuitName
+
+		annotation SummarizationSetBy = User
+
+	column Locality
+		dataType: string
+		lineageTag: 12e05dc4-6521-5585-97ed-0af0374193cd
+		summarizeBy: none
+		sourceColumn: Locality
+
+		annotation SummarizationSetBy = User
+
+	column Country
+		dataType: string
+		lineageTag: 836f46a6-8e54-5732-843f-09b439a21d57
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = User
+
+	column Lat
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d18f91b9-f431-5a49-9da9-54287e9ae85e
+		summarizeBy: none
+		sourceColumn: Lat
+
+		annotation SummarizationSetBy = User
+
+	column Lon
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 24450986-4706-5830-80fb-d29c49271abf
+		summarizeBy: none
+		sourceColumn: Lon
+
+		annotation SummarizationSetBy = User
+
+	column ClusterName
+		dataType: string
+		lineageTag: 3fc0446a-3afc-563a-a784-1d0277faac5a
+		summarizeBy: none
+		sourceColumn: ClusterName
+
+		annotation SummarizationSetBy = User
+
+	partition dim_circuit = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_circuit.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"CircuitId", type text}, {"CircuitName", type text}, {"Locality", type text}, {"Country", type text}, {"Lat", type number}, {"Lon", type number}, {"ClusterName", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,191 @@
+relationship 865169cc-a1b7-5bb1-b1bf-18f78d83b844
+	fromColumn: fact_results.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 8582ebab-92f7-5a7a-b418-9bf724a807eb
+	fromColumn: fact_team_season.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 48abab4d-bbc1-5c5f-9694-35cc9ae4e204
+	fromColumn: fact_team_circuit.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship c6dfdddc-0d64-5130-b33b-b07df4ce867a
+	fromColumn: fact_tyre_deg_race.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship facb70f9-dffb-5c70-a382-89752a661c9a
+	fromColumn: fact_tyre_deg_season.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 09de67a6-bb2a-5639-8d1a-33b6e26e4c3c
+	fromColumn: fact_pitstops.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 2f2bf208-9958-5925-bb96-b2d25cfb7101
+	fromColumn: fact_team_race.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship b52165be-95d8-58ad-a4f7-a1c60a1d7829
+	fromColumn: fact_driver_race.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship f7c7003e-1242-51d6-97a1-4941bd940df3
+	fromColumn: fact_team_cluster_affinity.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 9f8f0ed0-2e9f-5da9-bea5-806795fafa8d
+	fromColumn: fact_team_conditions.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 1dedcb1e-4b79-530f-9c0b-02cda9e0486e
+	fromColumn: fact_team_kpi.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 86765e57-d2bd-5e68-b0b4-8badcba11b31
+	fromColumn: fact_teammate_h2h.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 3a4500b5-b563-57fa-ad2c-adf27861fa06
+	fromColumn: fact_laps.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship d6b07e54-2614-586c-a1fb-e61fa335d556
+	fromColumn: fact_team_outlook.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship d795a984-7aad-537f-b0aa-bbde61ea4be5
+	fromColumn: fact_driver_outlook.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 5d3a4cc1-53f6-5e7d-a1ac-41112253ce68
+	fromColumn: fact_championship_odds.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 26217b91-97b1-5d9a-82de-290b23944cb5
+	fromColumn: fact_team_brief.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 3bcc0986-2c11-5f11-aa27-e7cf4962a390
+	fromColumn: fact_driver_champions.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship 5b62236e-2217-53e4-920f-1b9c09ad9e5f
+	fromColumn: fact_next_circuit_history.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship c9bbca8d-72ec-56de-8800-c592299ef799
+	fromColumn: fact_corner_loss.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship c667f3e4-9f26-58ad-93d4-de0631f9fe9a
+	fromColumn: fact_speed_trace.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship d064c605-901e-5c78-a48b-7e507d40a9b8
+	fromColumn: fact_dnf_reasons.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship bd97f5f1-c71f-557d-bf08-f7c115ef0327
+	fromColumn: fact_current_drivers.TeamKey
+	toColumn: dim_team.TeamKey
+
+relationship b58efc9b-5d70-58e3-878c-f4876eda78e6
+	fromColumn: fact_results.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship 503d5014-9b22-5111-8445-cfece914eca3
+	fromColumn: fact_tyre_deg_race.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship 5338765d-bd12-581b-a783-0c88382ddd4e
+	fromColumn: fact_pitstops.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship 9db96ff1-1a12-5748-a1e8-12e4668135de
+	fromColumn: fact_race_conditions.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship ba9ca1c0-3044-5278-9b39-2fed8c78047a
+	fromColumn: fact_team_race.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship f341c22b-284c-58a8-9e32-be024edaaa03
+	fromColumn: fact_driver_race.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship 2c39eece-7b5f-5ecf-9ba6-c4a99fb5af43
+	fromColumn: fact_laps.RaceKey
+	toColumn: dim_race.RaceKey
+
+relationship d980f287-06ed-563a-9189-89111bd95b16
+	fromColumn: fact_upcoming_conditions.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship fe5b52cc-41a4-5aab-a45b-76f330efbaba
+	fromColumn: fact_strategy.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship cb46d19d-0a32-5d6f-9ae5-47a34acade91
+	fromColumn: fact_undercut.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship a5fdff16-0ff1-5b70-a503-10841bea1c30
+	fromColumn: fact_driver_outlook.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship 7d2809f6-a4fb-50b5-8d3c-8a7bb4744075
+	fromColumn: fact_team_outlook.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship c786945c-7d05-5a2a-bac5-1ed16779105e
+	fromColumn: fact_team_brief.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship 1c8807bf-3736-55c7-922d-b09178e0c4c0
+	fromColumn: fact_next_circuit_history.RaceKey
+	toColumn: dim_upcoming_race.RaceKey
+
+relationship 0da9c78e-512c-532c-9431-aa74c9432202
+	fromColumn: fact_results.DriverId
+	toColumn: dim_driver.DriverId
+
+relationship c4b4c35d-0296-5e95-9bba-082047c6787f
+	fromColumn: fact_driver_race.DriverId
+	toColumn: dim_driver.DriverId
+
+relationship 399777a1-3599-5e50-8beb-8e2a2bfe3847
+	fromColumn: fact_driver_champions.DriverId
+	toColumn: dim_driver.DriverId
+
+relationship 2bb97ef4-a0a7-5402-ad0b-43697659a53c
+	fromColumn: fact_team_season.Season
+	toColumn: dim_season.Season
+
+relationship c66b7710-2b45-5680-b0e0-abc16946197d
+	fromColumn: fact_results.Season
+	toColumn: dim_season.Season
+
+relationship 1b6ea333-3650-5d31-935b-aa42f4c72034
+	fromColumn: fact_driver_champions.Season
+	toColumn: dim_season.Season
+
+relationship b955c02c-cb91-510f-8f94-8ff6674659a1
+	fromColumn: dim_race.CircuitId
+	toColumn: dim_circuit.CircuitId
+
+relationship 6aea9e7d-70d8-5278-aaa1-a745bb0e1e81
+	fromColumn: fact_team_circuit.CircuitId
+	toColumn: dim_circuit.CircuitId
+
+relationship 2089aebb-3fb7-59b3-b1cb-2c2bc8b26c0e
+	fromColumn: fact_circuit_profile.CircuitId
+	toColumn: dim_circuit.CircuitId
+
+relationship 87a8df73-3028-550b-9073-e201752d96ad
+	fromColumn: fact_team_outlook.Scenario
+	toColumn: dim_scenario.Scenario
+
+relationship 70574d4f-3dd1-55e3-9acc-dc6f1fe29125
+	fromColumn: fact_driver_outlook.Scenario
+	toColumn: dim_scenario.Scenario

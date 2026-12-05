@@ -1,0 +1,184 @@
+table fact_race_conditions
+	lineageTag: 1bbeb892-193c-55a9-8177-66de71ed1cb7
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 5816467c-210a-5d23-9e08-adf1342708fc
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column CircuitId
+		dataType: string
+		lineageTag: cfd33fe2-8726-5c07-a181-6a35c32ee40c
+		summarizeBy: none
+		sourceColumn: CircuitId
+
+		annotation SummarizationSetBy = User
+
+	column ClusterName
+		dataType: string
+		lineageTag: f1e09da4-f34c-5dcf-bad6-b3fda41fccb3
+		summarizeBy: none
+		sourceColumn: ClusterName
+
+		annotation SummarizationSetBy = User
+
+	column AirTemp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 06232cf5-b864-5173-9295-4648c45466fb
+		summarizeBy: none
+		sourceColumn: AirTemp
+
+		annotation SummarizationSetBy = User
+
+	column TrackTemp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bf64db43-4814-5236-bc8a-3bacce704f80
+		summarizeBy: none
+		sourceColumn: TrackTemp
+
+		annotation SummarizationSetBy = User
+
+	column TrackTempMax
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 85610209-89df-5fc8-b11e-ef95d891c624
+		summarizeBy: none
+		sourceColumn: TrackTempMax
+
+		annotation SummarizationSetBy = User
+
+	column Humidity
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3938375e-d86b-5b53-a091-c71b37a0dd5c
+		summarizeBy: none
+		sourceColumn: Humidity
+
+		annotation SummarizationSetBy = User
+
+	column WindSpeed
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ef157fa6-508e-5236-b743-955e08997e1b
+		summarizeBy: none
+		sourceColumn: WindSpeed
+
+		annotation SummarizationSetBy = User
+
+	column RainShare
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9b89211e-64aa-5112-a68b-add9997c5166
+		summarizeBy: none
+		sourceColumn: RainShare
+
+		annotation SummarizationSetBy = User
+
+	column Laps
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 160d2724-914f-5820-9621-e1b29bf5d647
+		summarizeBy: none
+		sourceColumn: Laps
+
+		annotation SummarizationSetBy = User
+
+	column SCLapShare
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 75e3db40-b38b-5131-b096-1324d3021f9a
+		summarizeBy: none
+		sourceColumn: SCLapShare
+
+		annotation SummarizationSetBy = User
+
+	column VSCLapShare
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1d5870b0-1394-542c-8177-dc8af0784c0c
+		summarizeBy: none
+		sourceColumn: VSCLapShare
+
+		annotation SummarizationSetBy = User
+
+	column WetLapShare
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a33a9c83-395f-59ee-b19b-ea3180eb6988
+		summarizeBy: none
+		sourceColumn: WetLapShare
+
+		annotation SummarizationSetBy = User
+
+	column TopSpeed
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 537cd12d-c1fc-5f44-a707-4c4d2c0053bf
+		summarizeBy: none
+		sourceColumn: TopSpeed
+
+		annotation SummarizationSetBy = User
+
+	column PitLaneTime
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0c31185b-f39f-5c0a-878e-0ccc81ccc06b
+		summarizeBy: none
+		sourceColumn: PitLaneTime
+
+		annotation SummarizationSetBy = User
+
+	column PosChangesPerLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2cdd37c3-de33-538b-a693-0159dfc59974
+		summarizeBy: none
+		sourceColumn: PosChangesPerLap
+
+		annotation SummarizationSetBy = User
+
+	column Deg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 15f16113-4494-5462-a9ca-c3d32d5a621a
+		summarizeBy: none
+		sourceColumn: Deg
+
+		annotation SummarizationSetBy = User
+
+	column HadSafetyCar
+		dataType: int64
+		formatString: 0
+		lineageTag: 0644b1df-0d19-5a8c-ad6f-0b735cf4321f
+		summarizeBy: none
+		sourceColumn: HadSafetyCar
+
+		annotation SummarizationSetBy = User
+
+	column IsWet
+		dataType: int64
+		formatString: 0
+		lineageTag: e9df5c67-37b5-5099-86df-088ddaa30cb4
+		summarizeBy: none
+		sourceColumn: IsWet
+
+		annotation SummarizationSetBy = User
+
+	partition fact_race_conditions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_race_conditions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"CircuitId", type text}, {"ClusterName", type text}, {"AirTemp", type number}, {"TrackTemp", type number}, {"TrackTempMax", type number}, {"Humidity", type number}, {"WindSpeed", type number}, {"RainShare", type number}, {"Laps", type number}, {"SCLapShare", type number}, {"VSCLapShare", type number}, {"WetLapShare", type number}, {"TopSpeed", type number}, {"PitLaneTime", type number}, {"PosChangesPerLap", type number}, {"Deg", type number}, {"HadSafetyCar", Int64.Type}, {"IsWet", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,101 @@
+table fact_championship
+	lineageTag: 10e952e8-70ff-579a-9bf3-11cec1f6c2ee
+
+	column Championship
+		dataType: string
+		lineageTag: 9a830c6f-d874-5430-b8b7-2e8045901286
+		summarizeBy: none
+		sourceColumn: Championship
+
+		annotation SummarizationSetBy = User
+
+	column Entity
+		dataType: string
+		lineageTag: bfb27dcf-8160-51a7-8320-aa041b1466c2
+		summarizeBy: none
+		sourceColumn: Entity
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: b6a9c3e0-480f-5726-a0e6-aab7dbc0df3d
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Position
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2eade706-0324-589c-996c-dd53e82a9656
+		summarizeBy: none
+		sourceColumn: Position
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: db73b717-ca3b-5a23-96dd-b794e5936f00
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column Wins
+		dataType: int64
+		formatString: 0
+		lineageTag: 2af1a14c-6ad9-5dd6-a6ea-cba42baf2e37
+		summarizeBy: none
+		sourceColumn: Wins
+
+		annotation SummarizationSetBy = User
+
+	column GapToLeader
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a5415929-efe1-5ba1-b5b6-2dcd2e0065fc
+		summarizeBy: none
+		sourceColumn: GapToLeader
+
+		annotation SummarizationSetBy = User
+
+	column MaxPointsAvailable
+		dataType: int64
+		formatString: 0
+		lineageTag: 08c5aae4-83a3-5dcb-b9bc-d41975409be2
+		summarizeBy: none
+		sourceColumn: MaxPointsAvailable
+
+		annotation SummarizationSetBy = User
+
+	column StillInContention
+		dataType: int64
+		formatString: 0
+		lineageTag: 6d3718ec-1a41-590e-ac9a-285631aa6576
+		summarizeBy: none
+		sourceColumn: StillInContention
+
+		annotation SummarizationSetBy = User
+
+	column EntityName
+		dataType: string
+		lineageTag: 46ed8baa-a1e2-58fc-9654-6ec62e82dcec
+		summarizeBy: none
+		sourceColumn: EntityName
+
+		annotation SummarizationSetBy = User
+
+	partition fact_championship = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_championship.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Championship", type text}, {"Entity", type text}, {"TeamKey", type text}, {"Position", type number}, {"Points", type number}, {"Wins", Int64.Type}, {"GapToLeader", type number}, {"MaxPointsAvailable", Int64.Type}, {"StillInContention", Int64.Type}, {"EntityName", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

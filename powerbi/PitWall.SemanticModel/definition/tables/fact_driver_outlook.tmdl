@@ -1,0 +1,128 @@
+table fact_driver_outlook
+	lineageTag: 8a4efcf0-5b0c-535e-bd7b-c86761ceca5b
+
+	column DriverId
+		dataType: string
+		lineageTag: 6450072c-6f1c-5e44-8c56-edb6e7898742
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column DriverCode
+		dataType: string
+		lineageTag: 0cc42d84-5afa-5224-9650-aff61ac5a5db
+		summarizeBy: none
+		sourceColumn: DriverCode
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: e8b6d7cd-dd28-517d-848f-cf68e91e147e
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c8db184-f1b9-5d16-9df5-858253757e30
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Scenario
+		dataType: string
+		lineageTag: 00fbe906-07f6-58d2-91a5-6056d6ac1558
+		summarizeBy: none
+		sourceColumn: Scenario
+
+		annotation SummarizationSetBy = User
+
+	column ExpGrid
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dd5907c6-1395-54f8-b9ea-313a71b3aaa4
+		summarizeBy: none
+		sourceColumn: ExpGrid
+
+		annotation SummarizationSetBy = User
+
+	column PoleProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b2945b5f-4457-5506-b7db-b9f12b65ba78
+		summarizeBy: none
+		sourceColumn: PoleProb
+
+		annotation SummarizationSetBy = User
+
+	column WinProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ebb22ed7-383f-5a9f-b409-490781184f8e
+		summarizeBy: none
+		sourceColumn: WinProb
+
+		annotation SummarizationSetBy = User
+
+	column PodiumProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 31f83a11-94b5-5873-9604-2206d646b78b
+		summarizeBy: none
+		sourceColumn: PodiumProb
+
+		annotation SummarizationSetBy = User
+
+	column Top10Prob
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bb3d2255-8d4b-51e4-b9ab-da29678e7483
+		summarizeBy: none
+		sourceColumn: Top10Prob
+
+		annotation SummarizationSetBy = User
+
+	column DNFProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f93ebce3-6e1e-5135-a241-02ba222fdd2e
+		summarizeBy: none
+		sourceColumn: DNFProb
+
+		annotation SummarizationSetBy = User
+
+	column ExpPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4e0d9b35-7bbd-53f3-b999-ed69250ac732
+		summarizeBy: none
+		sourceColumn: ExpPoints
+
+		annotation SummarizationSetBy = User
+
+	column MeanFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f376538e-57e5-51cd-8968-ef5017bc22fb
+		summarizeBy: none
+		sourceColumn: MeanFinish
+
+		annotation SummarizationSetBy = User
+
+	partition fact_driver_outlook = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_driver_outlook.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DriverId", type text}, {"DriverCode", type text}, {"TeamKey", type text}, {"RaceKey", Int64.Type}, {"Scenario", type text}, {"ExpGrid", type number}, {"PoleProb", type number}, {"WinProb", type number}, {"PodiumProb", type number}, {"Top10Prob", type number}, {"DNFProb", type number}, {"ExpPoints", type number}, {"MeanFinish", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,109 @@
+table fact_current_drivers
+	lineageTag: 11c6bbed-fbb1-5807-b9c8-71cbf3b4f860
+
+	column DriverId
+		dataType: string
+		lineageTag: 8d983d17-8c4a-5c43-8a50-a4fc5f463017
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column Code
+		dataType: string
+		lineageTag: 2e35d39b-5015-56a4-b59b-02858108bf24
+		summarizeBy: none
+		sourceColumn: Code
+
+		annotation SummarizationSetBy = User
+
+	column Number
+		dataType: int64
+		formatString: 0
+		lineageTag: 034a31a0-20c1-5cb4-8e7f-d03970ce6a6d
+		summarizeBy: none
+		sourceColumn: Number
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 7e76998d-0ab5-5638-826d-40210bf1a386
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column SeasonWins
+		dataType: int64
+		formatString: 0
+		lineageTag: 20357ad7-46e0-5a20-a50e-0f39ffe88853
+		summarizeBy: none
+		sourceColumn: SeasonWins
+
+		annotation SummarizationSetBy = User
+
+	column SeasonPodiums
+		dataType: int64
+		formatString: 0
+		lineageTag: a1edcfe9-1619-5526-a72b-1ace588c05bd
+		summarizeBy: none
+		sourceColumn: SeasonPodiums
+
+		annotation SummarizationSetBy = User
+
+	column ChampPos
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2e655085-918f-5995-904c-dce75d55fe0f
+		summarizeBy: none
+		sourceColumn: ChampPos
+
+		annotation SummarizationSetBy = User
+
+	column SeasonPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: da9d8449-2b2e-5381-b0bf-4c611f0a4552
+		summarizeBy: none
+		sourceColumn: SeasonPoints
+
+		annotation SummarizationSetBy = User
+
+	column DriverName
+		dataType: string
+		lineageTag: fb69fcc9-324b-503e-a2fd-897ac15f2338
+		summarizeBy: none
+		sourceColumn: DriverName
+
+		annotation SummarizationSetBy = User
+
+	column HeadshotUrl
+		dataType: string
+		dataCategory: ImageUrl
+		lineageTag: 520bf87f-48f6-549f-91d4-8c78534ed702
+		summarizeBy: none
+		sourceColumn: HeadshotUrl
+
+		annotation SummarizationSetBy = User
+
+	column Label
+		dataType: string
+		lineageTag: 987d32e7-7af2-5f34-a42c-ec83becb3633
+		summarizeBy: none
+		sourceColumn: Label
+
+		annotation SummarizationSetBy = User
+
+	partition fact_current_drivers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_current_drivers.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DriverId", type text}, {"Code", type text}, {"Number", Int64.Type}, {"TeamKey", type text}, {"SeasonWins", Int64.Type}, {"SeasonPodiums", Int64.Type}, {"ChampPos", type number}, {"SeasonPoints", type number}, {"DriverName", type text}, {"HeadshotUrl", type text}, {"Label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

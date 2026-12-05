@@ -1,0 +1,74 @@
+table fact_pitstops
+	lineageTag: f6bb7f57-a131-5d3a-9b4d-baeaf3d6a0a0
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: dc5f50d0-843f-5aa0-852e-fe76ef00a8f7
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column DriverCode
+		dataType: string
+		lineageTag: f9e1a88f-4c8d-548a-aeda-854bf4988f68
+		summarizeBy: none
+		sourceColumn: DriverCode
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 65b3a7a6-01f9-59dc-9589-67e41fe909ff
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Lap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e874162d-114b-5daf-b2e1-33040fd2940a
+		summarizeBy: none
+		sourceColumn: Lap
+
+		annotation SummarizationSetBy = User
+
+	column PitLaneTime
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b8c2d7e3-447d-5bee-bdda-526f0fb57a62
+		summarizeBy: none
+		sourceColumn: PitLaneTime
+
+		annotation SummarizationSetBy = User
+
+	column CompoundFrom
+		dataType: string
+		lineageTag: ddeae8ea-8a23-522c-817b-45bf6bdb429e
+		summarizeBy: none
+		sourceColumn: CompoundFrom
+
+		annotation SummarizationSetBy = User
+
+	column CompoundTo
+		dataType: string
+		lineageTag: e1370bbc-f580-5e08-9519-2437c85bfdec
+		summarizeBy: none
+		sourceColumn: CompoundTo
+
+		annotation SummarizationSetBy = User
+
+	partition fact_pitstops = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_pitstops.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"DriverCode", type text}, {"TeamKey", type text}, {"Lap", type number}, {"PitLaneTime", type number}, {"CompoundFrom", type text}, {"CompoundTo", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

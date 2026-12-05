@@ -1,0 +1,156 @@
+table fact_laps
+	lineageTag: 95abf10e-3eca-5420-8ce9-70ebd0201b6c
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 495d1719-76c1-5f95-9c88-2ad47be069f6
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column DriverCode
+		dataType: string
+		lineageTag: 0132cbdc-0bf7-54a1-af9e-903567a6d79b
+		summarizeBy: none
+		sourceColumn: DriverCode
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: a4bb4500-5ffc-5ee1-8434-9952a32fd92e
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column LapNumber
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 90d94ab2-f7d4-5ec7-95ce-525d0d0250bd
+		summarizeBy: none
+		sourceColumn: LapNumber
+
+		annotation SummarizationSetBy = User
+
+	column LapTime
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5354d0ce-66e2-5b82-bac1-0c9d503a2428
+		summarizeBy: none
+		sourceColumn: LapTime
+
+		annotation SummarizationSetBy = User
+
+	column FuelCorrLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 82118f18-5e41-58df-a1db-e200bd516152
+		summarizeBy: none
+		sourceColumn: FuelCorrLap
+
+		annotation SummarizationSetBy = User
+
+	column S1
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e099f267-8371-5c93-9adb-50f3a4ea70ff
+		summarizeBy: none
+		sourceColumn: S1
+
+		annotation SummarizationSetBy = User
+
+	column S2
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 40eb5aab-7166-58fd-8983-1999cd157c2b
+		summarizeBy: none
+		sourceColumn: S2
+
+		annotation SummarizationSetBy = User
+
+	column S3
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bc841d50-204c-5008-912e-0c4ddf27dfeb
+		summarizeBy: none
+		sourceColumn: S3
+
+		annotation SummarizationSetBy = User
+
+	column Compound
+		dataType: string
+		lineageTag: 863a28e0-3be3-5e91-b14d-ff9d144d2496
+		summarizeBy: none
+		sourceColumn: Compound
+
+		annotation SummarizationSetBy = User
+
+	column TyreLife
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5bf9fcad-2bb5-58f8-9a0a-9ecd99a9ce9b
+		summarizeBy: none
+		sourceColumn: TyreLife
+
+		annotation SummarizationSetBy = User
+
+	column Stint
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c4f10def-856e-5a5b-bec1-7ca06db83fc7
+		summarizeBy: none
+		sourceColumn: Stint
+
+		annotation SummarizationSetBy = User
+
+	column Position
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7fa9c808-16d8-524a-b077-908bcb487b42
+		summarizeBy: none
+		sourceColumn: Position
+
+		annotation SummarizationSetBy = User
+
+	column TrackStatus
+		dataType: int64
+		formatString: 0
+		lineageTag: 044f3deb-0abf-51f6-a814-fcf4a8ab45c9
+		summarizeBy: none
+		sourceColumn: TrackStatus
+
+		annotation SummarizationSetBy = User
+
+	column IsClean
+		dataType: int64
+		formatString: 0
+		lineageTag: ff3af1f7-8ed8-5e6e-bb25-359d71a41ff7
+		summarizeBy: none
+		sourceColumn: IsClean
+
+		annotation SummarizationSetBy = User
+
+	column SpeedST
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 02485152-f1c5-58a6-b338-35bf0e8dc62a
+		summarizeBy: none
+		sourceColumn: SpeedST
+
+		annotation SummarizationSetBy = User
+
+	partition fact_laps = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_laps.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"DriverCode", type text}, {"TeamKey", type text}, {"LapNumber", type number}, {"LapTime", type number}, {"FuelCorrLap", type number}, {"S1", type number}, {"S2", type number}, {"S3", type number}, {"Compound", type text}, {"TyreLife", type number}, {"Stint", type number}, {"Position", type number}, {"TrackStatus", Int64.Type}, {"IsClean", Int64.Type}, {"SpeedST", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,145 @@
+table fact_driver_race
+	lineageTag: 0ee61146-407e-5199-8875-189844c85b99
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 107bc1f9-b123-5bd1-9b26-1134dcfff636
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column DriverId
+		dataType: string
+		lineageTag: fd2a3173-7270-5f67-9716-3cba426031ec
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column DriverCode
+		dataType: string
+		lineageTag: dfb4e048-6ac8-5637-b315-0ff2e49a7468
+		summarizeBy: none
+		sourceColumn: DriverCode
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 45796f09-3973-517e-aa59-ff8b6d377b33
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Grid
+		dataType: int64
+		formatString: 0
+		lineageTag: 038f9329-c3f0-5e64-91a2-d3c31b9acf27
+		summarizeBy: none
+		sourceColumn: Grid
+
+		annotation SummarizationSetBy = User
+
+	column QualiPos
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7e47d4c5-fc63-5dfb-9bc6-b9fbe3ad8119
+		summarizeBy: none
+		sourceColumn: QualiPos
+
+		annotation SummarizationSetBy = User
+
+	column QualiGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 076c0d42-9d2d-56df-8658-3dcfafd2e5aa
+		summarizeBy: none
+		sourceColumn: QualiGapPct
+
+		annotation SummarizationSetBy = User
+
+	column Finish
+		dataType: int64
+		formatString: 0
+		lineageTag: a72c3e53-e32f-58b3-84fb-bc022f85b6d7
+		summarizeBy: none
+		sourceColumn: Finish
+
+		annotation SummarizationSetBy = User
+
+	column FinishText
+		dataType: string
+		lineageTag: 1d43a6ab-9853-59ad-8e3b-401a4e51924f
+		summarizeBy: none
+		sourceColumn: FinishText
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 204f6e58-29cc-5298-8606-90c85885dbe4
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column SprintPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 42399737-2199-5026-8ef9-a854ad9d2f00
+		summarizeBy: none
+		sourceColumn: SprintPoints
+
+		annotation SummarizationSetBy = User
+
+	column WeekendPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1949b983-a039-53d9-a91b-7614ecbf4f63
+		summarizeBy: none
+		sourceColumn: WeekendPoints
+
+		annotation SummarizationSetBy = User
+
+	column CumPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 30def0cc-c8bc-553d-bbb2-a8b2f5d6262f
+		summarizeBy: none
+		sourceColumn: CumPoints
+
+		annotation SummarizationSetBy = User
+
+	column DriverPaceGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fa4431e3-db5a-552c-b27f-ececc8c3bab5
+		summarizeBy: none
+		sourceColumn: DriverPaceGapPct
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: de373354-2baf-5bf3-8d00-59b3b879392b
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	partition fact_driver_race = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_driver_race.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"DriverId", type text}, {"DriverCode", type text}, {"TeamKey", type text}, {"Grid", Int64.Type}, {"QualiPos", type number}, {"QualiGapPct", type number}, {"Finish", Int64.Type}, {"FinishText", type text}, {"Points", type number}, {"SprintPoints", type number}, {"WeekendPoints", type number}, {"CumPoints", type number}, {"DriverPaceGapPct", type number}, {"Status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

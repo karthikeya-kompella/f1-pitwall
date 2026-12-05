@@ -1,0 +1,144 @@
+table fact_prediction
+	lineageTag: 3e33d773-54ac-58a1-9084-9b1fcfb47fd2
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: d1d46bc6-7dea-5027-a6f1-dc5e206226d0
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column RaceLabel
+		dataType: string
+		lineageTag: af266ab9-58c6-5ca9-b5ec-3cff383690da
+		summarizeBy: none
+		sourceColumn: RaceLabel
+
+		annotation SummarizationSetBy = User
+
+	column DriverId
+		dataType: string
+		lineageTag: 043cfc99-67f2-5cdd-8f05-526f963485f2
+		summarizeBy: none
+		sourceColumn: DriverId
+
+		annotation SummarizationSetBy = User
+
+	column DriverCode
+		dataType: string
+		lineageTag: c5baa864-53ce-59d9-aa39-1eb61f3e6dce
+		summarizeBy: none
+		sourceColumn: DriverCode
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 48d00d37-0b9f-59f2-8f16-d8bd17c56dc8
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Grid
+		dataType: int64
+		formatString: 0
+		lineageTag: 34f66f7b-f795-5cfe-a306-a4ec29340ad1
+		summarizeBy: none
+		sourceColumn: Grid
+
+		annotation SummarizationSetBy = User
+
+	column WinProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4c4da085-b807-524e-8b9e-9e8bdb0ec1d7
+		summarizeBy: none
+		sourceColumn: WinProb
+
+		annotation SummarizationSetBy = User
+
+	column PodiumProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2e35dd7d-c6c0-580f-a9b3-273fca3763cd
+		summarizeBy: none
+		sourceColumn: PodiumProb
+
+		annotation SummarizationSetBy = User
+
+	column PointsProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d9f01c61-a8bb-5c60-a640-fab024862bcc
+		summarizeBy: none
+		sourceColumn: PointsProb
+
+		annotation SummarizationSetBy = User
+
+	column ExpPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d887b5d6-7f79-5be9-9843-2dbe26a924de
+		summarizeBy: none
+		sourceColumn: ExpPoints
+
+		annotation SummarizationSetBy = User
+
+	column ExpFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cd523fcf-7c42-5f80-90ca-fed72ab6f617
+		summarizeBy: none
+		sourceColumn: ExpFinish
+
+		annotation SummarizationSetBy = User
+
+	column PredRank
+		dataType: int64
+		formatString: 0
+		lineageTag: aa0b7f3c-4a80-5579-a16f-247d9a05cb9d
+		summarizeBy: none
+		sourceColumn: PredRank
+
+		annotation SummarizationSetBy = User
+
+	column ActualFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9a248145-ab95-5ad5-acdb-a59e2949f9b7
+		summarizeBy: none
+		sourceColumn: ActualFinish
+
+		annotation SummarizationSetBy = User
+
+	column ActualFinishText
+		dataType: string
+		lineageTag: 05cbe065-3f6d-5799-a662-87b12fe8f6e7
+		summarizeBy: none
+		sourceColumn: ActualFinishText
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: eb25b6a6-7127-58db-8a63-809466eefe69
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	partition fact_prediction = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_prediction.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"RaceLabel", type text}, {"DriverId", type text}, {"DriverCode", type text}, {"TeamKey", type text}, {"Grid", Int64.Type}, {"WinProb", type number}, {"PodiumProb", type number}, {"PointsProb", type number}, {"ExpPoints", type number}, {"ExpFinish", type number}, {"PredRank", Int64.Type}, {"ActualFinish", type number}, {"ActualFinishText", type text}, {"Source", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,258 @@
+table fact_prediction_race
+	lineageTag: 256e27cb-1fcc-5a25-9d1d-82414122268d
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 6111c0b7-68c7-5d50-8ae6-f3b009600a9a
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column Round
+		dataType: int64
+		formatString: 0
+		lineageTag: f3cf8596-d1ba-55fa-88f5-d6286ef4ddfe
+		summarizeBy: none
+		sourceColumn: Round
+
+		annotation SummarizationSetBy = User
+
+	column Split
+		dataType: string
+		lineageTag: 539a3693-827d-5902-b3e6-b7c5674868f3
+		summarizeBy: none
+		sourceColumn: Split
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: a8ed9cd4-d03b-599b-a5ef-b58d5aea27f4
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	column PredWinner
+		dataType: string
+		lineageTag: 65ad79ae-b2d4-5417-acfc-f80f4f3ade4d
+		summarizeBy: none
+		sourceColumn: PredWinner
+
+		annotation SummarizationSetBy = User
+
+	column PredWinnerProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 534ea563-967a-5f52-ab80-9f986988af5e
+		summarizeBy: none
+		sourceColumn: PredWinnerProb
+
+		annotation SummarizationSetBy = User
+
+	column PredPodium
+		dataType: string
+		lineageTag: b6a56139-db79-5b2d-9c66-1160d4f402ed
+		summarizeBy: none
+		sourceColumn: PredPodium
+
+		annotation SummarizationSetBy = User
+
+	column Polesitter
+		dataType: string
+		lineageTag: 3f243bcd-a195-52de-a630-ca76e279dc83
+		summarizeBy: none
+		sourceColumn: Polesitter
+
+		annotation SummarizationSetBy = User
+
+	column ActualWinner
+		dataType: string
+		lineageTag: fdbbb6a0-86e4-5dc2-93aa-bc9ce333e0b2
+		summarizeBy: none
+		sourceColumn: ActualWinner
+
+		annotation SummarizationSetBy = User
+
+	column ActualWinnerProb
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8acfdbbf-96fe-5c06-aeb6-7f965961407b
+		summarizeBy: none
+		sourceColumn: ActualWinnerProb
+
+		annotation SummarizationSetBy = User
+
+	column ActualWinnerPredRank
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2b1788d1-a55a-5ec5-a5c7-66b1278c9c72
+		summarizeBy: none
+		sourceColumn: ActualWinnerPredRank
+
+		annotation SummarizationSetBy = User
+
+	column ActualPodium
+		dataType: string
+		lineageTag: feaf523b-a989-50bb-b06c-a9016b90fc96
+		summarizeBy: none
+		sourceColumn: ActualPodium
+
+		annotation SummarizationSetBy = User
+
+	column WinnerHit
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cd9fc4eb-22c2-5dbe-b274-1a120ddda9fb
+		summarizeBy: none
+		sourceColumn: WinnerHit
+
+		annotation SummarizationSetBy = User
+
+	column PodiumHits
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ff5b8cee-f03b-54c5-ac48-8743c5bba77f
+		summarizeBy: none
+		sourceColumn: PodiumHits
+
+		annotation SummarizationSetBy = User
+
+	column PolesitterWon
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 94072514-e519-5015-b6ed-77b7561b5d09
+		summarizeBy: none
+		sourceColumn: PolesitterWon
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: aff240cf-91e2-5d35-a269-f3bdcc263ddb
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	column WinLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 635a7db0-e2a6-5382-8dae-a71511fb891e
+		summarizeBy: none
+		sourceColumn: WinLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column BaselineWinLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8eeedc8c-cbbe-5946-b4b8-8600138bbcaa
+		summarizeBy: none
+		sourceColumn: BaselineWinLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column PodiumLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dcbd958b-dd5e-59be-944d-e3a686411a71
+		summarizeBy: none
+		sourceColumn: PodiumLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column BaselinePodiumLogLoss
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d2649c06-2862-5907-be84-8bd8f829026f
+		summarizeBy: none
+		sourceColumn: BaselinePodiumLogLoss
+
+		annotation SummarizationSetBy = User
+
+	column PodiumBrier
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 98baee0c-fbff-51fb-b619-01639ffeaba0
+		summarizeBy: none
+		sourceColumn: PodiumBrier
+
+		annotation SummarizationSetBy = User
+
+	column BaselinePodiumBrier
+		dataType: double
+		formatString: #,0.00
+		lineageTag: be0ed33a-9cad-5106-a29b-3a4afb583733
+		summarizeBy: none
+		sourceColumn: BaselinePodiumBrier
+
+		annotation SummarizationSetBy = User
+
+	column Spearman
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 45c2528b-9786-5e55-8cf7-1b6071e45712
+		summarizeBy: none
+		sourceColumn: Spearman
+
+		annotation SummarizationSetBy = User
+
+	column beta
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3b32e9b1-21ce-59d2-abbc-e4d3c2eba274
+		summarizeBy: none
+		sourceColumn: beta
+
+		annotation SummarizationSetBy = User
+
+	column sigma
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f4e70480-b676-5ef9-bcc6-02900e2e884a
+		summarizeBy: none
+		sourceColumn: sigma
+
+		annotation SummarizationSetBy = User
+
+	column traffic
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0fdd4e77-0832-59c6-9870-8e1abb650606
+		summarizeBy: none
+		sourceColumn: traffic
+
+		annotation SummarizationSetBy = User
+
+	column w
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 39f9db50-6dcd-5a7a-b5a2-f824c13e23e9
+		summarizeBy: none
+		sourceColumn: w
+
+		annotation SummarizationSetBy = User
+
+	column RaceLabel
+		dataType: string
+		lineageTag: f962d677-6344-5feb-944c-1ed3e1a9e524
+		summarizeBy: none
+		sourceColumn: RaceLabel
+
+		annotation SummarizationSetBy = User
+
+	partition fact_prediction_race = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_prediction_race.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"Round", Int64.Type}, {"Split", type text}, {"Source", type text}, {"PredWinner", type text}, {"PredWinnerProb", type number}, {"PredPodium", type text}, {"Polesitter", type text}, {"ActualWinner", type text}, {"ActualWinnerProb", type number}, {"ActualWinnerPredRank", type number}, {"ActualPodium", type text}, {"WinnerHit", type number}, {"PodiumHits", type number}, {"PolesitterWon", type number}, {"Status", type text}, {"WinLogLoss", type number}, {"BaselineWinLogLoss", type number}, {"PodiumLogLoss", type number}, {"BaselinePodiumLogLoss", type number}, {"PodiumBrier", type number}, {"BaselinePodiumBrier", type number}, {"Spearman", type number}, {"beta", type number}, {"sigma", type number}, {"traffic", type number}, {"w", type number}, {"RaceLabel", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,4 @@
+expression DataFolder = "C:\Users\KARTHIKEYA\Desktop\knetra - startup\f1_qatar_2026\powerbi\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 9868a0b0-07f7-5d7f-aaee-0bbdc6dbdb5e
+
+	annotation PBI_ResultType = Text

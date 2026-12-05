@@ -1,0 +1,32 @@
+table dim_scenario
+	lineageTag: 53f28af6-aca9-58ce-baef-56c1ec2c85f4
+
+	column Scenario
+		dataType: string
+		lineageTag: f965ed86-8114-5dca-ad34-de4f1582d4fb
+		summarizeBy: none
+		sourceColumn: Scenario
+
+		annotation SummarizationSetBy = User
+
+	column ScenarioOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: 2034eda6-aa5d-5f1f-a709-72bfd583b041
+		summarizeBy: none
+		sourceColumn: ScenarioOrder
+
+		annotation SummarizationSetBy = User
+
+	partition dim_scenario = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_scenario.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Scenario", type text}, {"ScenarioOrder", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

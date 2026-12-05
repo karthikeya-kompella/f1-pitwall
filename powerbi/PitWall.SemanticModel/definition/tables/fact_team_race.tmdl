@@ -1,0 +1,211 @@
+table fact_team_race
+	lineageTag: f3865404-2d53-5e8a-a4ce-766212ec5677
+
+	column RaceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: f3085dc2-233a-5df3-ad6f-76695b984015
+		summarizeBy: none
+		sourceColumn: RaceKey
+
+		annotation SummarizationSetBy = User
+
+	column TeamKey
+		dataType: string
+		lineageTag: 1f9cc22f-8a59-5034-a79f-bdd43dead312
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cd9da1e7-528f-5a8e-a999-7824ffa65893
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column BestFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3353f1e4-de4c-54c6-aeb0-00c7288b98b7
+		summarizeBy: none
+		sourceColumn: BestFinish
+
+		annotation SummarizationSetBy = User
+
+	column AvgFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3bd3e4a4-7a49-5896-b98c-c92efa272b71
+		summarizeBy: none
+		sourceColumn: AvgFinish
+
+		annotation SummarizationSetBy = User
+
+	column AvgGrid
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2b7ced49-354d-54a9-a48b-c16d5d5d55a5
+		summarizeBy: none
+		sourceColumn: AvgGrid
+
+		annotation SummarizationSetBy = User
+
+	column DNFs
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d696615-c053-598b-9b1b-fecd5f5d2863
+		summarizeBy: none
+		sourceColumn: DNFs
+
+		annotation SummarizationSetBy = User
+
+	column SprintPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fb0b6f9c-6e01-54c3-9244-e16f4cf0f8e0
+		summarizeBy: none
+		sourceColumn: SprintPoints
+
+		annotation SummarizationSetBy = User
+
+	column WeekendPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: da0fddc1-f403-5747-b26a-cff663fda14a
+		summarizeBy: none
+		sourceColumn: WeekendPoints
+
+		annotation SummarizationSetBy = User
+
+	column CumPoints
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 56374636-c819-5616-8337-40e5780f934a
+		summarizeBy: none
+		sourceColumn: CumPoints
+
+		annotation SummarizationSetBy = User
+
+	column ChampPosAfter
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 57aa1ac6-aa68-518c-8e2f-d835c64315db
+		summarizeBy: none
+		sourceColumn: ChampPosAfter
+
+		annotation SummarizationSetBy = User
+
+	column QualiGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4e03cb1e-200d-56c6-ae8d-5bb8b50acc3a
+		summarizeBy: none
+		sourceColumn: QualiGapPct
+
+		annotation SummarizationSetBy = User
+
+	column BestQualiPos
+		dataType: int64
+		formatString: 0
+		lineageTag: 6c44baeb-be7c-549a-871d-b827c226d290
+		summarizeBy: none
+		sourceColumn: BestQualiPos
+
+		annotation SummarizationSetBy = User
+
+	column TeamMedLap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 722f50d2-9f61-5871-adc3-b08c3af8477f
+		summarizeBy: none
+		sourceColumn: TeamMedLap
+
+		annotation SummarizationSetBy = User
+
+	column RacePaceGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6225990f-3799-516c-9e5b-7844caf364fd
+		summarizeBy: none
+		sourceColumn: RacePaceGapPct
+
+		annotation SummarizationSetBy = User
+
+	column TopSpeed
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a5dff0ef-6eba-5308-8f5d-5053c1908f7c
+		summarizeBy: none
+		sourceColumn: TopSpeed
+
+		annotation SummarizationSetBy = User
+
+	column TrackTemp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e89e1ca2-a1aa-5897-9a5d-d94589277b14
+		summarizeBy: none
+		sourceColumn: TrackTemp
+
+		annotation SummarizationSetBy = User
+
+	column IsWet
+		dataType: int64
+		formatString: 0
+		lineageTag: d892d51a-9117-53a0-b4ae-3286b3f20e90
+		summarizeBy: none
+		sourceColumn: IsWet
+
+		annotation SummarizationSetBy = User
+
+	column HadSafetyCar
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a9fc63d-dc7f-5050-9d58-4877819a4803
+		summarizeBy: none
+		sourceColumn: HadSafetyCar
+
+		annotation SummarizationSetBy = User
+
+	column ClusterName
+		dataType: string
+		lineageTag: fa25f774-050e-5d44-9c37-5ca0ba3fb86d
+		summarizeBy: none
+		sourceColumn: ClusterName
+
+		annotation SummarizationSetBy = User
+
+	column RacePaceRank
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9a82c21c-875b-51df-8cf1-5ca948a8469c
+		summarizeBy: none
+		sourceColumn: RacePaceRank
+
+		annotation SummarizationSetBy = User
+
+	column QualiPaceRank
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0cca6e9b-ae02-5091-bc97-1e7a8f3786de
+		summarizeBy: none
+		sourceColumn: QualiPaceRank
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_race = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_race.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"RaceKey", Int64.Type}, {"TeamKey", type text}, {"Points", type number}, {"BestFinish", type number}, {"AvgFinish", type number}, {"AvgGrid", type number}, {"DNFs", Int64.Type}, {"SprintPoints", type number}, {"WeekendPoints", type number}, {"CumPoints", type number}, {"ChampPosAfter", type number}, {"QualiGapPct", type number}, {"BestQualiPos", Int64.Type}, {"TeamMedLap", type number}, {"RacePaceGapPct", type number}, {"TopSpeed", type number}, {"TrackTemp", type number}, {"IsWet", Int64.Type}, {"HadSafetyCar", Int64.Type}, {"ClusterName", type text}, {"RacePaceRank", type number}, {"QualiPaceRank", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

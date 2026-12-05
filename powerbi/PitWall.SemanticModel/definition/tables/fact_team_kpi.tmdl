@@ -1,0 +1,257 @@
+table fact_team_kpi
+	lineageTag: 23cd7399-0b80-593d-b469-6e75dbf4d1ce
+
+	column TeamKey
+		dataType: string
+		lineageTag: ddf1bfa8-9be7-5973-8e35-3c84b70014b8
+		summarizeBy: none
+		sourceColumn: TeamKey
+
+		annotation SummarizationSetBy = User
+
+	column Points
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e7ee1fe9-dcbf-5b60-b937-f2a12bfe6140
+		summarizeBy: none
+		sourceColumn: Points
+
+		annotation SummarizationSetBy = User
+
+	column Races
+		dataType: int64
+		formatString: 0
+		lineageTag: 7dc3b9e2-1367-51df-aeed-134bfe624a2c
+		summarizeBy: none
+		sourceColumn: Races
+
+		annotation SummarizationSetBy = User
+
+	column AvgQualiGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 97fdf4f6-6061-55e8-89e5-b225b1745350
+		summarizeBy: none
+		sourceColumn: AvgQualiGapPct
+
+		annotation SummarizationSetBy = User
+
+	column AvgRacePaceGapPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 27b6294f-71a9-522e-b865-23c5d5b8483e
+		summarizeBy: none
+		sourceColumn: AvgRacePaceGapPct
+
+		annotation SummarizationSetBy = User
+
+	column DNFs
+		dataType: int64
+		formatString: 0
+		lineageTag: c0757a33-749a-5e20-aebe-4ea382c8f3d7
+		summarizeBy: none
+		sourceColumn: DNFs
+
+		annotation SummarizationSetBy = User
+
+	column BestFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b6ef79e1-37ce-58a6-ba2e-735928679cca
+		summarizeBy: none
+		sourceColumn: BestFinish
+
+		annotation SummarizationSetBy = User
+
+	column Wins
+		dataType: int64
+		formatString: 0
+		lineageTag: b39a1501-faf5-5672-b4be-87e56b53607a
+		summarizeBy: none
+		sourceColumn: Wins
+
+		annotation SummarizationSetBy = User
+
+	column Podiums
+		dataType: int64
+		formatString: 0
+		lineageTag: 18324b4c-f4cb-5829-992d-5f884990c823
+		summarizeBy: none
+		sourceColumn: Podiums
+
+		annotation SummarizationSetBy = User
+
+	column Poles
+		dataType: int64
+		formatString: 0
+		lineageTag: 858bad81-c9af-58e5-8ade-d05e45bfbe3a
+		summarizeBy: none
+		sourceColumn: Poles
+
+		annotation SummarizationSetBy = User
+
+	column FrontRows
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b41779f-3a39-5b0c-8840-df7cf4360ee7
+		summarizeBy: none
+		sourceColumn: FrontRows
+
+		annotation SummarizationSetBy = User
+
+	column PointsFinishes
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a61597c-eb79-50a8-a0bb-fdbb2ac6d224
+		summarizeBy: none
+		sourceColumn: PointsFinishes
+
+		annotation SummarizationSetBy = User
+
+	column Entries
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ccb5d8a-baac-5d72-95d0-3ad3c56ae82d
+		summarizeBy: none
+		sourceColumn: Entries
+
+		annotation SummarizationSetBy = User
+
+	column AvgGrid
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 433f4e76-dc64-5050-939d-a57de965d1ba
+		summarizeBy: none
+		sourceColumn: AvgGrid
+
+		annotation SummarizationSetBy = User
+
+	column AvgFinish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4854ad17-f703-5e9e-ab04-8ea645fb658a
+		summarizeBy: none
+		sourceColumn: AvgFinish
+
+		annotation SummarizationSetBy = User
+
+	column PositionsGainedPerRace
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 80692c28-90c0-5407-8296-b2b25bd3d475
+		summarizeBy: none
+		sourceColumn: PositionsGainedPerRace
+
+		annotation SummarizationSetBy = User
+
+	column ReliabilityPct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7544cc9d-9539-56e1-b3c1-476a6ba9ef51
+		summarizeBy: none
+		sourceColumn: ReliabilityPct
+
+		annotation SummarizationSetBy = User
+
+	column PointsFinishRatePct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1c326ea8-c1c7-532e-82c3-7a95c2d3c258
+		summarizeBy: none
+		sourceColumn: PointsFinishRatePct
+
+		annotation SummarizationSetBy = User
+
+	column PointsPerRaceLast5
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3c1355fe-b63f-5e5b-893f-c84b140d5bc7
+		summarizeBy: none
+		sourceColumn: PointsPerRaceLast5
+
+		annotation SummarizationSetBy = User
+
+	column PointsPerRaceFirst5
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5eeb2814-c55d-595d-afa0-870e94b35958
+		summarizeBy: none
+		sourceColumn: PointsPerRaceFirst5
+
+		annotation SummarizationSetBy = User
+
+	column DevelopmentTrend
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e408a352-3765-5a2c-81bf-e88250d516c3
+		summarizeBy: none
+		sourceColumn: DevelopmentTrend
+
+		annotation SummarizationSetBy = User
+
+	column RacePaceGapLast5Pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fa558a97-2dee-5494-beb0-ffc04c16d3eb
+		summarizeBy: none
+		sourceColumn: RacePaceGapLast5Pct
+
+		annotation SummarizationSetBy = User
+
+	column PitLaneDeltaVsField
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2419b958-21b8-5cab-9e28-0deac31ac375
+		summarizeBy: none
+		sourceColumn: PitLaneDeltaVsField
+
+		annotation SummarizationSetBy = User
+
+	column PitStops
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a9c5bf3-4bad-5aea-afba-f47834bcecff
+		summarizeBy: none
+		sourceColumn: PitStops
+
+		annotation SummarizationSetBy = User
+
+	column ChampionshipPos
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0ba137ea-eff3-5ffd-b2c6-26873df4a9c8
+		summarizeBy: none
+		sourceColumn: ChampionshipPos
+
+		annotation SummarizationSetBy = User
+
+	column GapToAhead
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 85c2ea14-c2df-527c-a214-da655151d941
+		summarizeBy: none
+		sourceColumn: GapToAhead
+
+		annotation SummarizationSetBy = User
+
+	column GapToBehind
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a01a7b0c-4c9c-5ee5-ab57-15a5cdc2deb3
+		summarizeBy: none
+		sourceColumn: GapToBehind
+
+		annotation SummarizationSetBy = User
+
+	partition fact_team_kpi = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_team_kpi.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TeamKey", type text}, {"Points", type number}, {"Races", Int64.Type}, {"AvgQualiGapPct", type number}, {"AvgRacePaceGapPct", type number}, {"DNFs", Int64.Type}, {"BestFinish", type number}, {"Wins", Int64.Type}, {"Podiums", Int64.Type}, {"Poles", Int64.Type}, {"FrontRows", Int64.Type}, {"PointsFinishes", Int64.Type}, {"Entries", Int64.Type}, {"AvgGrid", type number}, {"AvgFinish", type number}, {"PositionsGainedPerRace", type number}, {"ReliabilityPct", type number}, {"PointsFinishRatePct", type number}, {"PointsPerRaceLast5", type number}, {"PointsPerRaceFirst5", type number}, {"DevelopmentTrend", type number}, {"RacePaceGapLast5Pct", type number}, {"PitLaneDeltaVsField", type number}, {"PitStops", Int64.Type}, {"ChampionshipPos", type number}, {"GapToAhead", type number}, {"GapToBehind", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
