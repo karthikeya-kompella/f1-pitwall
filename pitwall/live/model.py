@@ -143,6 +143,8 @@ def build(topics, meta, ref, year):
             compound=comp, age=age, new=str(last.get("New", "")).lower() == "true",
             stintLife=round(100 * age / MAX_STINT[comp]) if age is not None and comp in MAX_STINT else None,
             tyres=[s.get("Compound", "")[:1] for s in stints],
+            tyresFull=[s.get("Compound", "") for s in stints],
+            stintLaps=[[s.get("Compound", ""), s.get("TotalLaps")] for s in stints],
         ))
     cars.sort(key=lambda c: c["pos"])
 

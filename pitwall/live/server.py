@@ -48,6 +48,7 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Redirect
 
 from config import CURRENT_SEASON                      # noqa: E402
 from live import model                                 # noqa: E402
+from live import inrace                                # noqa: E402
 from live.feed import LiveSource, RaceState, ReplaySource  # noqa: E402
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -219,6 +220,7 @@ def api_live():
     out = dict(_cache["payload"])
     out["meta"] = meta
     out["schedule"] = scheduler.public()
+    out["pred"] = model._safe(predictor.public()) if topics else None
     return JSONResponse(out, headers={"Cache-Control": "no-store"})
 
 
@@ -370,12 +372,14 @@ class Scheduler(threading.Thread):
 
 
 scheduler = Scheduler()
+predictor = inrace.Predictor(state, ref, model.build, CURRENT_SEASON)
 
 
 @app.on_event("startup")
 def _start():
     if MODE != "off":
         scheduler.start()
+    predictor.start()
     log.info("PitWall up (mode=%s, login %s)", MODE, "configured" if USER and PW_HASH else "NOT configured")
 
 
