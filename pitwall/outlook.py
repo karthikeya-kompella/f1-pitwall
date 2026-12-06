@@ -56,7 +56,7 @@ def circuit_model(circuit_id, races, cond):
     med = l["LapTime_sec"].median()
     c = l[(l["LapNumber"] > 1) & l["PitInTime_sec"].isna() & l["PitOutTime_sec"].isna()
           & (l["TrackStatus"] == "1") & l["Compound"].isin(["SOFT", "MEDIUM", "HARD"])
-          & (l["LapTime_sec"] < med * 1.07)].copy()
+          & (l["LapTime_sec"] < med * 1.07)].dropna(subset=["LapTime_sec", "TyreLife"]).copy()
     c["y"] = c["LapTime_sec"] + FUEL_S_PER_LAP * (c["LapNumber"] - 1)
     drivers = sorted(c["Driver"].unique())
     comps = [x for x in ["SOFT", "MEDIUM", "HARD"] if (c["Compound"] == x).sum() >= 15]
