@@ -1,100 +1,143 @@
-# PitWall — F1 team principal dashboard (Power BI)
+# PitWall — F1 Team Principal Dashboard
 
-Pick a team and see its whole story: 75 years of lineage history, 2026 form, where
-the lap time goes, how the car reacts to heat and rain, what the next race looks like
-under five scenarios, and which strategy to run, with probabilities rather than opinions.
+An end-to-end Formula 1 analytics system: it mines 75 years of race history and
+every lap of the 2025–26 seasons, builds a DuckDB warehouse, runs statistics,
+data mining and Monte Carlo simulation, and generates an **11-page Power BI
+dashboard** — plus a login-protected **live timing server** for race weekends.
+
+Pick a team and see its whole story: lineage history, current form, where the
+lap time goes, how the car reacts to heat and rain, what the next race looks like
+under five scenarios, and which strategy to run — with probabilities, not opinions.
+
+---
+
+## Highlights
+
+- **Data engineering** — incremental mining of the Jolpica (Ergast) API and FastF1 into one DuckDB warehouse
+- **Statistics** — tyre degradation with 95 % confidence intervals, fuel-corrected lap times, sensitivity to temperature and rain
+- **Data mining** — k-means circuit clusters, grid → finish transition matrices, corner-by-corner time loss
+- **Simulation** — strategy Monte Carlo (mean / P10 / P90), undercut probability, 20,000-race simulation × 5 scenarios, championship odds
+- **Prediction** — race-winner model with walk-forward testing on every 2026 race and a frozen pre-race prediction log
+- **BI** — Power BI project generated in code: 42 tables, 48 relationships, 119 DAX measures, 11 pages, validated against Microsoft's schemas
+- **Real-time** — live-timing feed, in-race predictions every lap, secure login, free private deployment
+
+## Architecture
 
 ```
-python pitwall/run_all.py            # mine -> warehouse -> analytics -> outlook -> Power BI project
+Jolpica API (1950 → today) ─┐
+FastF1 (2025–26 laps,       ├─► mine_*.py ─► DuckDB warehouse ─► analytics.py ─► outlook.py ─► predict.py
+ tyres, weather, telemetry) ┘    (cached,      (data/pitwall.duckdb)  KPIs, degradation,  weather, strategy,  winner model,
+                                 incremental)                          clusters, transitions Monte Carlo        walk-forward
+                                                                                    │
+                                                        build_pbip.py ◄─────────────┘
+                                                            │
+                                    Power BI project (powerbi/PitWall.pbip) + browser preview
+                                                            │
+F1 live timing ─► live/feed.py ─► live/model.py ─► live/server.py (FastAPI, login, /api/live)
+```
+
+Run the whole batch pipeline with one command:
+
+```bash
+python pitwall/run_all.py                 # mine → warehouse → analytics → outlook → prediction → Power BI
 python pitwall/run_all.py --skip-mining   # rebuild from cached data only
 ```
-Then open **`powerbi/PitWall.pbip`** in Power BI Desktop and press **Refresh**.
-The project reads the CSVs in `powerbi/data/` through the `DataFolder` parameter. If you move
-the folder, change the parameter under *Transform data → Edit parameters*.
 
 ## Pipeline
 
 | Step | File | What it does |
 |---|---|---|
-| Mine history | `pitwall/mine_history.py` | Jolpica (Ergast) API, 1950 → today: races, results, sprints, standings, 2026 qualifying. Cached per request; past seasons never re-download. |
-| Mine sessions | `pitwall/mine_sessions.py` | FastF1: every lap of every 2025–26 race with tyres, sectors, speed traps and weather, plus the next circuit's history and last year's quali telemetry. |
-| Warehouse | `pitwall/build_warehouse.py` | Everything into one DuckDB file (`data/pitwall.duckdb`). Re-running replaces tables, so row counts stay stable. |
-| Analytics + mining | `pitwall/analytics.py` | Lineage history, 2026 KPIs, tyre degradation with confidence intervals, pit-lane times, circuit k-means clusters, each team's response to temperature, rain and circuit type, grid → finish transition matrix, corner-by-corner time loss. |
-| Outlook | `pitwall/outlook.py` | Next race: expected weather from the circuit's history, strategy Monte Carlo (mean / P10 / P90), undercut probability curve, 20,000-race simulation × 5 scenarios, constructors' final-position odds, a written brief per team. |
-| Power BI | `pitwall/build_pbip.py` | Writes the PBIP project (TMDL model: 42 tables, 48 relationships, 119 DAX measures; PBIR report: 11 pages). Checks every visual's field references and every relationship's key types, and the report JSON validates against Microsoft's published schemas. |
-| Browser preview | `pitwall/build_preview.py` | Writes `powerbi/preview/data.js` for `powerbi/preview/team_overview.html`, a clickable browser mock-up of all 11 pages (serve the folder with `python -m http.server 8765 --directory powerbi/preview`). |
+| Mine history | `pitwall/mine_history.py` | Races, results, sprints, standings and 2026 qualifying from 1950 to today. Cached per request; past seasons never re-download. |
+| Mine sessions | `pitwall/mine_sessions.py` | Every lap of every 2025–26 race with tyres, sectors, speed traps and weather, plus the next circuit's history and last year's qualifying telemetry. |
+| Warehouse | `pitwall/build_warehouse.py` | Loads everything into `data/pitwall.duckdb`; re-running replaces tables, so row counts stay stable. |
+| Analytics | `pitwall/analytics.py` | Lineage history, 2026 KPIs, tyre degradation with CIs, pit-lane times, circuit k-means clusters, temperature/rain/circuit-type response, grid → finish transitions, corner-by-corner time loss. |
+| Outlook | `pitwall/outlook.py` | Next race: expected weather, strategy Monte Carlo, undercut curve, 20,000-race simulation × 5 scenarios, constructors' final-position odds, a written brief per team. |
+| Prediction | `pitwall/predict.py` | Trains and tests the race-winner model on every 2026 race, predicts the next race and keeps an honest prediction log. |
+| Power BI | `pitwall/build_pbip.py` | Writes the PBIP project (TMDL model + PBIR report) and checks every field reference and relationship key type. |
+| Preview | `pitwall/build_preview.py` | Data for a clickable browser mock-up of all pages (`powerbi/preview/`). |
 
-## Dashboard pages
+## Dashboard Pages
 
-1. **Team Overview** — constructors' position, points, wins, podiums, poles, finish rate, gap to the cars ahead and behind, cumulative-points race, points per weekend, teammate head-to-head.
-2. **Team History** — titles, wins, podiums by season, championship position by year, regulation eras, best circuits. Follows lineage (e.g. Toleman → Benetton → Renault → Lotus F1 → Alpine).
-3. **Pace & Tyres** — qualifying vs race-pace gap per race, every team's quali/race map, degradation per compound with 95 % CI against the field, pit-lane performance.
-4. **Conditions & Track Fit** — pace change per +10 °C, wet vs dry, strength by circuit cluster, every team's condition profile.
-5. **Next Race Outlook** — expected air/track temp, rain and safety-car chance, pit loss, how much grid position matters; expected points, win/podium probabilities by scenario; the written brief; driver Monte Carlo; the team's record at this circuit.
-6. **Strategy Room** — strategy table with pit windows, outcome spread, two risk profiles (best average vs safest worst case), undercut curve.
-7. **Championship** — standings, who is still mathematically alive, final-position probability matrix.
-8. **Data Mining Lab** — grid-slot → outcome probabilities by era, circuit fingerprints, titles by lineage.
-9. **Where The Lap Time Goes** — corner-by-corner loss to the fastest team at the next circuit, speed traces.
-10. **Method & Limits**.
+1. **Team Overview** — position, points, wins, podiums, poles, finish rate, gaps, points race, teammate head-to-head
+2. **Team History** — titles, wins and championship position by season, regulation eras, best circuits; follows team lineage (e.g. Toleman → Benetton → Renault → Lotus F1 → Alpine)
+3. **Pace & Tyres** — qualifying vs race pace, degradation per compound with 95 % CI, pit-lane performance
+4. **Conditions & Track Fit** — pace change per +10 °C, wet vs dry, strength by circuit cluster
+5. **Next Race Outlook** — expected conditions, safety-car chance, expected points and win/podium probabilities by scenario, written brief
+6. **Strategy Room** — strategies with pit windows, outcome spread, best-average vs safest-worst-case, undercut curve
+7. **Championship** — standings, who can still win, final-position probability matrix
+8. **Data Mining Lab** — grid-slot → outcome probabilities by era, circuit fingerprints, titles by lineage
+9. **Where the Lap Time Goes** — corner-by-corner loss to the fastest team, speed traces
+10. **Method & Limits**
 
-## Stage gates (checked by the code)
+## Validation Built Into the Code
 
-- Corner-zone losses sum to the official lap gap within 0.2 s (printed by `analytics.py`). Each trace is pinned to its official lap time, so the corner split, not the total, is the real output.
-- Re-ingest leaves row counts unchanged (the warehouse replaces tables).
-- Championship points reconcile with the official standings (race + sprint).
+- Corner-zone losses sum to the official lap gap within 0.2 s
+- Re-ingesting data leaves row counts unchanged
+- Championship points reconcile with the official standings (race + sprint)
+- Race-winner model evaluated walk-forward, using only data available before each race
 
-## Limitations — stated honestly
+## Tech Stack
 
-**Not in any public source:** tyre temperature and pressure, fuel load, brake pressure, ERS
-deployment, set-up. Degradation is *inferred* from fuel-corrected lap-time decay, never measured.
-Fuel effect is an *assumed* 0.055 s/lap.
-
-**Data quality:** telemetry is ~4 Hz. Before 2026, "poles" use grid P1 as a proxy, so grid
-penalties can move them. Weather is session-level averages. The FastF1 laps cover 2025–26 plus
-the next circuit's history; deeper history is results-level only.
-
-**Models:** degradation is linear (no tyre cliff, no track evolution). Strategy assumptions:
-a stop under the safety car costs 50 %, and maximum stint lengths are S22/M32/H45. Circuit clusters come
-from k = 4 k-means on z-scored fingerprints, so treat the labels as descriptions, not ground truth.
-Temperature and wet sensitivities come from about 20 races per team: they are directional. The race
-simulation's overtaking difficulty is calibrated so its grid-to-finish correlation matches the
-circuit's 2014+ history.
-
-**We claim** a working system that decomposes lap time, quantifies degradation, simulates
-strategy with explicit uncertainty and explains itself from data it can point at.
-**We do not claim** accuracy comparable to a real F1 team, or the ability to predict a race result.
-
-Data: Jolpica F1 API (community successor to Ergast) and FastF1. This is an educational project,
-not affiliated with Formula 1 or the FIA.
-
-## Live timing and private deployment (all free)
-
-`pitwall/live/` adds a login-protected web server around the dashboard:
-
-| File | What it does |
+| Area | Technology |
 |---|---|
-| `feed.py` | Connects to F1's live-timing feed (the one the official app uses) with a **free formula1.com account**: no F1 TV needed. Also replays any finished session from F1's archive, for testing and demos. |
-| `model.py` | Turns raw timing into pit-wall numbers every update: positions, gaps, tyres and tyre age, stint life, live points, where each car would rejoin if it boxed now (cheaper under SC/VSC), undercut chance on the car ahead, and the championship as it would stand if the race ended now. |
-| `server.py` | FastAPI server: login page (bcrypt password hash, signed 12-hour cookie, lock-out after 5 wrong attempts), the dashboard, `/api/live`. Starts the live feed 10 minutes before every session and stops it after. About 1 h and 6 h after qualifying, sprints and races it reruns `run_all.py` (mining is incremental), and open pages reload with the new data. |
-| `hashpw.py` | Makes the password hash. |
+| Language | Python 3.11 |
+| Data sources | Jolpica F1 API (successor to Ergast), FastF1 |
+| Warehouse | DuckDB |
+| Analysis & ML | pandas, NumPy, SciPy, scikit-learn |
+| BI | Power BI (PBIP: TMDL semantic model, PBIR report, DAX) |
+| Live server | FastAPI, Uvicorn, SignalR client, bcrypt, signed cookies |
+| Deployment | Docker, Hugging Face Spaces (private), Cloudflare Tunnel |
 
-### Run it on your PC
+## Getting Started
 
-1. Make your login: `python pitwall/live/hashpw.py` and copy the printed hash.
-2. Create `.pitwall.env` in the project folder (it is gitignored):
+```bash
+git clone https://github.com/karthikeya-kompella/f1-pitwall.git
+cd f1-pitwall
+python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python pitwall/run_all.py
+```
+
+Then open **`powerbi/PitWall.pbip`** in Power BI Desktop and click **Refresh**.
+The model reads the CSVs in `powerbi/data/` through the `DataFolder` parameter
+(*Transform data → Edit parameters* if you move the folder).
+
+Browser preview without Power BI:
+
+```bash
+python -m http.server 8765 --directory powerbi/preview
+```
+
+## Live Timing Server
+
+`pitwall/live/` wraps the dashboard in a private web app for race weekends.
+
+| File | Role |
+|---|---|
+| `feed.py` | Connects to F1's live-timing feed with a free formula1.com account; can replay any finished session for demos |
+| `model.py` | Turns raw timing into pit-wall numbers: gaps, tyres and tyre age, live points, rejoin position if a car pits now (cheaper under SC/VSC), undercut chance, live championship |
+| `inrace.py` | Pre-race prediction plus a fresh prediction every lap |
+| `server.py` | FastAPI app: login (bcrypt hash, signed 12-hour cookie, lock-out after 5 failed attempts), dashboard, `/api/live`; starts the feed 10 minutes before each session and refreshes the pipeline after it |
+| `hashpw.py` | Generates the password hash |
+
+**Run locally**
+
+1. `python pitwall/live/hashpw.py` and copy the hash
+2. Create `.pitwall.env` (git-ignored):
    ```
-   PITWALL_USER=<your username>
-   PITWALL_PASSWORD_HASH=<the hash>
-   PITWALL_SECRET=<any long random string>
+   PITWALL_USER=<username>
+   PITWALL_PASSWORD_HASH=<hash>
+   PITWALL_SECRET=<long random string>
    ```
-   The F1 account is read from `.f1creds.env` as before.
-3. `python pitwall/live/server.py`, then open http://127.0.0.1:8770 and sign in. The **Live** tab shows the session when one is running; otherwise it offers "Replay last race".
+   The F1 account is read from `.f1creds.env`.
+3. `python pitwall/live/server.py` and open http://127.0.0.1:8770
 
-### Deploy free on Hugging Face Spaces (private)
+**Deploy privately for free (Hugging Face Spaces)**
 
-1. Create a free account at huggingface.co, then **New Space**: SDK **Docker**, hardware **CPU basic (free)**, visibility **Private**.
-2. In the Space's **Settings → Variables and secrets**, add these as **secrets**: `PITWALL_USER`, `PITWALL_PASSWORD_HASH`, `PITWALL_SECRET`, `F1_USERNAME`, `F1_PASSWORD`.
-3. Upload to the Space: `Dockerfile`, `requirements.txt`, `.dockerignore`, `pitwall/`, `powerbi/data/`, `powerbi/preview/`, and `data/` (the mined cache, so refreshes stay incremental). Do **not** upload `.f1creds.env`, `_creds.py` or `.pitwall.env`. Add this header at the top of the Space's README.md:
+1. Create a **Docker** Space on **CPU basic (free)** with visibility **Private**
+2. Add secrets: `PITWALL_USER`, `PITWALL_PASSWORD_HASH`, `PITWALL_SECRET`, `F1_USERNAME`, `F1_PASSWORD`
+3. Upload `Dockerfile`, `requirements.txt`, `.dockerignore`, `pitwall/`, `powerbi/data/`,
+   `powerbi/preview/` and `data/` — never the credential files — and add this header to the Space README:
    ```
    ---
    title: PitWall
@@ -102,10 +145,54 @@ not affiliated with Formula 1 or the FIA.
    app_port: 7860
    ---
    ```
-4. The Space builds and starts. Open it and sign in with your PitWall login. A private Space also requires your Hugging Face login, so there are two locks.
 
-Free-tier limits: the Space sleeps after about 48 hours with no visits, and the live feed only runs while it is awake, so open it once before a race weekend. Its disk resets on restart (the image's data is restored; post-session refreshes are redone at the next session).
+Free Spaces sleep after about 48 hours without visits, so open it before a race
+weekend. Alternative: run the server locally and share it with
+`cloudflared tunnel --url http://127.0.0.1:8770`.
 
-Alternative: run the server on your own PC during race weekends and share it with a free Cloudflare Tunnel (`cloudflared tunnel --url http://127.0.0.1:8770`).
+## Limitations
 
-**Data and image rights:** F1's live timing, driver photos and car images belong to Formula 1. Keep the deployment private (as set up here); do not publish it.
+- **Not in any public source:** tyre temperature and pressure, fuel load, brake
+  pressure, ERS deployment, set-up. Degradation is *inferred* from fuel-corrected
+  lap times; the fuel effect is an assumed 0.055 s/lap.
+- **Data:** telemetry is about 4 Hz; before 2026, "poles" use grid P1 as a proxy;
+  weather is session-level; lap-level data covers 2025–26 (older seasons are
+  results-level).
+- **Models:** linear degradation (no tyre cliff or track evolution); assumed stint
+  limits (S22 / M32 / H45) and a 50 % cheaper stop under the safety car; circuit
+  clusters (k = 4) are descriptive; weather sensitivities come from about 20 races
+  per team and are directional; the race simulation's overtaking difficulty is
+  calibrated to each circuit's 2014+ grid-to-finish correlation.
+
+PitWall decomposes lap time, quantifies degradation, simulates strategy with
+explicit uncertainty and explains itself from data it can point to. It does not
+claim the accuracy of a real F1 team or the ability to predict race results reliably.
+
+## Learning Course
+
+`course/` contains a 14-session course (one notebook each) that walks through
+the whole project — from pandas and REST APIs to DuckDB, statistics, k-means,
+Monte Carlo, predictive modelling, Power BI, real-time systems and deployment.
+
+## Project Structure
+
+```
+├── pitwall/              pipeline: mining, warehouse, analytics, outlook, prediction, Power BI
+│   └── live/             live timing, in-race model, secure server
+├── powerbi/              PitWall.pbip project, data/ CSVs, preview/
+├── course/               14-session learning course
+├── 01_fetch.py … 04_simulate.py, PitWall_*.ipynb   original race-prediction prototype
+├── output/               prototype outputs
+├── Dockerfile, requirements.txt
+```
+
+## Data and Rights
+
+Data from the Jolpica F1 API and FastF1. Formula 1 live timing, images and marks
+belong to Formula 1 — keep live deployments private. Educational project, not
+affiliated with Formula 1 or the FIA.
+
+## Author
+
+**Karthikeya Kompella** — [GitHub](https://github.com/karthikeya-kompella) ·
+[LinkedIn](https://www.linkedin.com/in/karthikeyakompella/)
